@@ -1,0 +1,1113 @@
+=== Page 1 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+LHP1-mediated epigenetic buffering of
+subgenome diversity and defense responses
+confers genome plasticity and adaptability in
+allopolyploid wheat
+Received:30March2023 ZijuanLi1,2,3,16,YuyunZhang1,2,3,16,Ci-HangDing1,4,16,YanChen5,16,
+HaoyuWang1,2,6,16,JinyuZhang 1,2,3,SongbeiYing 1,MeiyueWang1,
+Accepted:25October2023
+RongzhiZhang7,8,9,JinyiLiu1,2,3,YilinXie1,2,3,TengfeiTang1,2,6,HuishanDiao1,
+LuhuanYe2,YiliZhuang2,WanTeng3,10,BoZhang11,LinHuang12,YipingTong3,10,
+WenliZhang 13,GenyingLi7,8,9,MoussaBenhamed 14,15 ,
+Checkforupdates ZhichengDong 5 ,Jin-YingGou 4 &YijingZhang 1
+Polyploidizationisamajordriverofgenomediversificationandenvironmental
+adaptation.However,themergerofdifferentgenomesmayresultingenomic
+conflicts,raisingamajorquestionregardinghowgeneticdiversityisinter-
+pretedandregulatedtoenableenvironmentalplasticity.Byanalyzingthe
+genome-widebindingof191trans-factorsinallopolyploidwheat,weidentified
+likeheterochromatinprotein1(LHP1)asamasterregulatorofsubgenome-
+diversifiedgenes.TranscriptomicandepigenomicanalysesofLHP1mutants
+revealitsroleinbufferingtheexpressionofsubgenome-diversifieddefense
+genesbycontrollingH3K27me3homeostasis.Striperustinfectionreleases
+latentsubgenomicvariationsbyeliminatingH3K27me3-relatedrepression.
+ThesimultaneousinactivationofLHP1homoeologsbyCRISPR–Cas9confers
+robuststriperustresistanceinwheatseedlings.Theconditionalrepressionof
+subgenome-diversifieddefensesensuresdevelopmentalplasticitytoexternal
+changes,whilealsopromotingneutral-to-non-neutralselectiontransitionsand
+adaptiveevolution.ThesefindingsestablishanLHP1-mediatedbufferingsys-
+temattheintersectionofgenotypes,environments,andphenotypesinpoly-
+ploidwheat.Manipulatingtheepigeneticbufferingcapacityoffersatoolto
+harnesscrypticsubgenomicvariationsforcropimprovement.
+Polyploidization,whichisarecurringeventduringevolution,isamajor ago shaped the evolution of modern humans6. However, the con-
+driverofgenomediversificationthatpromotesadaptiveevolution1–3.It vergenceofdifferentgenomesmaynotnecessarilyresultinheterosis
+ispervasiveinbothplantsandanimals.Manyeukaryoticgenomeshave inpolyploids.Instead,thegeneticheterogeneitybetweensubgenomes
+apolyploidancestry,andasubstantialproportionofcropsunderwent (hereafterreferredtoas‘subgenomediversity’)mayresultingenetic
+recent polyploidization events4,5. The rise of allohexaploid wheat conflicts. Typical examples include competition between parental
+(Triticum aestivum, 2n=6x = AABBDD) approximately 10,000 years genomes and the rapid loss or repression of homoeologous gene
+Afulllistofaffiliationsappearsattheendofthepaper. e-mail:moussa.benhamed@universite-paris-saclay.fr;zc_dong@gzhu.edu.cn;jygou@cau.edu.cn;
+zhangyijing@fudan.edu.cn
+NatureCommunications|( 2023)1 4:7538 1
+;,:)(0987654321 ;,:)(0987654321
+
+=== Page 2 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+copies(biasedfractionationorrepression)7–10.Persistentaneuploidy top),especiallythehomoeologsabsentinonesubgenomeandmulti-
+anddecreasedfertilityaregenerallyassociatedwithnascentallohex- copiesinothersubgenome(s),includingN:0:N,0:N:N,0:1:N(Nindi-
+aploid plants11,12. How sequencediversity inpolyploids is effectively catesaminimumofoneadditionalparalogperrespectivesubgenome)
+interpreted andregulatedtoenhanceenvironmental plasticityisan (Fig.1d).Increasesinthecopynumbercoincidedwithincreasesinthe
+importantbutunder-exploredissue. degreeofLHP1binding(SupplementaryFig.1).TheAP2-typeTFswere
+Genetic diversity and environmental stimuli respectively repre- predictedtobeamongthemajorregulatorsofsc-triads(Fig.1c,bot-
+sent internal and external stresses affecting organisms. Phenotypes tom). Consistent with these analyses, a large proportion of these
+needtoberobustinresponsetointernalandexternalchanges,which enrichedhomoeologgroupsweretargetedbyLHP1,whereasonly6.8%
+requires a buffering system to ensure developmental flexibility sc-triadsareoccupiedbyLHP1(Fig.1e).
+(‘canalization’)13,14. Exposure to long-term environmental stress can In plants, LHP1 is a member of the Polycomb group proteins
+revealgeneticvariants,whichmaybeachievedbyrepressingbuffering (PcGs)34andisresponsibleforrecognizingandspreadingtherepres-
+systems.Theseuncoveredvariantsmediatingadaptivephenotypesare siveH3K27me3mark35–38.ThespecificrecruitmentofLHP1iscritical
+selectedandgeneticallyfixed(assimilation)15.Ineukaryotes,chroma- for plant development39–43. We fine-mapped LHP1-binding sites
+tin and the associated epigenetic mechanisms represent a typical throughout the common wheatgenome on the basis of a ChIP-seq
+bufferingsystemthatstabilizestranscriptionandcellularhomeostasis analysis. These binding sites were typically co-localized with the
+againstinternalandexternalchanges,whilealsoreprogrammingthe H3K27me3mark(Fig.1f),asillustratedbythegenomictracksaround
+transcriptomeinresponsetodevelopmentalorenvironmentalcues. VERNALIZATION1 (VRN1) (Fig. 1g). A phylostratigraphic analysis44,
+Incorporatingdiversegenomesintoasinglenucleusyieldslarge-scale whichclusteredthegenesofcommonwheatbasedontheirortholo-
+epigenomicchanges.Epigeneticdiversityacrosssubgenomesandthe gousrelationshipswithnineotherspecies(see“Methods”),revealed
+flexible interaction with the transcriptional machinery may provide anapparentburstofH3K27me3sitesinTriticeae(Fig.1h),suggestive
+polyploid wheat with a selective advantage16–20. Recent advances ofanincreaseinLHP1-mediatedepigeneticregulationinTriticeae.
+detectedwide-spreadsubgenome-unbalancedtranscription21,22,which TofunctionallyvalidateLHP1andexplorethemechanismbywhich
+ismediatedbytheinterplaybetweengeneticandepigeneticdiversity, itcontrolssubgenome-diversifiedgenes,weinactivatedallthreeLHP1
+includingopenchromatin23,24,histonemodifications25,26,andspecific homoeologsinthecommonwheatvariety‘JW1’usingtheCRISPR–Cas9
+transcriptionfactor(TF)bindingdensities27,whichmaycontributeto editingsystemandperformedChIP-seqandRNA-seqanalysestoassess
+phenotypic adaptation. However, the available evidence is mostly theeffectofaloss-of-functionmutationtoLHP1ontheexpressionand
+basedonstatisticalassociationsbetweenhigh-throughputdata,anda epigenetic status of subgenome-diversified genes. Two homozygous
+causalrelationshipbetweenepigeneticprogrammingandphenotypic triplemutant(Talhp1-abd)lineswithdifferentframe-shiftmutationsin
+plasticityremainstobedetermined. all three homoeologs were developed (Fig. 2a and Supplementary
+In addition to influencing transcriptional diversity17,18, recent Fig. 2). There were apparently fewer H3K27me3 marks in the triple
+investigations on Arabidopsis28 and fungal populations29,30 indicated mutantthaninthesingleanddoublemutants(SupplementaryFig.3).
+that epigenetic architecture directly affects sequence variation and SimilartothecorrespondingArabidopsismutants,themutantslacking
+adaptationrates.Thiseffectmightbeconservedinothereukaryotes, LHP1inallthreesubgenomesfloweredearlyandexhibiteddwarfismat
+potentiallyinfluencingthepaceandnatureofevolution.Identifying maturity(Fig.2b).WequantifiedtheH3K27me3levelsinwild-typeand
+thefactorsmediatinggeneticandepigeneticinteractionsiscriticalfor mutant plants using a modified spike-in method that involved the
+characterizing the mechanisms by which subgenome diversity and additionofthesameamountofArabidopsischromatinbeforeChIPto
+epigeneticplasticitycooperativelypromoteenvironmentaladaptation normalize samples45 (details are provided in the “Methods” section).
+andforclarifyingandharnessingpolyploidplasticity. TheanalysisoftheTalhp1-abdmutantdetectedaglobaldecreasein
+Inthisstudy,byanalyzingsubgenomicvariationsandregulomics H3K27me3surroundinggenes,mostofwhichwerenon-sc-homoeologs
+dataaswellasperforminggeneticscreeningandfunctionalvalidation (Fig.2c,d).ThecomparisonwiththetranscriptomicchangesinTalhp1-
+experiments, we revealed how the epigenetic system mediates abd revealed a close association between the decreased H3K27me3
+genotype–environmentinteractionsthatdeterminepolyploidwheat levelsandtheincreasedtargetgeneexpressionlevels(Fig.2e).Con-
+phenotypes.Thebufferingeffectofthissystemonsubgenomediver- sidered together, these observations showed that LHP1, through its
+sity contributes to developmental plasticity in response to external capacity to control the H3K27me3 level, is a master repressor of
+stimuliandpromotesthemutation-selection-fixationcycleofadaptive subgenome-diversifiedgeneactivity.
+evolution.
+LHP1-mediatedH3K27me3isinvolvedinmaintainingandpro-
+Results motinggeneticdiversityacrosssubgenomes
+LHP1isamasterrepressorofsubgenome-diversifiedgenes Thereisaccumulatingevidencethattheevolutionaryrateofageneis
+Polyploidevolutiondependsonsubgenomediversity31,32.Identifying predominantlyinfluencedbyitsexpressionlevelratherthanitsfunc-
+thefactorsregulatingsubgenomevariationsisvitalforelucidatingthe tionalimportance46. The negative correlation between gene expres-
+causal mechanism underlying polyploid adaptation and evolution. sionandtheevolutionaryrateexistsinallthreedomainsoflife46.The
+Among the 107,891 high-confidence full-length genome-wide gene strength and breadth of the effects of LHP1 on the repression of
+modelsincommonwheat,approximatelyone-thirdweresinglecopy subgenome-diversifiedgeneactivitysuggestthatLHP1mayinfluence
+(sc)-triads(1:1:1correspondenceacrosssubgenomes)(Fig.1a),whereas evolutionaryprocesses.WeexaminedtherelationshipbetweenLHP1
+therestwerenon-sc-homoeologs(varyinghomoeolognumbers).To bindingandtargetsequencevariationsatthepopulationlevel.
+reveal the main regulators of non-sc-homoeologs, we collected and The subgenome diversity in common wheat has two major
+generatedchromatinimmunoprecipitationsequencing(ChIP-seq)and sources: captured from diploid progenitors (i.e., variations already
+DNAaffinitypurificationsequencing(DAP-seq)datafor191genome- present across diploids) and newly generated in polyploid
+wide DNA- or chromosome-binding factors and then searched for populations31,32.Wefirstcomparedtheextentofthecapturedvaria-
+factors that preferentially regulate non-sc-homoeologs (Supplemen- tions(reflectedbythedifferencesbetweensubgenomesofthesame
+taryData1).OnthebasisofLASSOregression33,whichisasupervised individual) and polyploidy-generated diversity (reflected by the
+regularizationmethodusedinmachinelearningbecauseofitspow- populationdiversityπofthesamesubgenome;i.e.,geneticdiversity
+erfulbuilt-infeature-selectioncapability(Fig.1b),LHP1wasidentified across hexaploid individuals47) in a pairwise framework (Fig. 3a).
+as the primary trans-factor regulating non-sc-homoeologs (Fig. 1c, There is a high correlation between captured diversity and
+NatureCommunications|( 2023)1 4:7538 2
+
+=== Page 3 ===
+50
+40
+30
+20
+10
+0
+polyploidy-generateddiversity.Thevariablegenomeregionsinpro- enrichedinregionswithhighlevelsofcaptureddiversity,whichwere
+genitorstendedtofurtherdivergeafterallopolyploidization(region2 furtherdiversifiedinpolyploidpopulations(Fig.3b).Amongthevar-
+inFig.3a),representingselectiveneutralorweaklydeleteriousloci iousepigeneticmarks,H3K27me3wassignificantlyover-represented
+likelyduetogeneticdrift. intheseloci(Fig.3c).Accordingly,LHP1-mediatedH3K27me3repres-
+Next, the enrichment of LHP1 target lociin the above pairwise sionappearstobecloselyassociatedwithanincreaseinsubgenomic
+comparisons was determined. The LHP1-binding sites were highly diversityatthepopulationlevel,possiblybecauseitpromotesneutral
+tegrat
+%
+N−0−N N−N−0 N−1−0 1−N−0 0−N−0 N−0−1 0−N−1 1−0−0 0−1−0 N−N−1 0−N−N 1−0−N N−N−N 1−1−1
+non-sc-homoeologs
+log 10 (# genes) 191 factors target LASSO regression 0 1 2 3 4 sc-triads or non-sc-homoeologs
+N−N−N N−1−N
+1−N−N
+N−N−1 lambda4
+1−N−1 lambda3 1−1−N lambda2
+N−1−1 lambda1
+1−0−1
+1−0−0 0−1−1 slope
+1−1−0
+0−1−0
+0−0−1
+N−0−1
+N−0−N
+N−0−0
+N−N−0
+0−N−N
+0−N−1
+0−N−0 N−1−0
+1−N−0
+0−0−N
+1−0−N
+0−1−N coefficient
+1−1−1
+sc-triads
+sc−triads non−sc−homoeolog
+slaudiser
+derauqs
+fo mus
+|epols|*adbmal
++
+a b c
+d e
+f H C 3 h K I 2 P 7 -s m e e q 3 Ch L I H P P -s 1 eq h Triticeae PS7 PS8 PS9 T. aestivum
+non-Triticeae T. turgidum
+PS6
+PS5 T. urartu/A. tauschii
+PS4 S. cereale
+PS3 H. vulgare
+PS2 B. distachyon
+PS1 O.stativa
+Z. mays
+A. thaliana
+H3K27me3
+H3K4me3
+H3K9ac
+enrichment
+0.4 1.0 1.6
+g
+TraesCS2A02G261200 TraesCS2B02G281000 TraesCS2D02G262700 TraesCS5A02G391700 TraesCS5B02G396600 TraesCS5D02G401500
+[0 - 0.20]
+[0 - 0.30]
+ytisned
+3em72K3H
+hgih
+wol
+on
+N-N-N orthogroup
+gene
+TaVRN1-5A
+LHP1
+LHP1 peak
+H3K27me3
+K27 peak
+tneiciffeoc
+LHP1 WRKY−1D−2
+B3−ARF−3B−2 GARP−ARR−6A−1 AP2−D
+HB−PHD−6A−1
+C2C2−Dof−2D−1
+C2C2−Dof−4D−1 bZIP−2A−3 GARP−G2−4A−1
+bHLH−1A−1
+AP2−ERF−6A−2 Q
+REF6−3D−1 bZIP−3A−2
+HB−HD−ZIP−6B−2 C2H2−3A−1
+bZIP−5B−3
+MYB−4A−2
+GARP−G2−5B−3
+bZIP−B
+GRF4−2D−1
+AP2−ERF−4B−2
+Q−5A−1
+MYB−7A−5
+C2H2−2A−1
+MADS1−lgy3−4B−1
+GARP−G2−2A−1
+=1e-6 A B P 3 2 − − 5 D A R −1 EB−5B−3
+EIL−4D−1
+AP2−RAV−4B−1
+AP2−ERF−6D−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1 AP2−DREB−2D−1
+−1.0 −0.5 0.5
+290 # genes
+280 3000
+270 N−N−N 6000
+260 9000
+250 12000
+40 N−0−N
+30 enrichment
+2.0
+20 1−N−N 0−N−N 1.5
+10 0−N−1 1.0
+0 1−1−1 0−1−N 0.5
+0.5 1.0 1.5 2.0 2.5 0.0
+enrichment
+)eulavP(
+gol−
+01
+Article https://doi.org/10.1038/s41467-023-43178-2
+LHP1 targets
+0 0.5 0 0.12
+NatureCommunications|( 2023)1 4:7538 3
+
+=== Page 4 ===
+Fig.1|Predictionofthecoretrans-factorsregulatingsubgenome- ofLHP1andH3K27me3surroundingH3K27me3peaks.gGenomictracksillus-
+diversifiedgenes.aNumberofsc-triads(1:1:1)andnon-sc-homoeologswithvary- tratingtheco-occupationofLHP1andH3K27me3ChIP-seqsignalssurrounding
+ingnumberofhomologsacrosssubgenomesincommonwheat.bWorkflowfor VRN1-5Aanditshomoeologs.hEnrichmentofthetypicalepigeneticmarksineight
+predictingthecorefactorsregulatingsc-triads(1:1:1)andnon-sc-homoeologs phylostratacorrespondingtothephylogeneticinternodes,whichareborderedby
+acrosssubgenomes.cLASSOcoefficientsofthetrans-factorbinding-relatedreg- verticalgridsanddenotesetsofgeneswhosefoundergenesoriginatedinthe
+ulationofnon-sc-homoeologs(top)andsc-triad(bottom)genes.Thecoefficient correspondingevolutionaryperiods(e.g.,theleft-mostphylostratumrepresents
+valuerepresentstherelativeimportanceofthetrans-factorcontributingtoreg- thecommonancestorofdicotsandmonocots).Thecolorrepresentstheenrich-
+ulation.dEnrichmentofdifferenthomoeologousgroupsamongLHP1-targeted mentscore.Highenrichmentscoresreflecttheexpansionofthetargetswitha
+genes.eFractionsofhomoeologgroupstargetedbyLHP1.fChIP-seqreaddensities givenepigeneticmarkinthecorrespondingphylostrata.
+UTR exon UTR
+TaLHP1 5’ 3’
+550 555 573
+CDS(bp)
+597 608 630
+stop codon site
+WT ABD N N CCCAGAGCAAGCAGCAGGAGAGGT N N mutation WT/Mut
+A C G CCCAGAGACAAGCAGCAGGAGAGGT G C +1 bp 1194 bp/603 bp
+lhp1-abd-19 B G A CCCAG- - --AGCAGCAGGAGAGGT C G -4 bp 1183 bp/636 bp
+D G A CCCAGA -CAAGCAGCAGGAGAGGT G G -1 bp 1194 bp/645 bp
+> 1
+0 ~ 1
+-1 ~ 0
+-2.5 ~ -1
+< -2.5
+enrichment
+variations and protects the diversified genes from strong purifying demonstrated epigenetic repression, typically via H3K27me3, pro-
+selection46. The genomic tracks in Fig. 3d reflect the quantitative motes mutations and adaptations29,30. Moreover, a recent genome-
+associations among LHP1 binding, H3K27me3 modifications, and widecharacterizationofcrossover-activeregionsandrelevantfactors
+population diversity. Inaccordance with thesefindings, population- incommonwheatsuggestedthatH3K27me3ispositivelyassociated
+level investigations of defective epigenetic enzymes in fungi with crossovers48. These findings and evidence imply that LHP1
+eulav
+M
+down up no change
+# genes
+<20 20~50 >50
+=
+eulav
+M
+)1WJ/dba-1phl(2gol
+a
+b c
+d
+M value
+> 1
+0 ~ 1
+-1 ~ 0
+-2.5 ~ -1
+< -2.5
+mc
+2
+mc
+01
+2.5
+590 genes
+0.0
+−2.5
+13,330 genes −5.0
+−5 0 5 10
+A value = (JW1+lhp1-abd)/2
+e
+lhp1/JW1
+expression
+up
+down
+0 1 2 3 4 1−1−1 1−0−1 0−1−1 1−1−N 1−1−0 0−0−1 1−N−N 1−N−1 N−1−1 N−1−N 0−0−N 0−1−N 0−1−0 N−N−1 1−0−0 0−N−1 1−0−N N−0−0 N−0−1 N−1−0 0−N−N 0−N−0 1−N−0 N−N−N N−0−N N−N−0
+Article https://doi.org/10.1038/s41467-023-43178-2
+lhp1-abd-19 JW1 lhp1-abd-19 JW1
+log(enrichment)
+2
+−1 0 1
+Fig.2|Directrepressionofsubgenome-diversifiedgenesbyLHP1-mediated H3K27me3targetgenesinthewild-typeandTalhp1-abdsamples,whereasthey-
+H3K27me3.aCRISPR-editingsitesinTalhp1-abdlines.Thepositionsingray axisrepresentsthelog2-transformedchanges(Mvalue)inH3K27me3inTalhp1-
+representthereferenceSNVsdifferentiatinghomoeologs.Theregionfrom573to abd.dEnrichmentofhomoeologousgroupsamongthegeneswithdifferential
+597istheCRISPRtargetsite.Thetypeofmutationislistedontheright. H3K27me3changes(Mvalue)inTalhp1-abd.Dotcolorsrepresenttheenrichment
+bRepresentativedevelopmentalphenotypesoftheTalhp1-abdmutant.Left: score,withallhigh-confidencegenesasthebackground.eEnrichmentofgenes
+headingunderlong-dayconditions,withredarrowsindicatingspikes;scalebar, withup-anddownregulatedexpressionamongthegeneswithdifferential
+2cm.Right:growthat60daysafterplanting;bar,10cm.cH3K27me3changesin H3K27me3changes[representedbyM=log2(fold-change)],withallhigh-
+theTalhp1-abdmutant.Thex-axisrepresentstheaveragereaddensitiesin confidencegenesasthebackground.
+NatureCommunications|( 2023)1 4:7538 4
+
+=== Page 5 ===
+log(enrichment)
+2
+Direc s t e io le n t a io l n Gene d t r ic ift
+Stab se ili l z e i c n t g ion Bal s a e n l c e i c n t g ion
+subgenome divergence
+repression protects and potentially promotes the accumulation of expressionlevelsarelikelydirectlyrepressedbyLHP1.Consistentwith
+neutralorweaklydeleteriousvariationsacrosssubgenomes. the phenotype of the Talhp1-abd mutant (Fig. 2b),a group of well-
+characterizedgenesinvolvedinfloweringand/orfloraldevelopment
+Directrepressionofsubgenome-diversifieddefensecascades aretargetedbyLHP1,includingFUL2(fromsubgenomesA,B,andD),
+byLHP1 WLHS1(fromsubgenomeB),WSOC1(fromsubgenomeB),andVRN1
+We next examined the biological processes directly influenced by (from subgenome A) (Supplementary Fig. 4)49,50. Many LHP1 target
+LHP1-mediated H3K27me3. The scatter plots in Fig. 4a present the genesencodedefense-relatedproteins,includingthoseinvolvedinthe
+changes in H3K27me3 and functional gene expression in common perceptionofpathogensandsignalingpathwaycascades.Inaddition
+wheat. Genes with decreased H3K27me3 levels and increased to thoroughly characterized defense genes, including the chitin
+detareneg-diolpylop
+ecnegrevid
+histone enrichment
+a c in diversified regions
+-0.3 1.0 0.3
+# bins
+< 1e+03 1e+03~1e+04 1e+04~5e+04
+> 5e+04
+fraction
+0.15
+0.10
+0.05 0.00
+low high
+0.00 0.05 0.10 0.15 0.20
+fraction of diversified regions
+with histone modification
+b
+d
+1,600 kb 1,700 kb 1,800 kb 1,900 kb
+gene
+[0 - 0.20]
+LHP1
+LHP1 peak
+[0 - 0.50] K27
+K27 peak
+[0 - 0.08] π
+spcific regions
+hgih
+wol
+JW1_H3K27me3
+1 CS_H3K27me3 JW1_H3K4me3
+1 2 JW1_H3K9ac CS_H3K4me3
+CS_H3K9ac
+0
+CS_H3K27ac
+CS_H3K9me2
+3 4 CS_H3K4me1
+CS_H3K36me3
+−1
+CS_H3K27me1
+log (# bins) 4.6 4.8 5.0 5.2
+10
+1 2 3 4
+fraction
+0.06
+0.05
+0.04
+0.03
+0.02
+fraction of regions with factors binding
+)tnemhcirne(gol
+2
+1.5
+LHP1
+1.0 LHP1
+C2C2−Dof−4D−1 Trihelix−2A−1 C2H2−2A−1
+0.5
+C2H2−2A−1
+0.0
+AP2−RAV−4B−1
+AP2−RAV−4B−1
+−0.5
+−1.0
+0 0.025 0.05 0.075 0.1
+)tnemhcirne(2gol
+Article https://doi.org/10.1038/s41467-023-43178-2
+C2C2−Dof−4D−1
+C2C2−Dof−4A−1
+0 0.025 0.05 0.075 0.1 0 0.025 0.05 0.075 0.1 0 0.025 0.05 0.075 0.1
+Fig.3|QuantitativeassociationbetweenLHP1bindingandpolyploidy- cEnrichmentofepigeneticmarksinsubgenome-specificregionsassociatedwith
+promotedsubgenomediversity.aAssociationbetweencapturedsubgenome highpopulationdiversity.TheepigeneticdataweregeneratedusingChinese
+variationsandpolyploidy-promoteddiversity.Thecapturedvariationsarereflec- Spring(CS)andJW1.dGenomictracksillustratingthegenomicdistributionof
+tedbythedifferencesbetweensubgenomeswithinthesamecell.Thepolyploidy- populationdiversity(π),subgenome-specificregions,andthelociofLHP1-binding
+promoteddiversitywasevaluatedonthebasisofpopulationdiversity(π). sitesandH3K27me3.
+bEnrichmentofthebindingoftrans-factorstothefourregionsshowninpanel(a).
+NatureCommunications|( 2023)1 4:7538 5
+
+=== Page 6 ===
+lhp1-abd/JW1 H3K27me3 log(fold change)
+2
+sensor-encoding CERK1, which is responsive to a wide range of resultswereconsistentwiththeenrichedfunctionsamongtheLHP1-
+pathogens51,52,PR1,whichconfersresistancetoabroadspectrumof affected genes (Fig. 4b). The enrichment of H3K27me3 in defense
+pathogens53,andstress-responsiveWRKYTFgenes,theexpressionof geneswasmuchmoreapparentinwheatthaninriceorArabidopsis
+therecentlyreportedfoursubgenome-diversifiedgeneclustersmed- (Fig.4c);mostofthesegeneswerefromexpandedfamiliesinTriticeae
+iating the synthesis of defense-related metabolites54 was apparently species (Fig. 1h). The expansion of defense-related gene families in
+activated in the Talhp1-abd mutant (Supplementary Fig. 4). These Triticeaeislikelyassociatedwithincreasedadaptability.Additionally,
+)egnahc
+dlof(gol
+noisserpxe
+1WJ/dba-1phl
+2
+Article https://doi.org/10.1038/s41467-023-43178-2
+a flowering defense defense cluster
+12 AG1−1D
+FUL2−2A YrU1AG1−1A
+8
+Pikp−2
+Pi37TaVRN1−5AWRKY1
+WRKY61
+4 Sm1
+Yr15−1D
+Lr42
+0
+Pikp−2
+−4 Pi9
+Pikp−2
+−4 −2 0 2 4
+b
+functional domains enriched for LHP1 regulated genes
+kinase
+Transcription_factor_MADS-box
+WRKY_domain_superfamily
+Protein_kinase-like_domain_superfamily
+Transcription_factor_K-box
+Serine/threonine-protein_kinase_active_site
+Ankyrin_repeat
+Major_sperm_protein_(MSP)_domain WIYLD_domain
+Peptidase_S1_PA_clan
+Cytochrome_P450
+Squalene/phytoene_synthase_conserved_site
+defense domain
+Chlorophyll_a/b_binding_domain
+Bax_inhibitor_1-related
+NB-ARC Chlorophyll_A-B_binding_protein Ribulose_bisphosphate_carboxylase_small_chain
+Rx_N-terminal
+Chalcone_isomerase Carbonic_anhydrase
+EF-hand_domain
+1 15 30
+enrichment -log10(P value) 5 15 30
+c
+T. aestivum O. sativa A. thaliana
+BP:defense_response
+NB−ARC
+Rx,_N−terminal
+Leucine−rich_repeat_domain_superfamily
+BP:protein_phosphorylation
+BP:protein_ubiquitination
+CC:integral_component_of_membrane
+CC:SCF_ubiquitin_ligase_complex
+F−box_domain
+F−box−like_domain_superfamily
+MF:ADP_binding
+0 20 40 60
+-log (P value)
+10
+Fig.4|LHP1preferentiallyrepressesdefensecascadesenhancedinwheat. LHP1withdecreasedH3K27me3andincreasedexpressioninTalhp1-abd.
+aScatterplotofthechangesintheexpressionandH3K27me3offunctionalgenes cEnrichmentofthetop-rankedtermsassignedtocommonwheatH3K27me3target
+inTalhp1-abd.Differentcolorsandshapesrepresentdifferentfunctions. genesinriceandArabidopsis.
+bClusteringoffunctionaldomainsenrichedamongthegenesdirectlyregulatedby
+NatureCommunications|( 2023)1 4:7538 6
+
+=== Page 7 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+theenrichmentofH3K27me3amongthesegenesrepresentsanepi- withROS-stimulateddefenses,highlightingtheregulatoryroleofLHP1
+genetic buffering system that modulates environmental plasticity. ontheresponseofpolyploidwheattoenvironmentalstresses.
+ThesefindingsimplythatLHP1preferentiallyrepressessubgenome- Consideredtogether,theresultsofthepresentstudyrevealedthe
+divergentdefensepathwaysmediatedbygenefamiliesthatexpanded repressiveeffectsofLHP1ontheexpressionofsubgenome-diversified
+inTriticeae. defense genes, which protect developmental processes from sto-
+chastic external changes and potentially promote neutral drift and
+H3K27me3repressionofsubgenome-diversifieddefensegenes diversity.Pathogeninfectionsadverselyaffectthebufferingsystem,
+iseliminatedbystriperustinfection enabling previously unavailable phenotypic variants to surface,
+We next focused on the type of pathogen response preferentially therebyreleasingdefensecascadesandfacilitatingthetimelyfixation
+regulatedbyLHP1.Wedesignedastatisticalapproachthatintegrates offavorablemutationsinparticularenvironmentalniches(Fig.7).The
+publiclyavailabletranscriptomicdata.Theunderlyingprincipleofthis effectsoftheepigeneticbufferingandreleaseofsubgenomediversity
+approach is that effectors in the same pathway likely trigger over- lead to developmental robustness and the timely manifestation of
+lappingdownstreamcascades,whichmaybereflectedbythesimilarity latentphenotypes,whichhelpstoexplaintheselectiveadvantageand
+ofthetranscriptomicchanges.Forexample,ifmutationsintwogenes phenotypicplasticityofpolyploidwheat.
+trigger similar differential expression patterns, it is likely thatthese
+twogenesarefunctionallyrelevant.Weobtainedthetranscriptomesof Discussion
+samples resistant and susceptible to various pathogens. For each Inthisstudy,weclarifiedhowtheepigeneticbufferingsystemcoor-
+pathogen, the transcriptomic changes were compared between the dinates internal genetic changes in response to external stimuli in
+resistantandsusceptiblesamples.Thecorrelationbetweenthetran- polyploidwheat.Accordingly,weaddressedthelong-standingques-
+scriptomic changes revealed by these pairwise comparisons and tionofhowgeneticdiversityduetopolyploidizationisinterpretedand
+Talhp1-abdmutant-inducedchangeswasassessed(Fig.5a).Thesam- regulatedtomediateenvironmentalplasticity.Thesefindingsclarified
+plewithtranscriptomicchangesthatweremostenrichedwithTalhp1- theLHP1functionintermsofevolution,development,andpractical
+abd mutant-induced changes was identified as a near isogenic line applications.
+(FLW29)containingalocusmediatingtheresistancetoPucciniastrii-
+formis f. sp. tritici (Pst)55, which causes stripe rust, one of the most LHP1istheepigeneticanchorlinkingsubgenomediversityand
+widelydestructivewheatdiseases53,56.Inotherwords,thelackofLHP1 adaptiveevolutioninpolyploids
+triggeredsimilartranscriptomicchangesastheintroductionofaPst- During long-term evolution, epigenetic buffering systems may help
+resistantlocus. populations reach a local fitness optimum, while also promoting
+WethereforeinvestigatedtheeffectofPstinfectionongenome- neutralaccumulationofpotentiallyselectablepolymorphismsinthe
+wideH3K27me3modificationsandthetranscriptome.Comparingpre- absenceofinternalorexternalinterventions.Externalstressesreveal
+andpost-inoculationH3K27me3levelsinseedlingsrevealedanoverall cryptic phenotypes by releasing genetic variations, which are con-
+decreaseinH3K27me3,whichwashighlyconsistentwithH3K27me3 verted to a non-neutral state, ensuring that deleterious variations
+decreaseinTalhp1-abdmutants(bluedotsinFig.5b).Onlytargetswith areperiodicallypurgedfromthepopulationandfavorablevariations
+reducedH3K27me3levelsafterinoculationandinTalhp1-abdmutants arefixed.Becauserarecombinationsofvariationsmayproduceanew
+wereprimarilyassociatedwithdefenseresponses(Fig.5c),implying and advantageous phenotype, increases in the diversity ofallopoly-
+that these defense-associated H3K27me3 loci may be controlled by ploidsincreasethelikelihoodthatplantswillmanifestadvantageous
+LHP1.ByintegratingPst-inducedtranscriptomechanges,wedetected traits pushing the population upward on the adaptive landscape.
+elevated transcription of a number of reported defense genes, Thisrepresentsamolecularmechanismbywhichadaptivepeakshifts
+accompaniedbyreducedH3K27me3levelspost-inoculation(Fig.5d). occur without adaptive valleys. Therefore, the epigenetic buffering
+The genomic tracks in Fig. 5e illustrates Pst infection-triggered systemcoupledwithenvironmentalstimulilikelyshapedthetrajectory
+H3K27me3 reduction and expression induction of the homologs of of subgenome diversification and adaptive evolution in poly-
+well-characterized defense genes. Thus, H3K27me3 represents an ploidwheat.
+epigenetic buffer system that prevents stochastic processes from The enrichment of H3K27me3 in subgenome-diversified genes
+alteringdevelopmentbyrepressingdefensegenesmostlydivergent was also observed in other polyploids, including cotton, Brassica
+acrosssubgenomes.Pathogeninfectionunleashespre-existinglatent species,andArabidopsis,butwithrelativelyweakersignalthanthosein
+subgenomicvariationsbyeliminatingbufferactivity. hexaploidandtetraploidwheatspecies(SupplementaryFig.5).Thus,
+thePcG-mediatedepigeneticcontrolofsubgenomediversityislikelya
+KnockingoutLHP1confersresistancetowheatstriperust commonmechanismamongpolyploids.
+Despite the association between H3K27me3 and defense gene
+expression in common wheat revealed in this study and reported LHP1ensuresappropriatedevelopmentalresponsestoexternal
+previously25,26,48,correlationdoesnotimplycausation57.Weinoculated stimuli
+Talhp1-abd wheat plants with Pst race CYR32. Compared with the ThebufferingeffectofLHP1onsubgenomicdiversityenablescommon
+control, Talhp1-abd seedlings were highly resistant to Pst, with sig- wheattoresisttheeffectsofstochasticprocessesanddevelopnor-
+nificantlyfewerstriperustsporulationsitesandanapparentlylower mally, while also contributing to defense responses to pathogen
+PstDNA-to-hostDNAratioat14dayspost-infection(dpi)(Fig.6a).The infections,ultimatelyresultinginenvironmentalplasticity.Thesesee-
+fungus was visualized by staining leaf segments with wheat germ minglydiverseeffectsofLHP1arereadilyencompassedbyasimple
+agglutininat2dpi.Theaveragehyphalareawassignificantlysmaller epigenetic framework, which presents a rich subject for further
+(less than half) for the Talhp1-abd plants than for the JW1 plants analysis.
+(Fig.6b).Reactiveoxygenspecies(ROS)arekeysignalingmolecules Polyploidyisahallmarkofcancer59.Thehighplasticityofcancer
+thatenablecellstorapidlyrespondtoexternalstimuli58.Wequantified cellsin tumorshas been attributed to high geneticheterogeneity59,
+the ROS content at 2 dpi via 3,3′-diaminobenzidine (DAB) staining, whichissimilartothecloseassociationbetweenpolyploidplasticity
+whichshowedthattheH O levelwashigherintheTalhp1-abdmutant and subgenomic diversity. Polycomb group proteins have been
+2 2
+than in the control (Fig. 6c). These results indicate that the implicated in cancer development and progression. Their catalytic
+CRISPR–Cas9editingofLHP1leadstostriperustresistanceassociated subunitrecurrentlymutatesinseveralformsofcancerandishighly
+NatureCommunications|( 2023)1 4:7538 7
+
+=== Page 8 ===
+)eulav
+P(
+gol−
+01
+enrichment of Ihp1-abd induced genes in
+resistant sample induced genes
+Puccinia_striiformis Blumeria_graminis
+Puccinia_triticina Fusarium_pseudograminearum
+Rhizoctonia_cerealis Claviceps_purpurea
+Fusarium_graminearum Bipolaris_sorokiniana
+lhp1-abd/JW1
+common gene expression
+1WJ/RS-1WJ
+a b
+H3K27me3 log(fold change)
+2
+5 lhp1-abd/JW1
+unique
+0
+JW1-SR/JW1
+40 FLW29/PBW343 −5 common unique
+−10
+−5.0 −2.5 0.0 2.5
+30
+# genes d
+H83/7182 100
+20 200
+10
+300
+NIL38/NIL51 5 WRKY61OsSERK2
+10 WRKY61Stb16q
+0 RAI1 Lr42
+−5
+0
+−1 0 1 −5 0 5 10
+log(JW1 fpkm)
+log (enrichment) 2
+2
+JW1-SR/JW1 lhp1-abd/JW1
+c common unique unique
+NB−ARC
+Leucine−rich_repeat_domain_superfamily
+Rx,_N−terminal
+Virus_X_resistance_protein−like,_coiled−coil_domain
+P−loop_containing_nucleoside_triphosphate_hydrolase
+Domain_of_unknown_function_DUF4220
+F−box−like_domain_superfamily
+Protein_of_unknown_function_DUF594
+Protein_kinase,_ATP_binding_site
+Wall−associated_receptor_kinase,_galacturonan−binding_domain
+RNA_recognition_motif_domain
+Nucleotide−binding_alpha−beta_plait_domain_superfamily
+RNA−binding_domain_superfamily
+HNH_nuclease
+Helicase,_C−terminal
+WD40−repeat−containing_domain_superfamily
+WD40_repeat,_conserved_site
+Armadillo−type_fold
+WD40/YVTN_repeat−like−containing_domain_superfamily
+Helicase_superfamily_1/2,_ATP−binding_domain
+UDP−glucuronosyl/UDP−glucosyltransferase
+Transferase
+Chloramphenicol_acetyltransferase−like_domain_superfamily
+Aspartic_peptidase_domain_superfamily
+Xylanase_inhibitor,_C−terminal
+Pentatricopeptide_repeat
+Xylanase_inhibitor,_N−terminal
+Peptidase_family_A1_domain
+Tetratricopeptide−like_helical_domain_superfamily
+UDP−glycosyltransferase_family,_conserved_site
+0 50100150200250 0 50100150200250 0 50100150200250
+-log (P value)
+10
+e
+Lr42 WRKY61 WRKY61 PR1 Stb16q
+TraesCS1D02G016100 TraesCS7A02G096200 TraesCS7A02G096300 TraesCS7D02G201300 TraesCS3D02G500800
+gene
+LHP1
+JW1 K27
+lhp1-abd K27
+JW1 RNA
+JW1-SR RNA
+)mkpf
+RS−1WJ(gol
+2
+Article https://doi.org/10.1038/s41467-023-43178-2
+2 1
+0
+−1
+−2
+[0 - 0.25]
+LHP1 peak
+[0 - 2000]
+JW1 K27 peak
+[0 - 2000]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 1.00] lhp1-abd RNA
+Fig.5|Striperustinfectioninducessubgenome-diversifieddefensegene characterizedandlabeledinpanel(d).cEnrichedfunctionaldomainsamongthe
+expressionbyremovingH3K27me3.aEnrichmentofTalhp1-abd-inducedgenes geneswithH3K27me3levelscommonlyoruniquelydecreasedinTalhp1-abd.
+amongthegenesmorehighlyexpressedinsamplesresistanttovariouspathogens dStriperust-inducedchangesintheexpressionofgenes.Reporteddefensegenes
+(representedbydifferentcolors)thaninthecorrespondingsusceptiblesamples. markedinpanel(b)arelabeled.eGenomictracksillustratingsubgenome-
+bScatterplotrepresentingH3K27me3changespost-inoculationandintheTalhp1- diversifieddefensegeneexpressionandH3K27me3changesinTalhp1-abd.
+abdmutant.Reporteddefensegenesaremarkedinredandtheirexpressionis
+NatureCommunications|( 2023)1 4:7538 8
+
+=== Page 9 ===
+lhp1-abd
+4000
+2000
+0
+JW1 lhp1-abd
+expressedinnumerousothertypesofcancer60,61.Theoncogenicrole DeliberatemanipulationofLHP1-mediatedepigeneticbuffering
+ofPcGsisunderincreasedscrutinybecauseofthepotentialutilityof potentiallyreleaseslatentgeneticdiversity
+theseproteins for developing cancer therapeutics60,61. However,the The findings presented herein provide intriguing insights relevant to
+underlying mechanism remains unclear and may primarily involve exploitingintrinsicimmunitytoenhancedefenses.Identifyingresistance
+transcriptionalrepression61.Itwillbeinterestingtoseewhetherour genesorlociinwildrelativesandintroducingthemintomodernculti-
+findings regarding the translation of genetic diversity to environ- varshasbeenthemainstrategyusedtoimprovecommonwheatdefense
+mental plasticity and adaptive evolution via the buffering effect of responses.Itisthoughtthatcommon wheatlackssufficientdiversity
+PcGsareapplicabletocancercells. to cope with environmental stresses because of polyploidy-related
+AGW
+6000
+4000
+2000
+JW1
+BAD
+JW1 lhp1-abd
+a
+b
+JW1
+c
+JW1 lhp1-abd
+lhp1-abd
+mc
+1
+Article https://doi.org/10.1038/s41467-023-43178-2
+Fig.6|CRISPR–Cas9-mediatedinactivationofthreehomoeoallelesofLHP1 SD=472.Horizontallinesinboxplotsshowmedian,hingesshowIQR,whiskers
+confersresistancetostriperust.aPstgrowthinwild-typeandTalhp1-abdplants show1.5×IQR,pointsbeyond1.5×IQRpasthingeareshown.cLeft:HO accu-
+2 2
+at2dpi(stainedwithwheatgermagglutininconjugatedtoAlexa-488);bar,1cm. mulationinwheatleavesat2dpirevealedbyDABstaining;bar,20µm.Right:
+bLeft:wild-typeandTalhp1-abdplantsinoculatedwithPstCYR32andphoto- quantificationofH2O2accumulationininfectedJW1andTalhp1-abdleavesat2dpi
+graphedat14dpi;bar,50µm.Right:quantificationofPstgrowthininfectedJW1and byDABstaining(n=40).ForJW1,meanvalue=1999,median=1683,SEM=178,
+Talhp1-abdleavesat2dpibywheatgermagglutininstaining.Valuesrepresentthe SD=1128;ForTalhp1-abd,meanvalue=2945,median=2696,SEM=234,SD=1481.
+mean±SD(errorbars)(n=40).ForJW1,meanvalue=1563,median=1468, Boxplotsdefinitionisthesameas(b).
+SEM=100,SD=629;ForTalhp1-abd,meanvalue=1227,median=1101,SEM=75,
+NatureCommunications|( 2023)1 4:7538 9
+
+=== Page 10 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+waterfor3daysat22°C,afterwhichthegerminatedseedswithresi-
+Normal Pathogen infection
+dualendospermweretransferredtosoil.Theseedlingswerecultivated
+Subgenome-diversified genes Subgenome-diversified genes underlong-dayconditions.
+Constructsforgeneeditingandwheattransformation
+A A TomodifyallthreeTaLHP1copies,weusedtwosgRNAsthattarget
+LHP1-mediated
+B H3K27me3 B conserved regions (target1: AGGTCCTATGGCAAGCGCAA, target2:
+GAGCAAGCAGCAGGAGAGGT). The sgRNAs were identified by
+D D CasOT63.Synthesizedoligosfortarget-specificsgRNAswereannealed
+andclonedintothepBUE411vector.
+developmental plasticity
+neutral variation non-neutral variation Agrobacteriumtumefaciens-mediatedcommonwheat
+stress transformation
+epigenetic barrier
+Aftersequencingthetargetsites,thebinaryvectorwastransformed
+into the wheat cultivar JW1 by Agrobacterium tumefaciens-mediated
+evolutionary direction transformation64,65. Briefly, wheat spikes were collected at anthesis,
+harvested 14–16 days postanthesis (DPA) and sterilized with 75%
+ethanolfor30s,thenwith1%sodiumhypochlorite(NaClO)for15min,
+su a b c g c e u n m om ul e a t d io iv n e o rs f ity andfinallyrinsed5timeswithsterilewaterunderasepticconditions.
+adaptive evolution ImmatureembryoswereisolatedandincubatedwithAgrobacterium
+strain EHA 105 for 5min. After cocultivation at 25°C for 2 days in
+Fig.7|ModelillustratingtheLHP1-mediatedconditionalrepressionof darkness,theembryonicaxeswereremovedwithascalpel,andthe
+subgenome-diversifieddefenses,whichleadstodevelopmentalplasticityand scutellaweretransferred onto plates.After 5 days, the tissues were
+facilitatesadaptiveevolutioninallopolyploidwheat.Theexpressionof thentransferredtocallusselectionmediumfor2weeks.Theimmature
+subgenome-diversifiedgenesisrepressedbyLHP1-mediatedH3K27me3under
+embryoswerethenplacedonaninductionmediumfor3weeks.The
+normalconditions,whichprotectsnormaldevelopmentfromstochasticenviron- calliwerethendifferentiatedundercontinuousillumination(5000lx)
+mentalchangesandpromotesneutralornearlyneutralvariations.Understress with fluorescent lights at25°C for 14 days.The regenerated shoots
+conditions,theepigeneticrepressioniseliminatedandthehiddensubgenome
+weretransferredtotherootelongationmedium.Therootedplantlets
+diversificationismanifested,therebyfacilitatingthetimelyfixationoffavorable
+werethentransferredintopotsandgrowningrowthchambers,where
+changesindifferentevolutionaryniches.Theextensivediversificationofallopo-
+theywerecultivatedatatemperatureof20°Cwithalightintensity
+lyploidwheatincreasesthelikelihoodthepopulationwillbepushedupwardonthe
+strongerthan60,000lxandanighttemperatureof16°C.Transgenic
+adaptivelandscape.Thus,LHP1helpsprotectandpotentiallypromotetheaccu-
+mulationofsubgenomicdiversity,whilealsoensuringappropriateresponsesto wheat plants were generated by Professor Genying Li (Shandong
+environmentalstimuli,leadingtodevelopmentalplasticityandfacilitatingadaptive AcademyofAgriculturalSciences,China).
+evolutioninpolyploidwheat.
+Mutantscreening
+Todeterminetheeditingefficiency,weamplifiedthetwotargetsitesin
+bottlenecks31.Thegenomesofwheatandothercropscontainalarge T transgenicplantsforSangersequencingand foundthatthefirst
+0
+proportionofinactiveorsilentgeneticloci,manyofwhicharerelatedto targetsitewasnotedited,andthesecondtargetsitewaseditedinall
+key agronomic traits and stress resistance and would considerably threesubgenomes.Therefore,inthesubsequentgenotyping,weused
+increasegeneticdiversityifproperlymodulated62.Inthecurrentstudy, Hi-TOM66(http://hi-tom.net/hi-tom/)todetectonlythesecondtarget
+we demonstrated that although the common wheat cultivar ‘JW1’ is sites. We amplified the second target site with site-specific primers
+highlysusceptibletostriperust,modifyinganepigeneticfactorissuf- (forward: GGAGTGAGTACGGTGTGCCGTTCAGATCCTCGGTCTCT,
+ficientforconferringresistancetostriperust.Thecustomizedremoval reverse: gagttggatgctggatggATTTGAGCTGCCCTCCTGTGT, tsingke),
+of gatekeepers provides a strategy for activating otherwise silent then the products of the first-round PCR were sent to Hi-TOM
+intrinsic defense responses. In addition, manipulating the epigenetic sequencing.Weselectedtwohomozygousmutants(lhp1-abd-18and
+buffering system may facilitate the detection of key defense-related lhp1-abd-19)thatresultedinprematureterminationoftheLHP1pro-
+genesthatarecurrentlyhiddeninthewheatgenome. tein for further research. The results in the main text are obtained
+Theintroductionofanexternalsuperioralleledoesnotnecessa- usinglhp1-abd-19.Allmajorconclusionsareconsistentusingtheother
+rilyresultinrobustsuperiorphenotypesinallenvironments.Ourdata mutant line (Supplementary Figs. 6–9). All data were generated in
+suggestthatLHP1isanepigeneticgatekeeperresponsivetoenviron- biologicalduplicates(SupplementaryData2).
+mentalchangesandmayultimatelydeterminethesuccessfulpheno-
+typicexpressionoflatentgeneticdiversity.Furthercharacterizingthe Pucciniastriiformisf.sp.triticiinoculations
+epigenetic buffering specificity may promote the adaptation of WecollectedfreshurediosporesofPstraceCYR32fromtheleavesof
+superiorallelesindifferenthostsandvariousecologicalniches. wheat cultivar MingXian169. We dispersed the fresh spores in tap
+Takentogether,thefindingsofthisstudyimplythatthedeliberate water and spreadequal contents on the second leafof control and
+manipulation of the epigenetic-based storage, buffering, and occa- transgenicwheatplants.Theinfectedplantswereincubatedinahumid
+sional release of genetic variations will facilitate the detection and chamberovernightat16°Cinthedark.Wetransferredtheinfected
+exploitationofusefulsilentlociinmoderncultivarsandpromotethe plantstoagrowthchamber(16°Cat16hlight/8hdark,80%RH)to
+breedingofimprovedcropsandfoodsustainability. allowthegrowthofrustpathogens.At48hpost-inoculation(hpi),we
+stained the leaf samples with 3’,3’-diaiminobenzidine (DAB) (Merck
+Methods Sigma‒Aldrich,Shanghai,China)toexaminetheaccumulationofH O .
+2 2
+Plantmaterialsandgrowthconditions Onlythesitewhereanappressoriumhadformedoverastomawas
+Commonwheat(Triticumaestivum)variety‘JW1’seedsweresurface- consideredasuccessfulpenetration.WestainedthePsthyphaewith
+sterilizedviaa10-minincubation in30%H O andthenthoroughly wheatgermagglutininconjugatedtoAlexa-488(Invitrogen,Waltham,
+2 2
+washedfivetimeswithdistilledwater.Theseedsweregerminatedin MA,USA)67.At14dpi,wescannedthePst-infectedleavestoexamine
+NatureCommunications|( 2023)1 4:7538 10
+
+=== Page 11 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+thephenotypesandcountthePsturedialpustulenumber.Wethen performtheleastabsoluteshrinkageandselectionoperator(LASSO)
+extractedgenomicDNAandquantifiedthefungalbiomassbyquan- regressionmodelanalysisforfeatureselection:
+titative PCR (with primers PstEF1-F: TTCGCCGTCCGTGATATGAGA-
+CAA; PstEF1-R: ATGCGTATCATGGTGGTGGAGTGA; TaEF-S: TGG (cid:1) (cid:3) XM
+TGTCATCAAGCCTGGTATGGT; TaEF-AS: ACTCATGGTGCATCTCAA
+log Y
+i
+= β
+j
+A
+ij
++γ ð1Þ
+CGGACT)68. j=1
+whereY isthediversityforgenei,A isthejthfactorthattargetstheith
+i ij
+ChIPandRNAsamplepreparation geneandβ isthefittedcoefficientforthejthfactor.Misthetotal
+j
+At the two-leaf stage, seedling leaves of 14-day Pst-inoculated and numberoffactors.γistheintercepttermcalculatedbythemodel.The
+controlwereeitherfrozeninliquidnitrogenforanRNAisolationstep goalofthealgorithmistominimize:
+or vacuum-infiltrated with a formaldehyde cross-linking solution
+!
+(0.4Msucrose,10mMTris[pH8],1mMEDTA,1%formaldehyde)for XN XM 2 XM
+theChIPassay. y i (cid:2) A ij β j +λ jβ j j ð2Þ
+i=1 j=1 j=1
+ChIP-seqassay
+Crosslinked materials were ground into fine powder with liquid where λ controls the strength of the L1 penalty. N is the total
+nitrogen, resuspended in ChIP Lysis Buffer 1 (CLB1: 50mM HEPES numberof.
+[pH7.5],150mMNaCl,1mMEDTA,1%TritonX-100,10%glycerol,1x LASSO analysis combined with 10-fold cross-validations was
+inhibitor cocktail, 0.035% 2-mercaptoethanol) and incubated for conducted to choose the most useful predictive features, and the
+60minwithrotationat4°C.Afterincubation,thenucleuswascol- modelfamilyweusedwas“binomial”.
+lectedafterfilteringthemixturethrougha40-µmstrainer,centrifu-
+gingat3000×g for 30min at4°Cina swinging bucketrotor and LHP1ChIP-seqassayinwheatprotoplasts
+removingthesupernatant.ThenucleuswaswashedtwicewithChIP ChIP assays using JW1 leaf protoplasts were performed. JW1 plants
+Lysis Buffer 2 (CLB2: 50mM HEPES [pH 7.5], 150mM NaCl, 1mM weregrownonsoilunder16hlight/8hdarkconditionsfor2weeks
+EDTA,1%TritonX-100,10%glycerol,1xinhibitorcocktail).DNAwas beforeprotoplastisolation.Approximately30µgofpMD19-Tplasmids
+shearedbysonicationtoapproximately300-to500-bpfragments. containing p35S:3flag-TaLHP1-B DNA were transfected into leaf pro-
+After centrifugation (10min at 13,000rpm), the supernatant was toplastsusingthePEG-mediatedtransfectionmethod.Afterincubat-
+preclearedwith40μlsalmonsperm(SS)DNA/ProteinAagarosefor ing the protoplasts at room temperature for 48h under dark
+60min at 4°C. After 2min of centrifugation at 500×g, the super- conditions,theprotoplastswerecrosslinkedwith1%formaldehydein
+natantwastransferredtoasiliconizedtube,and10μloftheappro- W5solutionfor10minoniceandquenchedwith32µl2Mglycinefor
+priateantibody(H3trimethyl-Lys27(ABclonal,A2363),H3trimethyl- 5min.Protoplastswerecollectedbycentrifugingat600×gfor2min
+Lys4(Abcam,Cambridge,England),andH3acetyl-Lys9(Millipore)) at 4°C, washed with 500µl W5 solution once and collected again.
+wasadded.Afterincubationovernightwithrotation,40μlSSDNA/ Protoplasts were lysed in 120µl of room temperature lysis buffer
+ProteinAagarosewasadded,andincubationcontinuedfor1h.The (50mMTris-HClpH8.0,10mMEDTA,1%(wt/vol)SDS,1mMPMSF,1X
+agarosebeadswerethenwashedwith1mlofeachofthefollowing: protease inhibitor cocktail) by vortexing. Total lysates containing
+Lowsaltbuffer(50mMHEPES[pH7.5],150mMNaCl,1mMEDTA), chromatinweresubjectedtosonicationbyBioruptoruntilthechro-
+Highsaltbuffer(50mMHEPES[pH7.5],635mMNaCl,1mMEDTA), matinwasfragmentedinto300-to500-bpfragments.Another400µl
+LiCl wash buffer (0.25M LiCl, 0.5% NP-40, Tris-HCl [pH 8], 1mM RIPAChIPbuffer(10mMTris-HClpH7.5,140mMNaCl,1mMEDTA,
+EDTA),and1×TE(10mMTris-HCl[pH8],1mMEDTA).Theimmu- 0.5mMEGTA1%(vol/vol)TritonX-100,0.1%(wt/vol)SDS,0.1%(wt/vol)
+nocomplexeswereelutedfromthebeadswith400μl1%SDS,0.1M Na deoxycholate, 1mM PMSF, 1X protease inhibitor cocktail) was
+NaHCO .Atotalof20μlof5MNaClwasthenaddedtoeachtube,and added to the lysates.The lysates were centrifuged at12,000×g for
+3
+crosslinkswerereversed byincubationat65°Cfor5–6h. Residual 10min at 4°C, and the supernatant was transferred to a new tube.
+proteinwasdegradedbytheadditionof20μgProtK(in10mMEDTA Another 410µl of RIPA ChIP buffer was mixed with the remaining
+and 40mM Tris [pH 8.0]) at 45°C for 1h, followed by phenol/ pellet,andcentrifugation,asdescribedabove,wasperformedagainto
+chloroform/isoamyl alcohol extraction and ethanol precipitation. obtainthesecondsupernatant.Thetworoundsofsupernatantwere
+Pellets were washed with 70% EtOH and resuspended in 30μl TE pooled,andthevolumewasbroughtto1mlwithRIPAChIPbuffer.
+buffer. More than 10ng ChIP DNA was used to prepare each Keep 100µl of chromatin as 10% input. Then, 20µl agarose beads
+sequencing sample. Libraries were constructed and sequenced by conjugatedwithanti-Flagantibody(A2220,Sigma)wereaddedtothe
+Novogene (Beijing, China). The libraries were sequenced with the chromatinsuspensionandincubatedfor2hat4°C.Afterbindingwith
+IlluminaNovaSeq6000systemtoproduce150-bppaired-endreads. chromatin, the beads were subsequently washed twice with RIPA
+For spike-in ChIP, chromatin from Arabidopsis was used as a buffer (10mM Tris-HCl pH 7.5, 140mM NaCl, 1mM EDTA, 0.5mM
+spike-in control. Briefly, fragmented chromatin from all samples EGTA1%(vol/vol)TritonX-100,0.1%(wt/vol)SDS),LiClbuffer(0.25M
+(including wheat and Arabidopsis) was isolated according to the LiCl,1%(wt/vol)Nadeoxycholate,10mMTris-HClpH8.0,1%NP-40,
+normalChIPprotocol.Then,40µlofchromatinfromallsampleswas 1mMEDTA)once,andTE(10mMTris-HClpH8.0,10mMEDTA)buffer
+reverse-crosslinked, digested with proteinase K, and subjected to once.Theprotein‒DNAcomplexeswereelutedfrombeadsbyadding
+DNApurification.TheconcentrationofpurifiedDNAwasmeasured 150µlofcompleteelutionbuffer(20mMTris-HClpH7.5,5mMEDTA,
+with Qubit dsDNA High-Sensitivity Assays (Invitrogen). Depending 50mMNaCl,1%(wt/vol)SDS,50mg/mlproteinaseK)for2hat68°C
+on the DNA concentration of each sample, chromatin from Arabi- withagitationat1300rpm.Theeluatewasthentransferredtoanew
+dopsisandwheataremixedtogetherinaratioof1:100forimmuno- tube.Thebeadswereelutedagainwith150µlofelutionbuffer(20mM
+precipitation. The rest of the procedures are the same as the Tris-HClpH7.5,5mMEDTA,50mMNaCl)for5min.Thetworoundsof
+normalChIP. eluateswerecombined.Duringtheelutionstep,theinputDNAwas
+prepared by adding 200µl elution buffer and 7.5µl proteinase K
+LASSOregressionanalysis (20mg/ml)andincubatingat68°Cfor2h.ChIPDNAwasextracted
+Todeterminewhichofthe191factorswouldbeusefulforpredicting with phenol:chloroform (1:1), precipitated with ethanol and resus-
+subgenome-diversified genes, we used the R package glmnet69 to pended in TE buffer to prepare the ChIP-seq library using the
+NatureCommunications|( 2023)1 4:7538 11
+
+=== Page 12 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+ThruPLEXDNA-seqKit.ThelibrariesweresequencedwithHiseq-PE150 homologousregionsacrossthreesubgenomes(homo3)ortwosub-
+toproduce150bppaired-endreadsbyNovogene(Beijing,China). genomes (homo2). Regions that were not aligned to another two
+subgenomesweredefinedasspecificregions(specific).Subgenome-
+ProcessingofChIP-SeqandRNA-seqdata syntenic regions were detected using MCScanX (python version)81,
+Sequencing reads werecleaned with fastp (version 0.20.0)70, which with homologous regions localized to syntenic regions defined as
+eliminatedbaseswithlow-qualityscores(<25)andirregularGCcon- homoeo3,i.e.,syntenichomo3regions.Accordingly,35%,15%,51%,and
+tents,sequencingadapters,andshortreads.Theremainingcleaned 16%ofthegenomicregionsweredefinedasspecific,homo2,homo3,
+readsweremappedtotheInternationalWheatGenomeSequencing andhomoeo3,respectively.
+Consortium (IWGSC) reference sequence (version 1.0) with the
+Burrows–Wheeler Aligner (version 0.7.17-r1188)71 for wheat ChIP Nucleotidediversitycalculation
+sequencing.Forspike-inChIP-seq,cleanedreadsweremappedtothe Nucleotidediversity(π)wascalculatedfroma100bpslidingwindow
+mergedgenomeofcommonwheat(IWGSC)andArabidopsisthaliana anda100bpstepusingVCFtools(v0.1.13)82basedonatotalof100
+(TAIR10).TheHISAT2program(version2.2.1)72wasusedformapping representative whole-genome resequenced hexaploid wheat
+theRNAsequencing(RNA-seq)readstothereferencesequences. accessions83.
+TheMACS(version2.2.6)73programwasusedtoidentifytheread-
+enrichedregions(peaks)oftheChIP-SeqdatawiththecutoffP<1e−10. Statisticsandreproducibility
+Toquantifygeneexpressionlevels,thefeatureCountprogramofthe We have replicates for alldata generated from wildtype, including
+Subreadpackage(version2.0.0)74wasusedtodeterminetheRNA-seq RNA-seq before and after pathogen treatment, H3K27me3 ChIP-seq
+readdensityforthegenes.Tocompareexpressionlevelsacrosssam- before and after pathogen inoculation, H3K27me3 ChIP-seq in leaf
+plesandgenes,theRNA-seqreaddensityofeachgenewasnormalized protoplast,andChIP-seqofLHP1-bindinglociinleafprotoplast(Sup-
+basedontheexonlengthinthegeneandthesequencingdepth(i.e., plementaryData2).Wehave2independentmutantlines.Themain
+fragmentsperkilobaseofexonmodelpermillionmappedreads).To resultswerereproducedinthisstudy(SupplementaryFigs.6–9).No
+quantify histone markers across genes for the figure prepared with statisticalmethodwasusedtopredeterminethesamplesize.Nodata
+IntegrativeGenomicsViewer75,thenumberofreadsateachposition were excluded from the analyses;the experiments were not rando-
+wasnormalizedagainstthetotalnumberofreads(readspermillion mized; the investigators were not blinded to allocation during
+mapped reads). For spike-in ChIP-seq, the number of reads ateach experimentsandoutcomeassessment.
+positionwasnormalizedagainstthetotalnumberofreadsmappedto
+A.thaliana(reference-adjustedreadspermillion,RRPM).TheedgeR Reportingsummary
+program76wasusedtodetectdifferentiallyexpressedgenesbasedon Further information on research design is available in the Nature
+the combined criteria: |log fold-change|> 1 and FDR PortfolioReportingSummarylinkedtothisarticle.
+2
+(Benjamini–Hochbergcorrected)<0.05.TheMAnorm2package77was
+used for the quantitative comparison of ChIP-Seq signals between Dataavailability
+sampleswiththefollowingcriteria:|Mvalue|>1andP<0.05.Forspike- The ChIP-Seq and RNA-seq data generated in this study have been
+inChIP-seq,thevalueofRRPMwasusedtocomparesignalsbetween submittedtotheNCBIGeneExpressionOmnibus(GEO;https://www.
+sampleswiththefollowingcriteria:|log fold-change|>1andRRPM>5. ncbi.nlm.nih.gov/geo/) under accession number GSE218538 (https://
+2
+www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218538).Tracksfor
+Identificationofsc-triadsandnon-sc-homoeologs all sequencing data can be visualized through our local genome
+Orthofinder78wasusedtoidentifythehomologousgenesbetweenA. browser (http://bioinfo.sibs.ac.cn/LHP1_jbrowse/). The histone ChIP-
+thaliana,Zeamays,Oryzasativa,Brachypodiumdistachyon,Hordeum seqdataofChineseSpring(CS)seedlingsusedinthisstudyareunder
+vulgare,Secalecereale,Triticumurartu,andAegilopstauschii.Triticum accession numbers GSE139019 and GSE121903 in the NCBI GEO
+turgidum,T.aestivum.Eachsubgenomewastreatedasanindividual database25,26.TheH3K27me3ChIP-seqdataforOryzasativaandAra-
+genome. The orthogroups with only one copy in each subgenome bidopsisthalianausedinthisstudyweredownloadedfromtheNCBI
+(1:1:1) were defined as sc-triads, and others were defined as non-sc- GEO database (accession numbers GSE67322 and GSE142462)38,84.
+homoeologs.TheGOtermscuratedbyGOMAP79andproteindomains RNA-seq used in Fig. 5a were obtained from NCBI SRA database
+ofInterprowereusedtodetecttheover-representedfunctionalterms (accession numbers PRJEB12358, PRJEB24686, PRJNA263755,
+and domains associated with the sc-triads and non-sc-homoeologs. PRJNA289545, PRJNA401295, PRJNA428316, PRJNA450087,
+EnrichedGOtermsandInterprodomainswerevisualizedusingGephi PRJNA595999, PRJNA613349, PRJNA630776, PRJNA664832,
+(version0.9.2)80. PRJNA718488,PRJNA749387).ThefunctionalgenesofT.aestivumwere
+downloaded from WheatOmics (http://wheatomics.sdau.edu.cn/
+Phylostratigraphicanalysis genes/)85. B. distachyon genomes were obtained from Phytozome
+Genesweredividedinto9groupsbyusingthegenomicphylostrati- (v12)86.O.sativafromRAP-DB87.Z.maysfromMaizeGDB88.A.thaliana
+graphicapproach44.Accordingtotheevolutionaryrelationshipofthe fromTAIR89.H.vulgareandT.turgidumfromthePlantGenomicsand
+abovespecies,genesofT.aestivumwithhomologousrelationshipsto PhenomicsResearchDataRepository90.S.cerealewasobtainedfrom
+A.thalianawereidentifiedasphylostrata1(PS1).GenesofT.aestivum the Chinese National Genomics Data Center91. T. urartu from
+withhomologousrelationshipstoZ.maysandabsentinA.thaliana MBKBase92.A.tauschiifromtheEnsemblPlantsdatabase(Aet_v4.0)93.
+were identified asPS2. Genes of T. aestivum with homologous rela-
+tionships to O. sativa and absent in A. thaliana and Z. mays were Codeavailability
+identified as PS3. The genes of PS4 to PS9 were categorized in the Scriptsareavailableathttps://github.com/yuyun-zhang/hexa_LHP1.
+sameway.
+References
+Detectionofsubgenome-homologousandsubgenome-specific 1. VandePeer,Y.,Mizrachi,E.&Marchal,K.Theevolutionarysig-
+regions nificanceofpolyploidy.Nat.Rev.Genet.18,411–424(2017).
+Todeterminethehomologousregionsacrosssubgenomes,weused 2. Schranz,M.E.,Mohammadin,S.&Edger,P.P.Ancientwhole
+the subgenome alignment results generated by NUCmer. The reci- genomeduplications,noveltyanddiversification:theWGDRadia-
+procalalignedregionsthatwerelongerthan400bpweredefinedas tionLag-TimeModel.Curr.Opin.PlantBiol.15,147–153(2012).
+NatureCommunications|( 2023)1 4:7538 12
+
+=== Page 13 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+3. VandePeer,Y.,Ashman,T.L.,Soltis,P.S.&Soltis,D.E.Polyploidy: 28. Monroe,J.G.etal.MutationbiasreflectsnaturalselectioninAra-
+anevolutionaryandecologicalforceinstressfultimes.PlantCell bidopsisthaliana.Nature602,101–105(2022).
+33,11–26(2021). 29. Habig,M.,Lorrain,C.,Feurtey,A.,Komluski,J.&Stukenbrock,E.H.
+4. Jiao,Y.etal.Ancestralpolyploidyinseedplantsandangiosperms. Epigeneticmodificationsaffecttherateofspontaneousmutations
+Nature473,97–100(2011). inapathogenicfungus.Nat.Commun.12,5869(2021).
+5. Akagi,T.,Jung,K.,Masuda,K.&Shimizu,K.K.Polyploidybeforeand 30. Stajic,D.,Perfeito,L.&Jansen,L.E.T.Epigeneticgenesilencing
+afterdomesticationofcropspecies.Curr.Opin.PlantBiol.69, altersthemechanismsandrateofevolutionaryadaptation.Nat.
+102255(2022). Ecol.Evol.3,491–498(2019).
+6. Pont,C.etal.Tracingtheancestryofmodernbreadwheats.Nat. 31. Dubcovsky,J.&Dvorak,J.Genomeplasticityakeyfactorinthe
+Genet.51,905–911(2019). successofpolyploidwheatunderdomestication.Science316,
+7. Cheng,F.etal.Generetention,fractionationandsubgenomedif- 1862–1866(2007).
+ferencesinpolyploidplants.Nat.Plants4,258–268(2018). 32. Levy,A.A.&Feldman,M.Evolutionandoriginofbreadwheat.Plant
+8. Emery,M.etal.Preferentialretentionofgenesfromoneparental Cell34,2549–2567(2022).
+genomeafterpolyploidyillustratesthenatureandscopeofthe 33. Ranstam,J.&Cook,J.A.LASSOregression.Br.J.Surg.105,
+genomicconflictsinducedbyhybridization.PLoSGenet.14, 1348(2018).
+e1007267(2018). 34. Gaudin,V.etal.MutationsinLIKEHETEROCHROMATINPROTEIN1
+9. Comai,L.Theadvantagesanddisadvantagesofbeingpolyploid. affectfloweringtimeandplantarchitectureinArabidopsis.Devel-
+Nat.Rev.Genet.6,836–846(2005). opment128,4847–4858(2001).
+10. McClintock,B.Thesignificanceofresponsesofthegenometo 35. Zhang,X.etal.TheArabidopsisLHP1proteincolocalizeswithhis-
+challenge.Science226,792–801(1984). toneH3Lys27trimethylation.Nat.Struct.Mol.Biol.14,
+11. Zhang,H.etal.Persistentwhole-chromosomeaneuploidyisgen- 869–871(2007).
+erallyassociatedwithnascentallohexaploidwheat.Proc.NatlAcad. 36. Turck,F.etal.ArabidopsisTFL2/LHP1specificallyassociateswith
+Sci.USA110,3447–3452(2013). genesmarkedbytrimethylationofhistoneH3lysine27.PLoS
+12. Soltis,P.S.,Marchant,D.B.,VandePeer,Y.&Soltis,D.E.Polyploidy Genet.3,e86(2007).
+andgenomeevolutioninplants.Curr.Opin.GenetDev.35, 37. Veluchamy,A.etal.LHP1regulatesH3K27me3spreadingand
+119–125(2015). shapesthethree-dimensionalconformationoftheArabidopsis
+13. Waddington,C.H.Canalizationofdevelopmentandtheinheritance genome.PLoSONE11,e0158936(2016).
+ofacquiredcharacters.Nature150,563–565(1942). 38. Wang,H.etal.Arabidopsisflowerandembryodevelopmental
+14. Queitsch,C.,Sangster,T.A.&Lindquist,S.Hsp90asacapacitorof genesarerepressedinseedlingsbydifferentcombinationsof
+phenotypicvariation.Nature417,618–624(2002). Polycombgroupproteinsinassociationwithdistinctsetsofcis-
+15. Waddington,C.H.Geneticassimilationofanacquiredcharacter. regulatoryelements.PLoSGenet.12,e1005771(2016).
+Evolution7,118–126(1953). 39. Wu,K.etal.Enhancedsustainablegreenrevolutionyieldvia
+16. Gardiner,L.J.etal.Hiddenvariationinpolyploidwheatdriveslocal nitrogen-responsivechromatinmodulationinrice.Science367,
+adaptation.GenomeRes.28,1319–1332(2018). eaaz2046(2020).
+17. Wendel,J.F.,Lisch,D.,Hu,G.&Mason,A.S.Thelongandshortof 40. Xiao,J.etal.Cisandtransdeterminantsofepigeneticsilencingby
+doublingdown:polyploidy,epigenetics,andthetemporaldynam- Polycombrepressivecomplex2inArabidopsis.Nat.Genet.49,
+icsofgenomefractionation.Curr.Opin.Genet.Dev.49,1–7(2018). 1546–1552(2017).
+18. Song,Q.&Chen,Z.J.Epigeneticanddevelopmentalregulationin 41. Zhou,Y.etal.TeloboxmotifsrecruitCLF/SWN-PRC2forH3K27me3
+plantpolyploids.Curr.Opin.PlantBiol.24,101–109(2015). depositionviaTRBfactorsinArabidopsis.Nat.Genet.50,
+19. Liu,C.etal.GeneticandepigeneticmodificationstotheBBAA 638–644(2018).
+componentofcommonwheatduringitsevolutionaryhistoryatthe 42. Questa,J.I.,Song,J.,Geraldo,N.,An,H.&Dean,C.Arabidopsis
+hexaploidlevel.PlantMol.Biol.88,53–64(2015). transcriptionalrepressorVAL1triggersPolycombsilencingatFLC
+20. Madlung,A.&Wendel,J.F.Geneticandepigeneticaspectsof duringvernalization.Science353,485–488(2016).
+polyploidevolutioninplants.CytogenetGenomeRes.140, 43. Yuan,W.etal.Aciscoldmemoryelementandatransepigenome
+270–285(2013). readermediatePolycombsilencingofFLCbyvernalizationinAra-
+21. Ramirez-Gonzalez,R.H.etal.Thetranscriptionallandscapeof bidopsis.Nat.Genet.48,1527–1534(2016).
+polyploidwheat.Science361,eaar6089(2018). 44. Domazet-Loso,T.,Brajkovic,J.&Tautz,D.Aphylostratigraphy
+22. Pfeifer,M.etal.Genomeinterplayinthegraintranscriptomeof approachtouncoverthegenomichistoryofmajoradaptationsin
+hexaploidbreadwheat.Science345,1250091(2014). metazoanlineages.TrendsGenet.23,533–539(2007).
+23. Yuan,J.etal.Openchromatininteractionmapsrevealfunctional 45. Ye,R.etal.Glucose-drivenTOR-FIE-PRC2signallingcontrolsplant
+regulatoryelementsandchromatinarchitecturevariationsduring development.Nature609,986–993(2022).
+wheatevolution.GenomeBiol.23,34(2022). 46. Zhang,J.&Yang,J.R.Determinantsoftherateofproteinsequence
+24. Jordan,K.W.,He,F.,deSoto,M.F.,Akhunova,A.&Akhunov,E. evolution.Nat.Rev.Genet.16,409–420(2015).
+Differentialchromatinaccessibilitylandscaperevealsstructural 47. Nei,M.&Li,W.H.Mathematicalmodelforstudyinggeneticvaria-
+andfunctionalfeaturesoftheallopolyploidwheatchromosomes. tionintermsofrestrictionendonucleases.Proc.NatlAcad.Sci.USA
+GenomeBiol.21,176(2020). 76,5269–5273(1979).
+25. Li,Z.etal.Thebreadwheatepigenomicmaprevealsdistinct 48. Tock,A.J.etal.Crossover-activeregionsofthewheatgenomeare
+chromatinarchitecturalandevolutionaryfeaturesoffunctional distinguishedbyDMC1,thechromosomeaxis,H3K27me3,and
+geneticelements.GenomeBiol.20,139(2019). signaturesofadaptation.GenomeRes.31,1614–1628(2021).
+26. Wang,M.etal.Anatlasofwheatepigeneticregulatoryelements 49. Li,C.etal.WheatVRN1,FUL2andFUL3playcriticalandredundant
+revealssubgenomedivergenceintheregulationofdevelopment rolesinspikeletdevelopmentandspikedeterminacy.Development
+andstressresponses.PlantCell33,865–881(2021). 146,dev175398(2019).
+27. Zhang,Y.etal.Transposableelementsorchestratesubgenome- 50. Shitsukawa,N.etal.Geneticandepigeneticalterationamongthree
+convergentand-divergenttranscriptionincommonwheat.Nat. homoeologousgenesofaclassEMADSboxgeneinhexaploid
+Commun.13,6940(2022). wheat.PlantCell19,1723–1737(2007).
+NatureCommunications|( 2023)1 4:7538 13
+
+=== Page 14 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+51. Desaki,Y.,Kohari,M.,Shibuya,N.&Kaku,H.MAMP-triggeredplant 74. Liao,Y.,Smyth,G.K.&Shi,W.TheSubreadaligner:fast,accurate
+immunitymediatedbytheLysM-receptorkinaseCERK1.Journalof andscalablereadmappingbyseed-and-vote.NucleicAcidsRes.
+GeneralPlantPathology85,1–11(2019). 41,e108(2013).
+52. Fan,A.etal.HeterologousexpressionoftheHaynaldiavillosa 75. Thorvaldsdottir,H.,Robinson,J.T.&Mesirov,J.P.Integrative
+pattern-recognitionreceptorCERK1-Vinwheatincreasesresistance GenomicsViewer(IGV):high-performancegenomicsdata
+tothreefungaldiseases.TheCropJournal10,1733–1745(2022). visualizationandexploration.Brief.Bioinformatics14,178–192
+53. vanLoon,L.C.,Rep,M.&Pieterse,C.M.Significanceofinducible (2013).
+defense-relatedproteinsininfectedplants.Annu.Rev.Phytopathol. 76. Robinson,M.D.,McCarthy,D.J.&Smyth,G.K.edgeR:aBio-
+44,135–162(2006). conductorpackagefordifferentialexpressionanalysisofdigital
+54. Polturak,G.etal.Pathogen-inducedbiosyntheticpathwaysencode geneexpressiondata.Bioinformatics26,139–140(2010).
+defense-relatedmoleculesinbreadwheat.Proc.NatlAcad.Sci. 77. Tu,S.etal.MAnorm2forquantitativelycomparinggroupsofChIP-
+USA119,e2123299119(2022). seqsamples.GenomeRes.31,131–145(2021)
+55. Agenbag,G.M.,Pretorius,Z.A.,Boyd,L.A.,Bender,C.M.&Prins, 78. Emms,D.M.&Kelly,S.OrthoFinder:solvingfundamentalbiasesin
+R.Identificationofadultplantresistancetostriperustinthe wholegenomecomparisonsdramaticallyimprovesorthogroup
+wheatcultivarCappelle-Desprez.Theor.ApplGenet.125, inferenceaccuracy.GenomeBiol.16,157https://doi.org/10.1186/
+109–120(2012). s13059-015-0721-2(2015).
+56. Chen,X.&Kang,Z.(eds)Introduction:Historyofresearch,symp- 79. Wimalanathan,K.&Lawrence-Dill,C.J.GeneOntologyMeta
+toms,taxonomyofthepathogen,hostrange,distribution,and AnnotatorforPlants(GOMAP).PlantMethods.17,54(2021).
+impactofstriperust.StripeRust,1–33(Springer,2017). 80. Bastian,M.,Heymann,S.&Jacomy,M.Gephi:anopensource
+57. Atlasi,Y.&Stunnenberg,H.G.Theinterplayofepigeneticmarks softwareforexploringandmanipulatingnetworks.International
+duringstemcelldifferentiationanddevelopment.Nat.Rev.Genet. AAAIConferenceonWeblogsandSocialMedia.(2009).
+18,643–658(2017). 81. Tang,H.etal.Syntenyandcollinearityinplantgenomes.Science
+58. Mittler,R.,Zandalinas,S.I.,Fichman,Y.&VanBreusegem,F. 320,486–488(2008).
+Reactiveoxygenspeciessignallinginplantstressresponses.Nat. 82. Danecek,P.etal.ThevariantcallformatandVCFtools.Bioinfor-
+Rev.Mol.CellBiol.23,663–679(2022). matics27,2156–2158(2011).
+59. Meacham,C.E.&Morrison,S.J.Tumourheterogeneityandcancer 83. Guo,W.etal.OriginandadaptationtohighaltitudeofTibetansemi-
+cellplasticity.Nature501,328–337(2013). wildwheat.NatureCommun.11,5085(2020).
+60. Piunti,A.&Shilatifard,A.TherolesofPolycombrepressivecom- 84. Zhao,L.etal.Integrativeanalysisofreferenceepigenomesin20
+plexesinmammaliandevelopmentandcancer.Nat.Rev.Mol.Cell ricevarieties.NatCommun11,2658(2020).
+Biol.22,326–345(2021). 85. Ma,S.etal.WheatOmics:Aplatformcombiningmultipleomics
+61. Kim,K.H.&Roberts,C.W.TargetingEZH2incancer.Nat.Med.22, datatoacceleratefunctionalgenomicsstudiesinwheat.MolPlant.
+128–134(2016). 14,1965–1968(2021).
+62. Li,M.etal.ProvokingasilentRgeneinwheatgenomeconfers 86. Goodstein,D.M.etal.Phytozome:acomparativeplatformforgreen
+resistancetopowderymildew.PlantBiotechnol.J.20, plantgenomics.NucleicAcidsRes40,D1178–1186(2012).
+2039–2041(2022). 87. Sakai,H.etal.RiceAnnotationProjectDatabase(RAP-DB):aninte-
+63. Xiao,A.etal.CasOT:agenome-wideCas9/gRNAoff-target grativeandinteractivedatabaseforricegenomics.PlantCellPhy-
+searchingtool.Bioinformatics30,1180–1182(2014). siol.54,e6(2013).
+64. Wang,K.,Liu,H.,Du,L.&Ye,X.Generationofmarker-freetrans- 88. Portwood,J.L.,2ndetal.MaizeGDB2018:themaizemulti-genome
+genichexaploidwheatviaanAgrobacterium-mediatedco- geneticsandgenomicsdatabase.NucleicAcidsRes.47,
+transformationstrategyincommercialChinesewheatvarieties. D1146–D1154(2019).
+PlantBiotechnol.J.15,614–623(2017). 89. Berardini,T.Z.etal.TheArabidopsisinformationresource:Making
+65. Yamamori,M.Amylosecontentandstarchpropertiesgenerated andminingthe"goldstandard"annotatedreferenceplantgenome.
+byfivevariantWxallelesforgranule-boundstarchsynthasein Genesis.53,474–485(2015)
+commonwheat(TriticumaestivumL.).Euphytica165, 90. Arend,D.etal.PGPrepository:aplantphenomicsandgenomics
+607–614(2009). datapublicationinfrastructure.Database(Oxford,2016).
+66. Liu,Q.etal.Hi-TOM:aplatformforhigh-throughputtrackingof 91. Li,G.etal.Ahigh-qualitygenomeassemblyhighlightsryegenomic
+mutationsinducedbyCRISPR/Cassystems.Sci.ChinaLifeSci.62, characteristicsandagronomicallyimportantgenes.Nat.Genet.53,
+1–7(2019). 574–584(2021).
+67. Ayliffe,M.etal.Nonhostresistanceofricetorustpathogens.Mol. 92. Ling,H.Q.etal.GenomesequenceoftheprogenitorofwheatA
+PlantMicrobeInteract.24,1143–1155(2011). subgenomeTriticumurartu.Nature557,424–428(2018).
+68. Cheng,Y.etal.CharacterizationofproteinkinasePsSRPKL,anovel 93. Luo,M.C.etal.GenomesequenceoftheprogenitorofthewheatD
+pathogenicityfactorinthewheatstriperustfungus.Environ. genomeAegilopstauschii.Nature551,498–502(2017).
+Microbiol.17,2601–2617(2015).
+69. Friedman,J.,Hastie,T.&Tibshirani,R.Regularizationpathsfor Acknowledgements
+generalizedlinearmodelsviacoordinatedescent.J.Stat.Softw.33, ThisstudywassupportedbyStateKeyLaboratoryofCropGene
+1–22(2010). ExplorationandUtilizationinSouthwest(SKL-KF202305),NationalSci-
+70. Chen,S.,Zhou,Y.,Chen,Y.&Gu,J.fastp:anultra-fastall-in-one enceFundforExcellentYoungScholars(32022012)(Y.J.Z.),theNational
+FASTQpreprocessor.Bioinformatics34,i884–i890(2018). NaturalScienceFoundationofChina(32270628)(Y.J.Z.)and(31972350,
+71. Li,H.&Durbin,R.Fastandaccuratelong-readalignmentwith 32372557)(J.Y.G.),theEuropeanResearchCouncilERC(Project
+Burrows-Wheelertransform.Bioinformatics26,589–595(2010). 101044399-3Dwheat)(M.B.),theSaclayPlantSciences-SPS(ANR-17-
+72. Kim,D.,Langmead,B.&Salzberg,S.L.HISAT:afastspliced EUR-0007)(M.B.)andtheStateKeyLaboratoryofGeneticEngineering
+alignerwithlowmemoryrequirements.Nat.Methods12, (SKLGE-2312)(W.L.Z.).WethankDr.FeiLufromtheInstituteofGenetics
+357–360(2015). andDevelopmentalBiology,CAS,andDr.WeilongGuoandDr.Zihao
+73. Zhang,Y.etal.Model-basedanalysisofChIP-Seq(MACS).Genome WangfromChinaAgriculturalUniversityforhelpwithpopulationdata
+Biol.9,R137(2008). analysis.
+NatureCommunications|( 2023)1 4:7538 14
+
+=== Page 15 ===
+Article https://doi.org/10.1038/s41467-023-43178-2
+Authorcontributions Reprintsandpermissionsinformationisavailableat
+Y.J.Z.,J.Y.G.,Z.C.D.,M.B.conceivedanddesignedtheexperiments. http://www.nature.com/reprints
+L.G.Y.,W.L.Z.,Y.P.T.,Z.J.L.,C.H.D.,Y.C.,S.B.Y.,R.Z.Z.,H.S.D.,L.H.Y.,
+Y.L.Z.,W.T.,L.H.andG.Y.L.performedtheexperiments.Y.Y.Z.,H.Y.W., Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+M.Y.W.,J.Y.L.,Y.L.X.,T.F.T.,andY.J.Z.analyzedthedata.Y.J.Z.wrotethe isdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+manuscriptwithinputfromallauthors.
+OpenAccessThisarticleislicensedunderaCreativeCommons
+Competinginterests Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+Theauthorsdeclarenocompetinginterests. adaptation,distributionandreproductioninanymediumorformat,as
+longasyougiveappropriatecredittotheoriginalauthor(s)andthe
+Additionalinformation source,providealinktotheCreativeCommonslicense,andindicateif
+SupplementaryinformationTheonlineversioncontains changesweremade.Theimagesorotherthirdpartymaterialinthis
+supplementarymaterialavailableat articleareincludedinthearticle’sCreativeCommonslicense,unless
+https://doi.org/10.1038/s41467-023-43178-2. indicatedotherwiseinacreditlinetothematerial.Ifmaterialisnot
+includedinthearticle’sCreativeCommonslicenseandyourintended
+Correspondenceandrequestsformaterialsshouldbeaddressedto useisnotpermittedbystatutoryregulationorexceedsthepermitted
+MoussaBenhamed,ZhichengDong,Jin-YingGouorYijingZhang. use,youwillneedtoobtainpermissiondirectlyfromthecopyright
+holder.Toviewacopyofthislicense,visithttp://creativecommons.org/
+PeerreviewinformationNatureCommunicationsthanksZhiyongLiu, licenses/by/4.0/.
+GreyMonroeandtheotheranonymousreviewer(s)fortheircontribution
+tothepeerreviewofthiswork.Apeerreviewfileisavailable. ©TheAuthor(s)2023
+1StateKeyLaboratoryofGeneticEngineering,CollaborativeInnovationCenterofGeneticsandDevelopment,DepartmentofBiochemistry,InstituteofPlant
+Biology,SchoolofLifeSciences,FudanUniversity,200438Shanghai,China.2NationalKeyLaboratoryofPlantMolecularGenetics,CASCenterforExcellence
+inMolecularPlantSciences,ShanghaiInstituteofPlantPhysiologyandEcology,ShanghaiInstitutesforBiologicalSciences,ChineseAcademyofSciences,
+300FenglinRoad,200032Shanghai,China.3UniversityoftheChineseAcademyofSciences,100049Beijing,China.4FrontiersScienceCenterforMolecular
+DesignBreeding,ChinaAgriculturalUniversity,Beijing,China.5GuangdongProvincialKeyLaboratoryofPlantAdaptationandMolecularDesign,Guangzhou
+KeyLaboratoryofCropGeneEditing,InnovativeCenterofMolecularGeneticsandEvolution,SchoolofLifeSciences,GuangzhouUniversity,510006
+Guangzhou,China.6HenanUniversity,SchoolofLifeScience,457000Kaifeng,Henan,China.7CropResearchInstitute,ShandongAcademyofAgricultural
+Sciences,Jinan,China.8MinistryofAgriculture,KeyLaboratoryofWheatBiologyandGeneticImprovementonNorthYellowandHuaiRiverValley,
+Jinan,China.9NationalEngineeringResearchCenterforWheatandMaize,Jinan,Shandong,China.10TheStateKeyLaboratoryofPlantCellandChromosome
+Engineering,InstituteofGeneticsandDevelopmentalBiology,theInnovativeAcademyofSeedDesign,ChineseAcademyofSciences,100101Beijing,China.
+11NorthwestInstituteofPlateauBiology,ChineseAcademyofSciences,810008Xining,China.12StateKeyLaboratoryofCropGeneExplorationandUtilization
+inSouthwestChina,SichuanAgriculturalUniversity,611130Wenjiang,Chengdu,China.13StateKeyLaboratoryofCropGenetics&GermplasmEnhancement
+andUtilization,JiangsuCollaborativeInnovationCenterforModernCropProduction,NanjingAgriculturalUniversity,No.1Weigang,210095Nanjing,
+Jiangsu,China.14UniversitéParisCité,InstituteofPlantSciencesParis-Saclay(IPS2),F-75006Paris,France.15UniversitéParis-Saclay,CNRS,INRAE,UnivEvry,
+InstituteofPlantSciencesParis-Saclay(IPS2),91405Orsay,France.16Theseauthorscontributedequally:ZijuanLi,YuyunZhang,Ci-HangDing,YanChen,
+HaoyuWang. e-mail:moussa.benhamed@universite-paris-saclay.fr;zc_dong@gzhu.edu.cn;jygou@cau.edu.cn;zhangyijing@fudan.edu.cn
+NatureCommunications|( 2023)1 4:7538 15

@@ -1,0 +1,455 @@
+=== Page 1 ===
+Open Access This file is licensed under a Creative Commons Attribution 4.0 
+International License, which permits use, sharing, adaptation, distribution and 
+reproduction in any medium or format, as long as you give appropriate credit to 
+the original author(s) and the source, provide a link to the Creative Commons license, and indicate if 
+changes were made. In the cases where the authors are anonymous, such as is the case for the reports of 
+anonymous peer reviewers, author attribution should be to 'Anonymous Referee' followed by a clear 
+attribution to the source work.  The images or other third party material in this file are included in the 
+article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is 
+not included in the article’s Creative Commons license and your intended use is not permitted by statutory 
+regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright 
+holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/. 
+Peer Review File
+Direct genome-wide identification of G-quadruplex structures
+by whole-genome resequencing
+
+
+=== Page 2 ===
+Reviewers' Comments: 
+ 
+Reviewer #1: 
+Remarks to the Author: 
+In this manuscript Jing Tu et al. describe a method to detect DNA G-quadruplex secondary structures 
+within the human genome using standard Illumina sequencing data, exploiting fluctuation in 
+sequencing quality score that are triggered by G4 structures present in the sequencing reads. 
+ 
+There have been many computational and experimental methods to map G4s within the human 
+genome to date, pointing towards a significant issue in terms of novelty, as most of the observations 
+reported in this manuscript basically a confirmation of what observed with previous methods with 
+little, if any, new insights on G4-prevalence in the human genome revealed. Furthermore, this method 
+is highly reminiscent of G4-seq, a sequencing-based method to detect G4 across different genomes, 
+with the difference that G4-seq relies on changing sequencing conditions in order to promote or 
+prevent G4-formation and enrich for G4-selective events, whilst this method simply relies on drop of 
+quality score that can be triggered by non G4-mediated effects, making this map far less reliable than 
+the one currently available. 
+ 
+Besides the novelty concerns that are perhaps the most obvious, there are also some technical 
+concerns related on how the authors analyse their dataset and validate their method (I will elaborate 
+more on this below) and the English quality is very poor, with grammar mistakes present even in the 
+title of the manuscript. Overall, I cannot recommend publication of this manuscript in Nat Commun, 
+mainly due to the significant lack of novelty, poor scholarly presentation and major technical issues 
+that I articulate below: 
+ 
+1) The authors are correct when they state that the G4-seq method cannot be easily reproduced by 
+the community owing to the lack of accessibility of buffer, that are directly provided by Illumina. Their 
+method on the other hand can overcome this limitation as it simply looks at reads sequenced under 
+standard Illumina sequencing conditions, but on the other hand the drop in sequencing quality might 
+be easily due to non G4-mediated effects, as pointed out by the poor overlap between MG4 (this 
+method) and OG4 (G4-seq). Moreover, if the main strength of the method is to allow G4-mapping to 
+users that cannot apply G4-seq, why applying it to the human genome that has been already mapped 
+by G4-seq? The authors should exploit it to provide novel G4-maps that are not currently available to 
+the community, otherwise what is the point of using a less selective and sensitive method to map a 
+genome that has been already characterised by a better method? If the authors want to really 
+showcase the utility of their approach they should cover a genome that has not been characterised by 
+G4-seq 
+ 
+2) In table 6 is already clear that this method is not as sensitive and selective as G4-Seq to detect 
+G4s, as the authors obtain a 52% and a 49% of overlap of MG4 peaks with predicted G4 sequences 
+(PG4). This is in stark contrast to the 73% obtained in the G4-seq seminal paper and the authors fail 
+to comment of this. This possibly reflects the detection on non-G4 mediated quality drop during their 
+method which fails to enrich specifically G4s as the conditions change in G4-seq instead ensures 
+ 
+3) When the authors comment of the results and how they compare to G4-seq in line 189 they refer to 
+75% and 82% overlap between the two methods. However, this is highly misleading as it is limited to 
+PG4 sequences, which represent a very small proportion of their entire dataset and, therefore, bias 
+this analysis significantly. In G4-seq most of the non-canonical G4s required highly stabilising 
+conditions to be detected and is highly unlikely that those are detected by this method. The real 
+overlap between the methods is modest and is worth nothing that there are more than twice of the 
+amount of “other” G4s detected with this method compared to G4-seq, which is concerning and 
+indicative of non-G4 effects driving the detection of peaks. 
+ 
+4) Lastly the quality of the English is not appropriate for publication, especially in a Nature group 
+
+
+=== Page 3 ===
+journal and this should be thoroughly revised prior resubmission anywhere else. 
+ 
+ 
+ 
+Reviewer #2: 
+Remarks to the Author: 
+The manuscript by Tu et al. proposes a simple method to identify G-quadruplex (G4) structures from 
+whole genome sequencing datasets. It starts with the observations that sequencing quality drops at 
+loci forming secondary DNA G-quadruplexes structures that were previously validated. From there, 
+they have developed the G4-miner tool, which gives comparable outputs to the more complicated 
+technology G4-seq. It appears also efficient in detecting allele specific G4 structures at polymorphic 
+sites. 
+ 
+While apparently simple in its concept and implementation, this technology could fill a gap in our 
+comprehension in G-quadruplex biochemistry and biology. To date, technologies mapping G4 require 
+the use of alternative buffers which are almost unfeasible for most laboratories (G4-seq), or the need 
+of G4 binding nanobodies for in vivo or in cellulo context studies (G4-ChIP-seq). Theses technics have 
+been so far successfully performed by virtually only one laboratory. The community would really 
+benefit from transferable technology for genome-wide G4 detection. In general, the work presented is 
+of significant relevance to the field. However, the reproducibility of the method from other sequencing 
+facilities is difficult to evaluate due to the limited amount of presented dataset. In addition, the 
+manuscript must be largely improved in its presentation and description. In conclusion, this study 
+should be further developed before a publication in Nature communications. 
+ 
+Major comments: 
+ 
+1. There are only two replicates of whole genome sequencing (WGS) samples used in the study. To 
+allow drawing conclusions from the study and supporting the robustness of the method, the G4-miner 
+tool should be tested on other publically available samples. They are many WGS datasets that are 
+publically available (eg. Encode consortium). 
+ 
+2. Authors must clearly state which dataset were used in the study and how they were processed and 
+produced. 
+- Figures 1 and 2 show whole genome sequencing datasets. I suppose they have been produced in 
+this study. If yes, this should be mentioned in the text before. 
+- Figure 3c-d show “overlap between MG4s in standard sequencing buffers and K+ or Na+ + PDS 
+conditions”. MG4s were only mapped in standard sequencing buffers. Thus, I deduce that means 
+overlap between MG4s and G4-seq detected G-quadruplexes from previously published work. This 
+should be clarified. Were the previously published dataset re-analysed? 
+- Sequencing conditions, alignment software and data processing prior G4-miner must be indicated in 
+the Methods section. 
+ 
+3. In general, figure and table legends need to be more detailed. 
+- Figure 2, the legend should mention that a) and b) depict regions of validated G4 forming sequences 
+and that c) and d) are negative controls. 
+- Figure 3 legends must clearly indicate which datasets were used. 
+- Figure 4c, could the authors please indicate coordinates of the genomic location depicted and add 
+gene annotations on the figure (gene start, end, exon, intron…) 
+- Table 1, please detail acronyms used in the table. CDS as coding sequence, what is TSS 1000 up 
+down, how does it compare to Promoter 1000 up (which is probably the region of 1000 bp upstream 
+TSSs). Those should be defined. 
+- Table 2, the total of heterozygous SNVs is mentioned in column 2. From those either 2 MG4s (one on 
+each alleles), 1 MG4 (only on one allele) or none were found (column 3-5). What is the last column? 
+How do these numbers compare to the others? As stated and described, this column cannot be 
+
+
+=== Page 4 ===
+understood. 
+ 
+- All supplementary tables and figures need legends. 
+ 
+Minor comments: 
+ 
+1. Line 58-59, authors comment that G4-seq needs to be sequenced twice and such is twice as much 
+expensive than technologies that would only need 1 run of sequencing. However, in its first set up 
+(Chambers et al. 2015), G4-seq were sequenced in duplicates in 3 different conditions at ~300 
+millions reads (6x300 ~1.8 billions reads). 1.8 billions reads (150 bp paired-end) is exactly what has 
+been used in this study to support the technology. Authors should comment on this in the discussion 
+section since their technology remains very expensive. 
+2. Figures 1, 4 and 5 show that the decrease in sequencing quality varies between G-quadruplexes 
+that are mapped. Authors could strengthen the G4-miner tool by testing if these differences arise from 
+differences in the G-quadruplexes stability. This could be achieved by testing quality scores vs model 
+G-quadruplexes with defined in vitro stability. 
+3. Supplementary tables 2 and 3 would gain as being presented as charts. 
+4. Lines 153-157, authors mention that the technology supports that the human genome contains 
+more G-quadruplexes than predicted-G4s. Could the authors specifically analyse the composition of 
+the non-predicted G4s? 
+5. Supplementary table 4: could the authors discuss why quality score dropped and loci reached 
+thresholds criteria vary between the samples and the strands of the experiments. 
+6. Line 222, the acronym OQs should be defined. 
+7. Line 137-140, the algorithm used for PG4 definition should be mentioned (Quadparser). 
+
+
+=== Page 5 ===
+Point-by-point responses 
+Reviewer: 1 
+1) The authors are correct when they state that the G4-seq method cannot be easily reproduced 
+by the community owing to the lack of accessibility of buffer, that are directly provided by 
+Illumina. Their method on the other hand can overcome this limitation as it simply looks at 
+reads sequenced under standard Illumina sequencing conditions, but on the other hand the 
+drop in sequencing quality might be easily due to non G4-mediated effects, as pointed out by 
+the poor overlap between MG4 (this method) and OG4 (G4-seq). Moreover, if the main 
+strength of the method is to allow G4-mapping to users that cannot apply G4-seq, why 
+applying it to the human genome that has been already mapped by G4-seq? The authors 
+should exploit it to provide novel G4-maps that are not currently available to the community, 
+otherwise what is the point of using a less selective and sensitive method to map a genome 
+that has been already characterised by a better method? If the authors want to really showcase 
+the utility of their approach they should cover a genome that has not been characterised by 
+G4-seq  
+[Reply]: Thanks for your great suggestion on improving the accessibility of our manuscript. The 
+manuscript has been revised accordingly to clarify the above concerns. To evaluate the 
+applicability of G4-miner, we tested the method by using the public resequencing datasets of 6 
+species whose reference genomes are known. Based on the results of the detection process 
+developed in this research, the detection rate of the predicted canonical quadruplexes for different 
+species is between 32% and 58%. Furthermore, not only the number of detected PG4, but also the 
+distribution of MG4 categories, the results of Homo sapiens utilizing the public data set are 
+extremely similar with the results of the local data set. The foregoing results demonstrate that the 
+G-miner developed in this study is adaptable in a wide range of situations. The relevant research 
+results have been detailed in the "Applicability evaluation of G4-miner by public datasets" chapter 
+of the revised manuscript, with screenshots for viewing: 
+ 
+
+
+=== Page 6 ===
+ 
+Furthermore, as we mentioned in the original manuscript, some of SNVs might have different 
+consequences in G4s, including controlling the formation, altering the structure and influencing 
+the stability. Therefore, although human genome has been already mapped, it is still meaningful to 
+characterize these individual G4s.  
+ 
+2) In table 6 is already clear that this method is not as sensitive and selective as G4-Seq to detect 
+G4s, as the authors obtain a 52% and a 49% of overlap of MG4 peaks with predicted G4 
+sequences (PG4). This is in stark contrast to the 73% obtained in the G4-seq seminal paper 
+and the authors fail to comment of this. This possibly reflects the detection on non-G4 
+mediated quality drop during their method which fails to enrich specifically G4s as the 
+conditions change in G4-seq instead ensures. 
+[Reply]: We appreciate your feedback and professional review work on our article. To improve 
+our work, we compared the results of the optimized G4-seq which was newly published (Nucleic 
+Acids Research, 2019, 47, 3862–3874.) with the results of this study instead of the results of the 
+original G4-seq (Nature Biotechnology, 2015, 33, 877–881.). The results of the optimized G4-seq 
+are proved to be more accurate than that of original G4-seq. Comparing results in the revised 
+manuscript make our results more persuasive, as shown in Figure 1. It can be seen from the figure 
+that compared with the optimized data, the overlap of the detected PG4 is higher. Over 89% and 
+99% of PG4s detected by G4-miner are also detected by adding K+ and PDS to sequencing buffers, 
+separately. Meanwhile, 73% of PG4s detected by adding K+ to sequencing buffers are detected by 
+G4-miner. G4-miner obtained 45.9% of all PG4s, which is close to the result of G4-seq under K+ 
+condition (56.4%). The results under PDS condition are not appropriate to compare with the 
+results under ion conditions, as PDS is a ligand which stabilized G4 sequences.  
+
+
+=== Page 7 ===
+ 
+Figure 1 Comparison of the degree of overlap of detected PG4 
+ 
+3) When the authors comment of the results and how they compare to G4-seq in line 189 they 
+refer to 75% and 82% overlap between the two methods. However, this is highly misleading 
+as it is limited to PG4 sequences, which represent a very small proportion of their entire 
+dataset and, therefore, bias this analysis significantly. In G4-seq most of the non-canonical 
+G4s required highly stabilising conditions to be detected and is highly unlikely that those are 
+detected by this method. The real overlap between the methods is modest and is worth nothing 
+that there are more than twice of the amount of “other” G4s detected with this method 
+compared to G4-seq, which is concerning and indicative of non-G4 effects driving the 
+detection of peaks. 
+[Reply]: Thanks for your great suggestion on improving the accessibility of our manuscript. 
+Firstly, the overlap between this method and the optimized G4-seq has increased to 89% and 99% 
+as shown in Figure 1. Additionally, we compared all the G4 sequences detected by these methods. 
+As a result, 44% of the G4 sequences observed by adding K+ in sequencing buffers were detected 
+in our method. We divided the G4 sequences into three parts and utilized structural analysis for 
+each part as shown in the Figure 2 (observed by both two methods, only observed by G4-miner, 
+and only observed under K+ or PDS condition). It can be seen from the figure that G4-seq and this 
+study exhibit the highest degree of overlap in the detection results of canonical G4. However, the 
+two methods have different preferences. G4-seq is more sensitive to bulges while this study is 
+more sensitive to the two quartets. In addition, our classification results of the G4 structure are 
+highly consistent with the results of rG4-seq (Figure 3, Nature Methods, 2016, 13, 841–844.). A 
+more detailed description was added to the "Comparison with previously published data" 
+section of the revised manuscript. The comparison results show that our method and G4-seq are 
+different in preference and can be used for different research purposes. Therefore, this research 
+still makes a valuable contribution to the field. 
+ 
+
+
+=== Page 8 ===
+ 
+Figure 2 The prevalence of G4 sequences detected under different conditions 
+ 
+Figure 3 The prevalence of G4 sequences detected under different conditions 
+ 
+ 
+4) Lastly the quality of the English is not appropriate for publication, especially in a Nature 
+group journal and this should be thoroughly revised prior resubmission anywhere else. 
+[Reply]: Thanks for your suggestion. We have polished our manuscript, corrected known typo and 
+grammar errors. We marked them in the revised paper using revision mode. We appreciate for 
+Editors/Reviewers’ warm work earnestly and hope that the correction will meet with approval. 
+ 
+ 
+ 
+ 
+
+
+=== Page 9 ===
+Reviewer: 2 
+Major comments: 
+1) There are only two replicates of whole genome sequencing (WGS) samples used in the study. 
+To allow drawing conclusions from the study and supporting the robustness of the method, the 
+G4-miner tool should be tested on other publically available samples. They are many WGS 
+datasets that are publically available (eg. Encode consortium). 
+[Reply]: Thank you for your valuable suggestions to improve the quality of our manuscript. We 
+have added the suggested content to the manuscript on "Applicability evaluation of G4-miner 
+by public datasets". In this section, we tested the method by using the public resequencing 
+datasets of 6 species whose reference genomes are known. All the results demonstrated that G4 
+miner is reliable and widely applicable in quadruplex detection, with screenshots for viewing: 
+ 
+ 
+2) Authors must clearly state which dataset were used in the study and how they were processed 
+and produced.  
+- Figures 1 and 2 show whole genome sequencing datasets. I suppose they have been 
+produced in this study. If yes, this should be mentioned in the text before. 
+- Figure 3c-d show “overlap between MG4s in standard sequencing buffers and K+ or Na+ + 
+PDS conditions”. MG4s were only mapped in standard sequencing buffers. Thus, I deduce 
+
+
+=== Page 10 ===
+that means overlap between MG4s and G4-seq detected G-quadruplexes from previously 
+published work. This should be clarified. Were the previously published dataset re-analysed? 
+- Sequencing conditions, alignment software and data processing prior G4-miner must be 
+indicated in the Methods section. 
+[Reply]: We feel great thanks for your professional review work on our article. As you are 
+concerned, there are several problems that need to be addressed. According to your nice 
+suggestions, we have added data sources, sequencing conditions, calibration software and data 
+processing methods in the method section, and screenshots are available for browsing: 
+ 
+ 
+ 
+ 
+ 
+To be noticed, instead of comparing the results of the original G4-seq (Nature Biotechnology, 
+2015, 33, 877–881.) with the results of this study, we compared the results of the optimized 
+G4-seq (Nucleic Acids Research, 2019, 47, 3862–3874.) with the results of this research in the 
+revised manuscript. The results of the optimized G4-seq are proved to be more accurate than that 
+of original G4-seq.  
+
+
+=== Page 11 ===
+ 
+3) In general, figure and table legends need to be more detailed. 
+- Figure 2, the legend should mention that a) and b) depict regions of validated G4 forming 
+sequences and that c) and d) are negative controls. 
+- Figure 3 legends must clearly indicate which datasets were used. 
+- Figure 4c, could the authors please indicate coordinates of the genomic location depicted and 
+add gene annotations on the figure (gene start, end, exon, intron…) 
+- Table 1, please detail acronyms used in the table. CDS as coding sequence, what is TSS 
+1000 up down, how does it compare to Promoter 1000 up (which is probably the region of 
+1000 bp upstream TSSs). Those should be defined. 
+- Table 2, the total of heterozygous SNVs is mentioned in column 2. From those either 2 
+MG4s (one on each alleles), 1 MG4 (only on one allele) or none were found (column 3-5). 
+What is the last column? How do these numbers compare to the others? As stated and 
+described, this column cannot be understood. 
+- All supplementary tables and figures need legends. 
+[Reply]: We are very grateful to your comments and thoughtful suggestions. All figures and table 
+legends have been adjusted to conform to the requirements. The relevant contents are provided 
+below as a screen dump for your quick reference. 
+- Figure 2 
+Based on your suggestion, we have made a more detailed description of the legend as follows: 
+ 
+- Figure 3 
+Thank you for your reminding. We feel really sorry for our careless mistakes. We used the 
+G4-seq data (Nature Biotechnology, 2015, 33, 877–881.) in the original manuscript, but we used 
+the optimized G4-seq data (Nucleic Acids Research, 2019, 47, 3862–3874.) in the revised 
+manuscript to make our results more convincing. The analysis of the relevant results has been 
+explained in the previous question and elaborated in the chapter "Comparison with previously 
+published data". 
+- Figure 4c 
+Thank you for your careful review. Based on your comments, we have made the corrections to 
+make the figure clearer within the whole manuscript. 
+- Table 1 
+The abbreviations of all professional terms in the table have been attached as footnotes under the 
+main body of the table, and screenshots are available for viewing. 
+ 
+- Table 2 
+Thank you for your careful review. We apologize for not describing the legend clearer. In fact, 
+
+
+=== Page 12 ===
+the fourth column is based on the results of heterogeneous SNV statistics, and the last column is 
+based on the results of MG4 statistics. The reason for the difference in quantity is that some MG4s 
+can cover 2 or more SNVs. Therefore, the number of MG4 is less than that of SNV. 
+ 
+Minor comments: 
+1) Line 58-59, authors comment that G4-seq needs to be sequenced twice and such is twice as 
+much expensive than technologies that would only need 1 run of sequencing. However, in its 
+first set up (Chambers et al. 2015), G4-seq were sequenced in duplicates in 3 different 
+conditions at ~300 millions reads (6x300 ~1.8 billions reads). 1.8 billions reads (150 bp 
+paired-end) is exactly what has been used in this study to support the technology. Authors 
+should comment on this in the discussion section since their technology remains very 
+expensive. 
+[Reply]: We thank you very much for your comments for pointing out this omission. You are right 
+that the cost is comparable between G4-seq and our method. It is calculated only based on all 
+sequencing data we generate. But as shown in supplementary Figure 5 of our manuscript, PG4 
+detection rate got plateau when sequencing depth was greater than 20× for one stand. About 840 
+million reads are required when sequencing depth is 20× for one stand, about half of that G4-seq 
+required. Besides, considering the non-standard sequencing reagents used by G4-seq, our method 
+might be competitive in cost. More importantly, the user friendliness is the core advantage of 
+G4-miner as G4-seq requires to accommodate sequencing buffer, and no commercial kits is 
+available up till now. The pointed omission is very important, we revised the introduction and add 
+comments on this in the discussion section according to your suggestion.  
+ 
+2) Figures 1, 4 and 5 show that the decrease in sequencing quality varies between 
+G-quadruplexes that are mapped. Authors could strengthen the G4-miner tool by testing if 
+these differences arise from differences in the G-quadruplexes stability. This could be 
+achieved by testing quality scores vs model G-quadruplexes with defined in vitro stability. 
+[Reply]: Thank you for this suggestion. Maybe Figure 3c in the manuscript could partially answer 
+this question. As shown in this figure, the detection rates of canonical G4s decreased along loop 
+length, which support the known knowledge that the stability of canonical G4s is negative 
+correlated with loop length. Also, testing quality scores vs model G-quadruplexes can define in 
+vitro stability of G4s. But G4-miner maybe not precise enough to give answers in the present form. 
+It is valuable to investigate the in vitro stability of G4s. We will try our best to improve the 
+precision in stability definition of our method and try to give answers in the future. Thank you 
+again for your positive comments and valuable suggestions to improve the quality of our 
+manuscript. 
+ 
+3) Supplementary tables 2 and 3 would gain as being presented as charts. 
+[Reply]: Thank you again for your positive comments and valuable suggestions to improve the 
+quality of our manuscript. The specific section has been updated according to your suggestions.  
+ 
+4) Lines 153-157, authors mention that the technology supports that the human genome contains 
+more G-quadruplexes than predicted-G4s. Could the authors specifically analyse the 
+composition of the non-predicted G4s? 
+
+
+=== Page 13 ===
+[Reply]: According to your suggestions, we have supplemented relevant discussions in the revised 
+manuscript, screenshots are available for review: 
+ 
+5) Supplementary table 4: could the authors discuss why quality score dropped and loci reached 
+thresholds criteria vary between the samples and the strands of the experiments. 
+[Reply]: We sincerely thank the reviewer for careful reading. The quality of sequencing will 
+fluctuate throughout the experiment, mainly caused by secondary structures such as G4. There are 
+slight fluctuations in each run due to the influence of the optical sensor system of the sequencer 
+and the reliability of chemical reagents. And because the cutoff we choose is discrete rather than 
+continuous, the impact of the above fluctuations may be amplified. We hope our explanation can 
+solve your doubts. 
+ 
+6) Line 222, the acronym OQs should be defined. 
+[Reply]: We were sorry for our careless mistakes. Thank you for your reminder. In fact, ‘OQs’ 
+are the ‘MG4s’ mentioned in this paper, and we have corrected them in the revised manuscript. 
+ 
+7) Line 137-140, the algorithm used for PG4 definition should be mentioned (Quadparser). 
+[Reply]: Based on your suggestions, we have given the definition of PG4 in the method section as 
+follows: 
+ 
+
+
+=== Page 14 ===
+Reviewers' Comments: 
+ 
+Reviewer #1: 
+None 
+ 
+Reviewer #2: 
+Remarks to the Author: 
+The authors have responded to my comments. As stated in the initial review, this manuscript proposes 
+a transferable technology for genome-wide G4 detection, which is in need since the actual G4-seq 
+method cannot be used by most (if not all) laboratories. Authors should ensure that all generated 
+scripts are made available with accession codes provided. As presented in the manuscript, methods 
+are detailed but codes for G4-miner should be available (eg. low-quality region scanner). In 
+conclusion, I recommend this article for a publication in Nature communications. 
+
+
+=== Page 15 ===
+Point-by-point responses 
+Reviewer: 2 
+Comments: 
+The authors have responded to my comments. As stated in the initial review, this manuscript 
+proposes a transferable technology for genome-wide G4 detection, which is in need since the 
+actual G4-seq method cannot be used by most (if not all) laboratories. Authors should ensure 
+that all generated scripts are made available with accession codes provided. As presented in 
+the manuscript, methods are detailed but codes for G4-miner should be available (eg. 
+low-quality region scanner). In conclusion, I recommend this article for a publication in 
+Nature communications. 
+[Reply]: Thank you for your valuable suggestions to improve the quality of our manuscript. All 
+generated 
+scripts 
+have 
+been 
+deposited 
+in 
+the 
+Github 
+repository 
+(https://github.com/tulabcode/G4-Miner, doi: 10.5281/zenodo.5516275). 

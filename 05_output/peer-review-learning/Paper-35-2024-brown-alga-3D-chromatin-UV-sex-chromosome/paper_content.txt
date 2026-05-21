@@ -1,0 +1,891 @@
+=== Page 1 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+3D chromatin maps of a brown alga reveal
+U/V sex chromosome spatial organization
+Received:23April2024 PengfeiLiu 1,JeromineVigneau1,RoryJ.Craig1,JosuéBarrera-Redondo 1,
+ElenaAvdievich1,ClaudiaMartinho1,3,MichaelBorg 1,FabianB.Haas 1,
+Accepted:8October2024
+ChangLiu 2&SusanaM.Coelho 1
+Checkforupdates Nuclearthreedimensional(3D)foldingofchromatinstructurehasbeenlinked
+togeneexpressionregulationandcorrectdevelopmentalprograms,butlittle
+isknownaboutthe3Darchitectureofsexchromosomeswithinthenucleus,
+andhowthatimpactstheirroleinsexdetermination.Here,wedeterminethe
+sex-specific3DorganizationofthemodelbrownalgaEctocarpuschromo-
+somesat2kbresolution,bymappinglong-rangechromosomalinteractions
+usingHi-CcoupledwithOxfordNanoporelongreads.WereportthatEcto-
+carpusinterphasechromatinexhibitsanon-Rablconformation,withstrong
+contactsamongtelomeresandamongcentromeres,whichfeature
+centromere-specificLTRretrotransposons.TheEctocarpuschromosomesdo
+notcontainlargelocalinteractivedomainsthatresembleTADsdescribedin
+animals,buttheir3Dgenomeorganizationislargelyshapedbypost-
+translationalmodificationsofhistoneproteins.Weshowthatthesexdeter-
+miningregion(SDR)withintheUandVchromosomesareinsulatedandspan
+thecentromeresandwelinksex-specificchromatindynamicsandgene
+expressionlevelstothe3DchromatinstructureoftheUandVchromosomes.
+Finally,weuncovertheuniqueconformationofalargegenomicregionon
+chromosome6harboringanendogenousviralelement,providinginsights
+regardingtheimpactofalatentgiantdsDNAvirusonthehostgenome’s3D
+chromosomalfolding.
+Sex chromosomes are unique genomic regions that evolved accumulation of deleterious mutations7,8. Repeats pose the lar-
+independently many times in different groups of eukaryotes. gestchallengeforreferencegenomeassembly,andcentromeres,
+Threetypesofsexchromosomesystemsexistinnature,thewell- subtelomeres, and repeat-rich sex chromosomes are typically
+described XX/XY and ZW/ZZ systems and the still elusive U/V ignored in sequencing projects. Consequently, complete
+systems,inorganismsthatexpresssexinthehaploidstageofthe sequence assemblies of heteromorphic Y, W, U, and V sex chro-
+life cycle1–6. Heteromorphic sex chromosomes (Y, W, U, V) have mosomes have only been generated across a handful of taxa9–16,
+evolved repeatedlyin diverse eukaryotic species. Suppression of and most of the information is fragmentary even at the linear
+recombination between X and Y (or Z and W, or U and V) chro- sequence level. Moreover, despite the key association between
+mosomes usually leads to a range of genomic modifications in the three-dimensional (3D) structure of chromatin and gene
+these regions, including degeneration of the non-recombining regulation17,18, we lack critical information regarding chromatin
+chromosome, accumulation of repeats, and gene decay via landscapes and nuclear 3D organization of sex chromosomes
+1DepartmentofAlgalDevelopmentandEvolution,MaxPlanckInstituteforBiologyTübingen,Tübingen,Germany.2InstituteofBiology,Universityof
+Hohenheim,Stuttgart,Germany.3Presentaddress:SchoolofLifeSciences,DivisionofPlantSciences,UniversityofDundee,AtJamesHuttonInstitute,Errol
+Road,Invergowrie,Dundee,UK. e-mail:susana.coelho@tuebingen.mpg.de
+NatureCommunications|( 2024)1 5:9590 1
+;,:)(0987654321 ;,:)(0987654321
+
+=== Page 2 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+withinthenuclearspace,andhowchromatinfoldingisassociated chromosomes spanning 176.99Mb, with 17.97Mb of unplaced con-
+with the sex-specific gene expression underlying sexual tigs,acontig-levelN50of33kb,andatotalof11,588gaps30.Here,we
+differentiation. combinedOxfordNanoporeTechnologies(ONT)longreadsandHi-C
+Genomefoldinggenerallyinvolveshierarchicalstructuresranging sequencingtechniquestoachievenear-completeassembliesofboth
+fromchromatinloopstochromosometerritories19.Thebest-known3D thehaploidmaleandfemalegenomeofEctocarpussp.7(Fig.1Aand
+chromatin organization units are topologically associating domains SupplementaryData1,2).
+(TADs),whichshowaself-interactingpatternwithstronglyinteracting The ONT long reads were obtained separately from male and
+boundaries in Hi-C contact maps of animal genomes20. Genome femalesiblings(Ec32m,Ec25f,SupplementaryFigs.1,2),totaling11Gb
+architectural proteins, such as CTCF (CCCTC-binding factor) and and20Gbofdata,respectively.ONTlong-readswerecomplemented
+cohesin,bindstronglytoDNAanchorsitesandmediatetheformation withHi-Cdata,encompassing822millionpairsofsequences(~135Gb)
+ofchromatincontactdomainsthroughloopextrusion21.Inadditionto atasequencingdepthof635xforthemale,and~444millionpairs
+TADs, structural units called compartmental domains have been (~73Gb)and338xcoverageforthefemale(see“Methods”fordetails)
+demonstratedinanimals(e.g.,22).Compartmentaldomainsareclosely (SupplementaryFig.1andSupplementaryData3).TheEctocarpusV5
+associatedwithlocalchromatinstatesandpreferentiallyinteractwith male genome assembly has an N50 of 7.0Mb and a total size of
+othercompartmentaldomainsofsimilarchromatinstates,contribut- 186.6Mb. Chromosome 28 from V2 is now part of chromosome 4,
+ingtotheestablishmentofthe3Darchitectureforagivengenome19,22. bringingthetotalnumberofchromosomesto27,withsizesranging
+Plant genomes also frequently exhibit a higher-order 3D chromatin from 4.52Mb to 10.73Mb. Similarlyto what was done for the Ecto-
+organization. TADs or TAD-like structures have been described in carpus V230, we added the female SDR (size 1.55Mb) to this male
+severalplantspecies23,althoughtheirgenomesdonotencodeCTCF genome in order to obtain a final Ectocarpus V5 reference genome
+homologs24. In contrast to animal TADs that have sharp and well- (SupplementaryFig.1).
+delineated boundaries on Hi-C maps, plant TADs exhibit less pro- Thegenomeishighlycontiguous:outofthe27assembledchro-
+nouncedboundariesduetoweakerchromatininsulation25.Incontrast, mosomemodels,mostaregapless,andonlysixchromosomeshave10
+Arabidopsis(Arabidopsisthaliana)lacksplantTADs26.Theabsenceof gapsintotal(Fig.1AandSupplementaryData4).TheaccuracyofHi-C-
+TADsintheArabidopsisgenomeislikelyrelatedtoitssmallsize,high basedchromosomeconstructionwasevaluatedmanuallybyinspect-
+genedensity,andshortintergenicregions.However,chromatinloops ingthechromatincontactmatrixat100kbresolution,whichexhibited
+andA/BcompartmentsarepresentinArabidopsis(e.g.,27,28),andsmall awell-organizedinteractioncontactpatternalongthediagonalswithin
+structuralunitswithin3Dchromatinarchitecturehavebeenrecently eachpseudo-chromosome(Fig.1B).
+described29. Telomericregionswerealmostentirelyabsentfromearliergen-
+Here,wegenerated2kb-resolutionmapsofthemaleandfemale ome assemblies, although a putative telomere bearing the repeat
+haploidgenomesofthebrownalgalmodelEctocarpusandexamined (TTAGGG)nwasobserved31.InourEctocarpusV5assembly,43ofthe54
+the3DchromatinstructureofautosomescomparedtoUandVsex telomeric regions are fully resolved, and twelve of the 27 pseudo-
+chromosomes. The Ectocarpus life cycle involves an alternation chromosomescorrespondtoatelomere-to-telomereassembly(Fig.1A
+betweendiploidandhaploidgenerations,withsexbeingdetermined andSupplementaryFig.3).Onallbutthreeoftheresolvedtelomeric
+inthehaploidstageofthelifecyclebyU(female)andV(male)sex regions,weobservedaspecificsatelliterepeatadjacenttothetelo-
+chromosomes5. Therefore, this model organism provides the mericrepeats.Thesatellitefeaturesarepeatedmonomerof~98bp
+opportunitytoinvestigatetheU/Vsexchromosomeorganizationin andisalmostexclusivelyfoundatthesub-telomeres,whereitforms
+comparison to autosomes. Our near-complete assembly of the arraysthatrangefromonlyafewtomorethan100copies.Notably,the
+Ectocarpus genome (Ectocarpus V5) offers an improved reference telomeric motif TTAGGG is present in three independent locations
+genome and allows us to define and characterize the centromeric within each satellite monomer (Supplementary Fig. 4). Similar sub-
+andsubtelomericsequencesinthisorganism.Wefoundthatinter- telomeric organizations have been observed in several species,
+phasechromatinisorganizedinanon-Rablconfiguration,withtel- including the green alga Chlamydomonas reinhardtii, where the
+omeres and centromeres of all 27 Ectocarpus chromosomes telomere-like motifs present within the sub-telomeric satellites are
+clusteringtogetherinthe3Dnuclearspace.Werevealthatthe3D hypothesized to serve as seed sequences that facilitate telomere
+structure of Ectocarpus chromatin is highly streamlined, not orga- healingfollowingDNAdamage32.EightoftheV5chromosomearms
+nizedintoTADs,andAandBchromatincompartmentsaremainly terminatedinthesubtelomericrepeat,leavingonlyfourchromosome
+definedbyH3K79me2depositionanddepletionofactivationmarks. extremities for which the assembly failed to reach either the sub-
+We then focus on the 3D structure of the Ectocarpus U and V sex telomereortelomere(Fig.1A).
+chromosomestoshowthatinbothsexchromosomes,theSDRspans RibosomalDNA(rDNA)arrayswerealsopoorlyresolvedinpre-
+thecentromere,andisinsulatedfromtherestofthechromosome. viousassemblies.TheV5assemblyrevealedasinglemajorrDNAarray
+We found no overall differences in the3D chromatin organization located within an internal region of chromosome 4 (position:
+betweenmale(V)andfemale(U)chromosomesbutbothhavedif- 269–274Mb),whichfeaturessixrDNArepeatsbeforecollapsingthe
+ferent 3D organization compared with autosomes. Finally, we assemblyduetohighlevelsofrepeatcontent.The5SrDNAgeneis
+uncoverthedistinctiveconformationofagenomicregiononchro- linkedtothemainrDNAunit(18S-5.8S-26S),aspreviouslyreportedin
+mosome6harboringagiantendogenousviralelement(EVE),giving many brown algae and Stramenopiles33. Considering an ONT read
+insights into the interplay of dsDNA viruses with the chromatin coverage foldchange ofapproximately 20between the rDNAarray
+environmentinthehost. andtheflankingregions,weestimatethattherDNAarraymayconsist
+of>100rDNArepeats,spanning~1Mb.
+Results Thetotalrepeatcontentoftheassembledchromosomesisesti-
+Anearcompleteassemblyofthemaleandfemalehaploidgen- mated to be 29.8% (Supplementary Data 4). 13.75Mb of additional
+omeofEctocarpus sequence could not be assembled into chromosomes and remains
+AcompleteassemblyoftheEctocarpusgenomehasbeenchallenging unplaced inthe V5 assembly.These sequences are highly repetitive
+mainlyduetothepresenceofhighlyrepetitiveregions,whichshort- (74.3%repeats)andpresumablyincludeheterochromaticregionsthat
+readIlluminasequencing,lowcoverageHi-C,andSangersequencing correspondtosomeoftheassemblygapsorincompletechromosome
+couldnothithertosuccessfullyresolve.Thepublishedversionofthe ends. Longer reads or alternative technologies will be required to
+Ectocarpus sp. 7 reference genome (V2) contains 28 pseudo- achievecompleteassemblyofthesecomplexregions.
+NatureCommunications|( 2024)1 5:9590 2
+
+=== Page 3 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+Fig.1|Ectocarpussp.7whole-genomeassembly.ASchematicrepresentationof details.BNormalizedgenome-wideHi-Ccontactmapshowingfrequenciesof
+theneartelomere-to-telomereassemblyofthe27Ectocarpussp.7chromosomes,in pairwise3Dgenomecontactsata100kbresolutioninthemaleandfemalehaploid
+haploidmale(blue)andfemale(orange).Telomeresarerepresentedasvioletcaps, genomes.Thestripesseeninthecontactmapindicateregionsofhighcontact
+sub-telomeresinbrown.Centromericregionsarerepresentedbytheconstrictions frequency,correspondingtoA/Bcompartmentswhereregionswithinthesame
+inthecenterofthechromosomes.Thechromosomesarefilledbyvariantdensity compartmentsinteractmorefrequentlywitheachotherthanwithregionsinother
+betweenthemaleandfemalehaploidgenomesusedfortheassembly(darkercolor compartments.Thedotsscatteredacrossthecontactmaprepresentspecificloci
+meansmoredifferences).Violetdottedboxesrepresentthegenomicregionwhere thathavehighercontactsthantherestofthegenome,oftensuggestinginterac-
+adsDNAvirusisinserted,greendottedboxesrepresenttheSDRs,andthered tionsbetweentelomeresandcentromeresorloopsbetweentheseregions.
+dottedboxshowstherDNAarray.Blackarrowheadsdepictgaps.Seemethodsfor
+Since the V2 genome had a high-quality gene annotation, we representsagainof8genes(+3.2%)comparedtotheV2genome.The
+performedaliftoveroftheV2genemodelstotheEctocarpusV5gen- stramenopiles dataset resulted in 93% BUSCO completeness
+ome.Outofthe18,412V2genemodels,18,278couldbelifted,andthe (increasedby1%;SupplementaryData5).
+remaining were mostlylocated on anunassigned scaffold in the V2
+assembly. Genome completeness was quantified by BUSCO34. Two TheEctocarpus3Dchromatinarchitecture
+databasesetswereused,Eukaryota(255coregenes)andstrameno- Toexplorethe3DchromatinarchitectureofEctocarpus,wemapped
+piles(100coregenes).Ofthe255coreeukaryoticBUSCOgenes,theV5 maleandfemaleHi-CreadsbacktotheV5assembly(Supplementary
+referenceassemblycontains226(88.7%)completeBUSCOgenes.This Fig. 1 and Supplementary Data 3). Biological replicates were highly
+NatureCommunications|( 2024)1 5:9590 3
+
+=== Page 4 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+Fig.2|3DchromatinarchitectureofEctocarpusrevealedbyHi-Cdata.APair- chromosomalcontacts.Theanalysisshowshowcentromeresandtelomeresof
+wiseaveragedlog-transformedobserved/expectedinter-chromosomecontactsof thesechromosomesinteractbothwithinthemselvesandwitheachother.T-T:
+Ectocarpusmaleat10kresolution.Thisscalerepresentstherelativedensityof telomeretotelomereinteractions;C-C:centromeretocentromereinteractions.
+interactionsbetweendifferentchromosomes,withdarkercolorsrepresenting CGlobalfoldingpatternsofeachofthemaleEctocarpuschromosomesreflectedby
+highercontactfrequenciescomparedtowhatisexpectedbychance.BAnalysisof contactfrequencyasafunctionofgenomicdistance(Ps).DIDEsofeachautosome
+aggregatedintra-andinter-chromosomalcontacts(AggregateChromosomal andsexchromosomeregioninEctocarpusmaleandfemale.NormalizedHi-C
+Analysis,ACA104),whereindividualchromosomesarelinearlytransformedtohave matricesataresolutionof10kbatadistancerangeof10kbto500kbwereusedto
+thesamelength,andthecentromereisplacedatthecenter.Theadjustedchro- calculateIDEs.
+mosomesaresubsequentlyusedtocomputeaverageintra-andinter-
+correlated(Pearsonr=0.96andr=0.94formaleandfemalesamples, intra-orinter-chromosomalcontactpatternsthatdifferentiatethem
+respectively, Supplementary Fig. 5), therefore, replicates were com- fromautosomes.Therefore,theEctocarpusgenomefoldingonabroad
+binedfordownstreamanalysistoproducesex-specifichigh-resolution chromosomallevelappearstobeconsistentacrossbothsexesandall
+maps.Weobtained188.8and134.8millioninteractionreadpairsfor chromosomes. We found a significant enrichment of inter-
+maleandfemaleEctocarpus,respectively,reachinga2kbresolution chromosomalinteractionsinvolvingchromosomes1,12,14,20,and
+foreachofthesexes. 27 (Fig. 2A), suggesting a propensity for these chromosomes to
+Inanimalsandplants,chromosomesarehierarchicallypackedin establishstrongercontactscomparedtoothers.Furthermore,strong
+thenuclearspace,andeachoccupiesdiscreteregionsreferredtoasa contactsamongtelomericregionsofdifferentchromosomes,aswell
+chromosometerritory(CT)23,35.Chromosomalterritoriesweredetec- ascontactsamongcentromericregions(seebelow),werewidespread
+tedinEctocarpus,reflectedbystrongintra-chromosomalinteractions ontheHi-Cmap(Fig.2B).
+andclearboundariesbetweenchromosomes(seeFig.1B).Theglobal Next, we computed each chromosome’s chromatin contact
+Hi-CmapsofmaleandfemaleEctocarpusshownonoticeablediffer- probabilityasafunctionofgenomicdistancetoexamineEctocarpus
+ences among autosomes, suggesting that the overall chromosomal chromosomepackingpatterns.Asexpected,weobservedadeclinein
+territoryorganizationishighlysimilarbetweenthesexes.Inaddition, contact frequencies as genomic distances increased (Fig. 2C).Next,
+boththemaleandfemalesexchromosomesdonotdisplayanydistinct Interaction Decay Exponents (IDEs), which describe how fast
+NatureCommunications|( 2024)1 5:9590 4
+
+=== Page 5 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+interaction frequencies drop with increasing physical genomic dis- reported in other multicellular eukaryotes where the A/B compart-
+tance, were computed to characterize chromatin packaging36,37. We mentsareenrichedwitheuchromaticandheterochromaticchromatin,
+foundthatforeachoftheEctocarpuschromosomes,interactionfre- respectively23,36. Alternatively, Ectocarpus might harborother yet-to-
+quencies decayed in similar power-law functions with IDE values be-characterizedrepressivemarksthatcouldinfluencetheorganiza-
+between10kband500Kb(Fig.2D).However,theIDEvaluesinSDRs tionofA/Bcompartments.
+andPARsofsexchromosomesshowednoticeablevariation,suggest- TheA/BcompartmentassignmentofthemaleandfemaleEcto-
+ingdifferencesinlocalchromatinpackingintheseregions(seebelow). carpusgenomeswashighlysimilar;nonetheless,5.3%oftheEctocarpus
+Oneprominentfeatureofanimalandplantgenomesistheorga- chromatinexhibiteddifferentA/Bcompartmentidentitiesinmaleand
+nization ofchromatininto TADs, characterized by preferentialcon- female Hi-C maps (Fig. 3E). In animals, compartment status and
+tactsbetweenlociinsidethesameTADandstronginsulationfromloci boundariesmaychangeduringcelldifferentiationandcorrelatewith
+in adjacent TADs20,38. In some cases, TADs can promote enhancer- changes in gene expression profiles45. We therefore investigated
+promotercontactsimportantforgeneexpression39.Intriguingly,we whether such changes in compartment annotation were associated
+didnotobserveconspicuousTADspatternsinanyoftheEctocarpus withtheexpressionpatternsofsex-biasedgenes(SBG),i.e.,genesthat
+chromosomes upon zooming into the Hi-C map (Supplementary showasignificantchangeinexpressioninmalesversusfemales46,47.We
+Fig.6).NotethatEctocarpushasasimilargenomesizetothelandplant usedRNA-seqdatasets44andidentified2069SBGs(see“Methods”for
+Arabidopsis,whichalsodoesnotexhibitclassicalTADstructure,but details, Supplementary Data 7). Depending on the expression pre-
+ratherTAD-likedomainsthataremoderatelyinsulatedfromflanking ference,theseSBGswerefurtherannotatedasmale-andfemale-biased
+chromatinregions26,40andareconsideredasanoutlierspeciescon- genes(MBGsandFBGs),respectively.SBGswere,however,notenri-
+cerningplantTADformation41. chedintheregionswhereA/Bcompartmentidentitychanged(Sup-
+plementaryData8,Chi-squaretestp=0.0649).MBGsinmaleswere
+A/Bcompartmentdynamicsinmalesversusfemales upregulated when in compartment A compared to FBGs, and the
+Spatiallydistinctnuclearcompartmentsareaprominentfeatureof3D oppositewastrueinfemales(Fig.3F),andwenoticedthatwhilstMBGs
+chromatin organization in eukaryotes36. A/B compartments, which in males still show greater expression associated to the Acompart-
+generally correlate to active and repressed chromatin, respectively, ment, the overall expression levels were higher, regardless of the
+canbeidentifiedwiththefirsteigenvector(EV1)generatedfromthe compartment. Therefore, the patterns of expression of SBGs were
+principalcomponentsanalysisofthecorrelationheatmap(PCA)36.We correlatedwiththeirassociationwithhistonePTMsandtothespecific
+applied PCA to individual chromosome’s Hi-C maps normalized at 3Dchromatinorganizationinmalesversusfemales.
+10kbbinsizetoidentifythetwospatialcompartments(Fig.3A).The
+compartmentthatdisplayedstrongerinter-chromosomalchromatin UandVsexchromosomesandautosomesadoptdistinct
+contactswascalled‘A’,whereasthe‘B’compartmenthadlowerinter- conformations
+chromosomal contacts (Fig. 3B). Interestingly, the genomic regions The sex-specific high-resolution genomic maps were then used to
+bearing the centromeres corresponded to the A compartment comparethesub-nuclear3DgenomicarchitectureoftheUandVsex
+(Fig.3A,B).FurtherPCAanalysisontheAcompartmentindicatedthat chromosomes. The U and V sex-specific regions (SDR) have been
+centromeresformeddistinctsub-compartments,whichwerespatially identifiedandcharacterizedpreviously9,48,49,buttheirlargelyrepeat-
+separatedfromtherestoftheAcompartmentregions(Supplemen- richnaturehaspreventedtheirfullassembly.IntheEctocarpusV5,the
+taryFig.7). V and U chromosomes had a total length of 7.16Mb and 7.23Mb
+Although different chromosomes had different proportions of respectively (see Fig. 1). In Ectocarpus, U and V are largely homo-
+compartmentAandB,wenoticedthattheUandVsexchromosomes morphic with a small region that is non-recombining (SDR) and
+(chromosome 13) exhibit large stretches of regions associated to B thereforelargelydivergentbetweenmaleandfemale9,49(Supplemen-
+compartment (Fig. 3B), suggesting they have a distinctoverall con- taryFig.8).ThemaleandfemaleSDRsoftheEctocarpusV5genome
+figurationcomparedtoautosomes(seebelow). featurenogaps.WealsonoticedthatcomparedtotheV2,thefemale
+TheEctocarpusgenomehasbeenreportedtohavevarioushistone SDRhasincreasedinphysicalsize.Thiswasmainlyduetotheaddition
+post-transcriptionalmodifications(PTMs)associatedwithgenetran- ofrepeatsinthenewassembly(V2had34.7%ofrepeatsandV568.3%
+scriptionalactivities42,43.Wethereforeaskedwhetherchromatinasso- ofrepeatsintheU-SDR).ThesmallSDRsareflankedbylargepseu-
+ciated with different A/B compartments exhibited different histone doautosomal regions (PARs), which recombine at meiosis9,50. Struc-
+modification profiles. To this end, we used published epigenomic turalanalysisusingournewassemblyconfirmedthattheUandVsex
+datasetsforarangeofhistonePTMsfromthesamestrains(Ec560, chromosomes display unique characteristics compared with auto-
+Ec561)44andmappedtheChIP-seqdatasetstoourV5genome.Wethen somes,includinglowerGCcontent,higherrepeatcontent,lowergene
+examinedtheenrichmentofeachhistonePTMspecificallyassociated density9,50,andalargelyrepressivechromatinlandscape43(Fig.4Aand
+withgenesineachAorBcompartment(see“Methods”).Wefoundthat SupplementaryData4).Wethenusedthe2kbresolutionHi-Cmapto
+forbothmaleandfemalegenomes,thehistonePTMsassociatedwith investigatethe3DstructureofthesexchromosomesintheEctocarpus
+active gene expression, such as H3K4me3, H3K9ac, H3K27ac and nucleus.Intriguingly,theUandVsexchromosomesexhibitedadis-
+H3K36me3,weresignificantlyenrichedintheAcompartment(Fig.3C) tinct3Darchitecturecomparedtoautosomes,withtheircentralSDRs
+although more modestly so for H3K36me3. Conversely, peaks of bothbeinginsulatedfromtheflankingPARregions(Fig.4B,seealso
+H3K79me2, a histone mark associated with repressed chromatin in Fig.2D),withhighintra-chromosomalcontactsinthe3Dspace.We
+Ectocarpus42,43,wereonlymarginallyenrichedintheBcompartment also noticed that both U and V SDRs spanned the cen-
+albeit significantly (Fig. 3C). Furthermore, genes located within A tromeres(Fig.4B).
+compartmentregionsexhibitedhigherexpressionlevelsthanthosein
+the B compartments (Fig. 3D). Note that canonical repressive (het- EctocarpuscentromeresaredistinguishedbyspecificLTR
+erochromatin)markssuchasH3K9me2andH3K27me3areabsentin retrotransposons
+Ectocarpus42,43, with higher transcript abundance correlating more To determine the structure and precise locations of the Ectocarpus
+stronglywith the gradual acquisition of activation-associated marks centromeres,weanalyzed the sequencecharacteristics of the chro-
+(H3K9ac,H3K27ac,H3K4me3andH3K36me343.Ourobservationsthus mosomal regions delineated by centromere-to-centromere interac-
+suggest that transcriptional states appear to be the main driver of tions (see Figs. 2B, 3A, B). Regional centromeres vary extensively
+chromatinorganizationpatternsinEctocarpus,unlikewhathasbeen among eukaryotes, with common structures including short non-
+NatureCommunications|( 2024)1 5:9590 5
+
+=== Page 6 ===
+Observed/Expected
+-4 4
+2 2
+PC1 PC1
+-1 -1
+0 1 2 3 4 5 6 7 8 9 10Mb
+0
+1
+2
+3
+4
+5 1 0 2 0
+6
+rh
+c
+rh
+c
+7
+8
+9
+b
+M
+0
+1 chr01
+repetitiveAT-richregions,transposon-rich regionsspanning tensto most abundant of the two elements is a 6.6kb Metaviridae (i.e.,
+hundredsofkilobases,andmegabase-scalesatellitearrays51.Wefirst Ty3/Gypsy) long terminal repeat (LTR) retrotransposon, which
+searchedforanyspecificrepeatfamiliesthatwere(i)enrichedinthe encodesGagandPolonasingleopenreadingframeof1699aaandcan
+putativecentromericregions,and(ii)commontoallchromosomes. befoundasfull-lengthcopiesflankedby4bptargetsiteduplications
+Thisrevealedtworetrotransposonfamiliesthatarealmostexclusively (Fig.5B).ThesecondispresumablyarelatedLTRelement,althoughit
+restricted to a single highly localized, gene-poor, and repeat-rich isonlypresentindegradedfragments,andwewereunabletorecover
+regiononeachchromosome(Fig.5AandSupplementaryFig.9).The an internalprotein-codingregion.Thetworetrotransposonfamilies
+0
+1
+2
+3
+4
+5
+6bM7
+A
+A1 A2 A3 A4 A5 A6
+B1 B2 B3 B4 B5 B6 B7
+Telomere
+Telomere
+C C
+Centromere
+Telomere Telomere
+C C
+B
+H3K4me3 H3K9ac H3K27ac H3K36me3 H3K79me2
+3 p<2.2e-16 p<2.2e-16 3 p<2.2e-16 p=1.2e-08 1.2 p=0.00048
+0.9 2 2
+0.6
+1 1 0.3
+0
+A B A B A B A B A B
+(5,684) (5,208) (6,127) (6,892) (2,966) (5,432)
+3 p<2.2e-16 p<2.2e-16 3 p<2.2e-16 p=0.0031 1.2 p=3.8e-07
+0.9 2 2
+0.6
+1 1 0.3
+0
+A B A B A B A B A B
+E
+3.2% 41.0% A−>A
+2.1% B−>B
+A−>B M b) 9 53.7% B−>A
+e (
+z e si 6
+m o
+s
+o
+m 3 o
+hr
+C
+0
+elaM
+elameF
+)3H/PI(2gol
+)3H/PI(2gol
+CompartmentA
+CompartmentA3 Compartment B
+20
+15
+10
+5
+b M 0 Chr 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1920 2122 23 24 25 26 27
+re
+p20
+Compartment B3
+n15
+o itc
+a
+10
+5
+re 0
+tn Chr 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1920 2122 23 24 25 26 27
+I Centromere
+20
+15
+10
+5
+0
+C Chr 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1920 2122 23 24 25 26 27
+4 0.8
+3 0.6
+2 0.4
+1 0.2
+(6,146) (8,545) (11,486) (10,194)
+4 0.8
+3 0.6
+2 0.4
+1 0.2
+(5,499) (5,141) (5,808) (8,705) (5,888) (6,592) (10,299) (9,315) (3,110) (5,680)
+F
+Chromosomes
+2 1CP 1- 2 1CP 1-
+Comp.A
+Comp. B
+D
+Gene expression in males Gene expression in females 15 15
+10 10
+5 5
+0 0
+A B A B (5,036) (4,648) (5,057) (4,627)
+15 15
+10 10
+5 5
+1 2 3456789101112131415161718 192021222324252627 0 0
+FBG MBG Unb FBG MBG Unb
+(1,001) (548) (8,135) (1,001) (548) (8,135)
+)1+MPT(2gol
+elaM
+)1+MPT(2gol
+elaM
+)1+MPT(2gol
+elameF
+)1+MPT(2gol
+elameF
+Article https://doi.org/10.1038/s41467-024-53453-5
+p<2.2e-16 p<2.2e-16
+p=6.3e-06 p=0.0012 p<2.2e-16 p=0.0013 p=7.8e-06 p<2.2e-1
+NatureCommunications|( 2024)1 5:9590 6
+
+=== Page 7 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+Fig.3|High-resolutioncontactprobabilitymaprevealsthehigher-order expressionincompartments(A)and(B)inmalesandfemales,representedas
+organizationoftheEctocarpusgenome.ACompartmentA/Bannotationbased logs2(TranscriptsPerMillion+1).p-valuesrepresentWilcoxontests.Numbersin
+onprincipalcomponentanalysis.PC1standsforthefirstprincipalcomponent.The bracketsrepresentthenumberofgenes.ELengthsofconservedandswitchingA/B
+rightpanelshowsinter-chromosomalcontactpatternsofA/Bcompartment compartmentregionsinmaleandfemaleEctocarpusgenomes.“X->Y”indicates
+regionsbetweenchromosomes1and2.BInter-chromosomalcontactsofselected compartmentannotationinmales(“X”)andfemales(“Y”).Thepiechartindicates
+chromosome1regionswithotherchromosomes.Theplotsdescribeinter- pooleddatafromallchromosomes.FExpressionofsex-biasedgenes(SBG)in
+chromosomalcontactsbelongingtothecompartmentsA3(top),B3(middle),and compartmentA/Bregions.MBG:male-biasedgene;FBG:female-biasedgene;Unb,
+centromereregions(bottom).TheA/Bcompartmentannotationofindividual unbiasedgene.Numbersinbracketsrepresentthenumberofgenes.Thelowerand
+chromosomesisindicatedwithdifferentcolors.CComparisonofhistonemod- upperhingesoftheboxcorrespondtothefirstandthirdquartiles(the25thand
+ifications,representedaslog2(IP/H3)ofregionsenrichedwithselectedhistone 75thpercentiles).Theupperwhiskerextendsfromthehingetothelargestand
+marks.Foreachhistonemark,theenrichedregionsaregroupedaccordingtotheA/ smallestvaluesnofurtherthan1.5xIQRfromthehinge(Inter-QuartileRange,dis-
+BcompartmentsofEctocarpusmaleandfemale.Themeanvalueoflog2(IP/H3)is tancebetweenthefirstandthirdquartiles).P-valuesrepresentatwo-sampleWil-
+representedbyareddotineachboxplot.Numbersinbracketsrepresentthe coxonranksumtest.
+numberofpeaksofthecorrespondinghistoneChIP-seqdata.DLevelsofgene
+Fig.4|UandVsexchromosome3Darchitecture.APlotshowinggenedensity, maximumlikelihoodapproach,chromosomalstructureswereconstructedfrom
+GCcontent,andTEdensityin100kbwindowsandcompartmentA/B(PC1,red Hi-Cdatawithadefaultsettingof3DMax105.SDRsinthesimulatedmaleandfemale
+indicatespositivevaluescorrespondingtocompartmentA,andblueindicates chromosomesarecoloredinblueandred,respectively,andtelomeresarelabeled
+negativevaluescorrespondingtocompartmentB)in10kbwindowsacrossthe withblacktriangles.Ineachpanel,theblackarrowheadindicatesthecentromere.
+Ectocarpuschromosomes.Chromosome13isthesexchromosome.BHi-Cmapand ThetracksaboveeachHi-CmapshowA/Bcompartmentannotation(PC1),gene
+simulated3Dconfigurationsofsexchromosomesat10kresolution,employinga expression(RNA-seq),andvarioushistonemodificationChIP-seq.
+NatureCommunications|( 2024)1 5:9590 7
+
+=== Page 8 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+Fig.5|Ectocarpuscentromeresandcentromere-specificretrotransposons. dashedlinerepresentsaprotein-codingsequencethatispresumablymissing.The
+AThecentromericregionsofselectchromosomesandtheECRretrotransposons. domainsshownontheECR-1proteinare:PR=protease,RT=reversetranscriptase,
+Putativecentromeresandflankingregionsforfourchromosomes,includingtheU RH=RNaseH,INT=integrase,CD=chromodomain.CAlignmentofECR-1chro-
+chromosomefromthefemalegenomeassembly.Thecentromere(greenbox)is modomainandSMARTchromodomaincuratedmodel(smart00298).Conserved
+definedastheregionfromthefirsttothelastcopyofECRelements.Therepeats aminoacidsarecoloredgreen,andthethreearomaticaminoacidsthatare
+panelisshownasastackedareaplot,andthepercentageofeachrepeattypeis responsiblefortherecognitionofhistone-methylatedlysinesarehighlightedin
+plottedin5kbwindows.Codingsequence(CDS)densityisplottedin5kbwindows, yellow.DHistonemarksignal(log2(IP/input))intheputativecentromeresandthe
+andGCcontentisplottedin100bpwindows.Forallchromosomes,seeSupple- surroundingregions(30kb).Profilesofhistonemarksaroundthecentromeres.
+mentaryFig.9,andforgenomiccoordinates,seeSupplementaryData6.BSche- Thesolidlinerepresentsthelog oftheChIP-seqsignalrelativetotheinput,while
+2
+maticsoftheECRretrotransposons.Thelightblueboxeshighlighttheconserved theshadingrepresentsthe95%confidenceinterval(CI)ofthecenterfortheerror
+regionbetweenECR-1andECR-2,andapartialalignmentofthisregionisshown bands.Heatmapsshowingthechromatinstateofeachcentromereusingboth
+(PPT=polypurinetract).Only5’and3’fragmentsofECR-2wererecovered,andthe uniquelyandmulti-mappedreadsareshowninSupplementaryFig.10.
+sharea~64bpregionofhomologythatincludesthepolypurinetract Definingtheputativecentromeresastheregionbetweenthefirst
+thatimmediatelyprecedesthe3’terminalrepeat(Fig.5B).Wename andlastECRelement,lengthsrangefromonly6.8kbonchromosome
+these elements ECR-1 and ECR-2 for Ectocarpus Centromeric 25(essentiallyasinglecopyofECR-1)to153.9kbonthemalechro-
+Retrotransposon. mosome13(i.e.,chromosomeV),withamedianof38.6kb(Supple-
+Notably,theECR-1polyproteinfeaturesaC-terminalchromodo- mentary Data 6). On average per centromere, 33% of bases are
+main fused to the integrase domain (Fig. 5B, C). Chromodomains contributedbyECR-1,7.3%byECR-2,and34%byotherinterspersed
+recognize and bind histone-methylated lysines via a cage tertiary repeatsthatarenotexclusivetotheseregions.Tandemrepeatscon-
+structurethatisformedbythreearomaticresidues52,allofwhichare stitute only 3.5% of the putative centromeres, relative to 6.7% else-
+conservedintheECR-1polyprotein(Fig.5C). where in the genome. Although genes were generally absent from
+NatureCommunications|( 2024)1 5:9590 8
+
+=== Page 9 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+theseregions,certainchromosomesfeatureasmallnumberofgenes assembly of the reference genome of the brown alga Ectocarpus, a
+distributedamongtheECRcopies,includingchromosomeV,(Fig.5A). modelorganismforthiskeygroupofeukaryotes.TheEctocarpusV5
+Furthermore,onlyoneofthefourSDRgenesthatarecontainedwithin assembly includes telomeres for most chromosomes and very few
+the V centromere was sex-linked in the last brown algal common gapsand,therefore,providesanewreferencegenomeforthescien-
+ancestor (Ec-13_001830), while the others became sex-linked later tificcommunity.
+duringtheexpansionoftheSDRintheEctocarpales(Ec-13_001830.1) Chromosomefoldingpatternsvaryacrosslineages56.Forexam-
+andintheexpansionthatisexclusiveofEctocarpus(Ec-13_001870.1 ple,inmanyplantspecieswithrelativelylargegenomes,chromosomes
+and Ec-13_001890.1)49. The GC content of the putative centromeres adoptaRablconfigurationduringinterphase,inwhichcentromereor
+(52.7%)isonlymarginallylowerthantherestofthegenome(53.5%). telomere bundles are associated with opposite faces of the nuclear
+However,thisispartlydrivenbytheGCcontentofECR-1(58.2%),and envelope.ForchromosomeswithRablconfiguration,theirHi-Cmaps
+severalchromosomesdofeatureshortAT-richsequenceswithinthe display a characteristic belt that is perpendicular to the primary
+putative centromeres (e.g., chromosome 19, Fig. 5A). As expected, diagonal.Arabidopsis,incontrast,presentsaRosetteconfiguration57,
+followingtheirevolutionaryindependence,theputativecentromereof wherethe Hi-Cmaps feature conspicuous long-range intra-chromo-
+thefemaleUchromosomedifferssubstantiallyinlengthandcompo- somalcontactsduetotheformationofmegabase-sizeloops.Noneof
+sitionrelativetotheVchromosome. thesefeatureswerefoundintheEctocarpusHi-Cmap,suggestingthat
+TofurthercharacterizetheEctocarpusputativecentromeres,we itschromatinadoptsanon-Rablandnon-Rosetteconfiguration.The
+analyzedtheassociatedchromatinpatternusingChIP-seqdata(Fig.5D Chromatin arrangement of interphase chromosomes in Ectocarpus
+andSupplementaryFig.10).Despitetheirassignmenttocompartment involvedtelomeresofallchromosomesandcentromeresofallchro-
+A, the putative centromeres exhibit a slight enrichment with the mosomes clustering together. Therefore, despite different linear
+H3K79me2markincomparisontothesurroundinggenomicregionsin genome architecturesand centromere sequencecompositions,cen-
+themaleSDR.Incontrast,thehistonemarks associated withactive tromereinteractionsappeartobeapervasivefeatureineukaryotes,
+genes (H3K4me3, H3K9ac, H3K27ac, and H3K36me3) were strongly fromplantsandanimalstobrownalgae.
+depletedwithintheputativecentromeresbutstronglyenrichedinthe TADs,whoseboundariespartitionthegenomeintodistinctreg-
+surroundingregions,consistentwiththeircompartmentassignment ulatoryterritories,areaprevalentstructuralfeatureofgenomepack-
+andthepresenceofflankinggenes.Interestingly,onafewchromo- ing in animal and plant species, but our observations showed that
+somes,theH3K79me2patternextendsbeyondtheboundariesofthe TADs are not prominent in the Ectocarpus genome. Note that Ecto-
+ECR elements. This observation holds true when using a different carpushasarelativelysimplemorphologywithareducednumberof
+mappingmethod(removingmulti-mappingreads)forchromosomes celltypes.TheHi-Cmaps,thus,arelikelytofaithfullyrepresentthe
+16,22,andV(SupplementaryFig.10A,B),allofwhichhaveflanking interphasechromatinstructureofmaleandfemaleEctocarpusrather
+regionsthatarehighlyenrichedwithinterspersedrepeats(TEs). thananaverageconformationacrossmulti-celltypesasinothermore
+complexorganisms.ThisfeatureallowsustoconcludethatEctocarpus
+Aninserted(endogenous)viralelementexhibitsaunique hasanon-RablchromatinconformationanddoesnotexhibitTADsata
+chromatinconformation locallevel.TheArabidopsisgenomeisanotherexampleinwhichTADs
+MarinefilamentousbrownalgaeoftheorderEctocarpalesfrequently areabsent26,andthisfeatureisthoughttoberelatedtoArabidopsis
+carry endogenous giant viruses with large double-stranded DNA smallgenomesize,highgenedensity,andshortintergenicregions.
+genomes53.Ectocarpussp.7,inparticular,hasbeenshowntoharbor GiventhatEctocarpushassimilargenomiccharacteristics,theabsence
+such type of endogenous viral element inserted in chromosome 6, ofTADsinEctocarpussupportsthehypothesisthatTADsmayform
+derivedfromtheEctocarpusphaeovirusEsV-131,54,55.Weconfirmedthe when the genome size is above a certain threshold58. Note that in
+presence of an endogenous viral element (that we name Ec32EVE) Arabidopsis,despiteitsgenomenothavingclearTADs,over1000TAD-
+localizedwithinchromosome6inourV5Ectocarpusgenome(Fig.6A, boundary-like and insulator-like sequences were found from Hi-C
+seealsoFig.1A,).TheEc32EVEis399kbplong,contains199genes,and maps normalized with 2kb genomic bins26. These regions possess
+is covered with a large domain of the repression-associated mark similar properties to those of animal TAD borders/insulators, i.e.,
+H3K79me2 previously shown to be associated with the silencing of chromatincontactscrossinginsulator-likeregionsarerestricted,and
+transposableelementsinEctocarpus42,43.TheEc32EVEregionexhibitsa they are enriched for open chromatin. The Ectocarpus genome, in
+depletionofactivation-associatedhistonemarksH3K4me3,H3K9ac, contrast,ismainlypartitionedinH3K79me2richandH3K79me2poor
+H3K27ac,andH3K36me3(Fig.6A).Consistentwiththisheterochro- regions,thatlargelydefineAandBcompartments,butwedidnotfind
+matic landscape, RNAseq analysis showed negligible expression anyevidenceforcanonicalinsulatorsnor‘TAD-boundery-like’regions.
+throughouttheentireEc32EVEregion(Fig.6A),highlightingthesilent NotethatCTCFisabsentinthegenomeofEctocarpus,similartoyeast,
+natureofthepotentiallycodingregionswithintheendogenousviral Caenorhabditiselegant,andplants59.
+element.Thechromosome6Hi-Cmapfurtherrevealedhighlevelsof Thehigh-resolution,sex-specificHi-Cmapsofhaploidindividuals
+compactionandinsulation,associatedwiththeviralinsertionregion allowedustoexaminethe3DstructureoftheUandVsexchromo-
+(Fig.6A).Remarkably,theEc32EVEregiondisplayedstronglong-range somesintheinterphasenucleusofEctocarpusmalesandfemales.The
+contact with telomeres in the nuclear 3Dspace (Fig. 6B). We asked UandVchromosomesarelargelyhomomorphic,eachcontaininga
+whetherthisobservation wasrelated tothe highlyheterochromatic small,non-recombining region9,49thatharbors several dozen genes,
+natureoftheEc32EVEregion.However,othergenomicregionsequally including the master male-determining factor MIN60, and a largely
+markedwithlongstretchesofH3K79me2didnotnecessarilyclusterin heterochromaticlandscape43.OurEctocarpusV5yieldedgaplessSDRs
+3Dwithtelomeres(SupplementaryFig.11).Itappears,therefore,that anddemonstratedthattheUandVSDRsspanthecentromere.The
+theEc32EVEinsertion,ratherthanthechromatinstateofthisregion linkage between the mating type (MT) locus and centromeres is a
+perse,isimplicatedintheunique3Dstructureofthisregion. commonfeatureofhaploidMTchromosomesinfungi.Forexample,in
+the Microbotryum fungi, recombination suppression links the MT-
+Discussion determininglocitocentromeres61,62,andthisisthoughttohelppre-
+High-quality and complete referencegenomeassemblies are funda- serveheterozygosityand/orbebeneficialunderauto-fecundation,asit
+mental for the application of genomics to a range of disciplines in increasesthedegreeofcompatibilitybetweengametesfromthesame
+biology, from evolutionary genomics genetics to biodiversity con- individual.AsimilarprocessisunlikelytobeoperatinginEctocarpus
+servation.Here,weobtainedahighlyaccurateandnearlycomplete because there is no intra-tetrad direct crossing; haploid spores
+NatureCommunications|( 2024)1 5:9590 9
+
+=== Page 10 ===
+A
+4.0 4.2 4.4 4.6 4.8Mb
+0 10
+observed
+-4 4
+observed/expected
+B
+T
+EVE
+T
+disperseaftermeiosis,developintomaleandfemalegametophytes, duringwhichthecentromerewassubsumedinthisregionlikelyviaa
+andproducegametesatalaterstage63.Furthermore,onlyoneofthe large-scaleinversion,assuggestedbycomparativegenomicstudies49.
+fourSDRgenesthatarecontainedwithintheVcentromerewassex- Nonetheless,wecannotfullyexcludeascenariowheretheancientSDR
+linkedinthelastbrownalgalcommonancestor(Ec-13_001830),while geneswereinitiallylocatedinthecentromereandwerelatertranslo-
+theothersbecamesex-linkedlaterduringtheexpansionoftheSDRin catedelsewhereastheSDRexpanded.
+theEctocarpales(Ec-13_001830.1)andintheexpansionthatisexclu- Whatisthepotentialroleofthesexchromosome3Dchromatin
+siveofEctocarpus(Ec-13_001870.1andEc-13_001890.1)49.Itis,there- configuration?Amongnumerousstepsrequiredforgeneexpression,
+fore, more conceivable that SDR linkage to the centromere in the spatial organization of the genome is known to modulate DNA
+Ectocarpusoccurredduetoexpansionofthenon-recombiningSDR, accessibilitytothetranscriptionalmachineryandtopromotecontacts
+0.4
+2.4
+4.4
+6.4
+bM8.4
+0 1 2 3 4 5 6 7 8 9Mb
+0 300
+observed
+-4 4
+observed/expected
+0
+1
+2
+3
+4
+5
+6
+7
+8bM9
+Article https://doi.org/10.1038/s41467-024-53453-5
+0 4 0 4 H3K4me3
+0 4 0 4 H3K9ac
+0 4 4 0 H3K27ac
+2 2 H3K36me3
+0 0
+4 4 H3K79me2
+0 0
+1 1 RNA-seq
+0 0
+1 1 PC1
+-1 -1
+Fig.6|Virusinsertionregion(EVE)isinsulatedandshowsstronginteractions configurationsofchromosome6at10kresolution,generatedusing3DMax105.The
+withtelomeres.AHi-Cmapofchromosome6.Thezoomed-inregiontotheright EVEregioniscoloredinaquamarine,andthetelomeresarelabeledwithblack
+containstheEVE(4.2–4.6Mb).ThetracksaboveeachHi-CmapshowA/Bcom- triangles.Totheright,theEc32EVEregioniszoomedintohighlightthelong-range
+partmentannotation(PC1),geneexpression(RNA-seq),andhistonePTMsChIP-seq contactswiththetelomeres.
+tracks.AblueshademarkstheregionoftheEc32EVE.BSimulated3D
+NatureCommunications|( 2024)1 5:9590 10
+
+=== Page 11 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+between genes and distant regulatory DNA elements such as giantviralinfection75,theEctocarpusstrainusedinthisstudyhasnever
+enhancers25.InthecaseofEctocarpus,thecorrectspatialandtemporal been observed to produce virus particles, and Ec32EVE genes are
+window of transcriptional activation of genes contained within the transcriptionally silent31. Here, we showed that the silencing of
+SDRiscriticaltoensuresexdeterminationanddifferentiationinthe Ec32EVE genes correlated with the deposition of large domains of
+brownalgaltissues.Itis,therefore,likelythatthetighttranscriptional repressive-associatedchromatinmarkH3K79me2,concomitantwith
+regulationoftheSDRisachievedbothby3Dchromatinremodelingin depletionofactivation-associatedmarks.Moreover,theinsertedgiant
+conjunctionwithhistonePTMsandsmallRNAs44.Whilstthe3Dchro- viralelementwasassociatedwiththeBcompartment,andadopteda
+matin configuration of animal and plant sex chromosomes remains highly insulated conformation in the 3D nuclear space, exhibiting
+largelyelusive,itiswellknownthatchromatin3Dstructureisinvolved strong long-range contacts with the telomeres. It is possible that
+intherepressionofthesilentMTlociinyeastSaccharomycescerevisiae mechanismssuchasphaseseparationandmaybeloopextrusion76may
+duringmatingtypeswitching64,65.Therefore,itappearsthatmodula- underlie the specific 3D configuration of this region. Whilst the
+tionofmatingtypeorsexchromosomearchitecturemayplayasig- detailedmechanismsunderlyingtherelationshipbetweengiantvirus
+nificant role in controlling sex-specific features across eukaryotic latencyandgene-silencingmechanisms,includingthe3Darchitecture
+lineages. ofthechromatin,remaintobedetermined,ourstudyprovidesthefirst
+TheEctocarpusV5assemblyandhigh-resolutionHi-Cmapallowed descriptionofthe3Dconfigurationofaninsertedgiantviralelement
+ustoexaminecentromericsequencesinthisorganism.Weobserved and strong evidence for an interplay between 3D chromatin archi-
+27uniquecentromeresequencesoccurringonceperchromosome,a tecture, H3K79me2 domains, and EVE gene silencing, opening new
+findingthathelpstoresolvenucleargenomeorganizationandindi- avenuestogaininsightsregardingthefunctionalsignificanceofthese
+cates monocentric regional centromeres. The centromeres of Ecto- interactions.
+carpusmaybecategorizedastransposon-richandprimarilycomposed
+of centromere-specific retrotransposons, a relatively common cen- Methods
+tromeric organization found in species including the amoeba Dic- Brownalgaeculture
+tyostelium discoideum66,67 and the oomycete Phytophthora sojae68, Algae were cultured as previously described77. Briefly, Ectocarpus
+wherethe centromere-specificretrotransposons areassociated with strainsEc32,Ec25,Ec561,andEc560weregrowninautoclavednatural
+the centromere-specific histone H3 variant (cenH3). Although ECR-1 seawater(NSW)withPESat14°Cwiththelightintensityof20μmol
+presumablytargetscentromericDNA(andECR-2mayhavedonesoin photons m−2 s−1 (12h light/12h dark). The medium was changed
+the past), it remains to be determined whether the ECR elements every week. Before collection, algae were treated with antibiotics:
+constitutethecentromereinEctocarpus.Theputativecentromeresare Streptomycin (25mg/L), Chloramphenicol (5mg/L), and PenicillinG
+short relative to the transposon-rich centromeres of many other (100mg/L)forthreedaystolimitbacterialgrowth.
+species51,andwecannotruleoutanassociationbetweencenH3and
+shortAT-richsequences,asindiatoms69.ChIP-sequencingofcenH3 Hi-C
+willberequiredtodistinguishbetweenthesepossibilities. An in situ Hi-C protocolof plants78 wasoptimized forbrown algae.
+ThefusionofanLTRintegrasetoaC-terminalchromodomainis Ectocarpuscultureswerecollectedusinga40µmfilterandfixedin2%
+mostwidelyknownfromtheevolutionaryancientchromovirusclade (vol/vol)formaldehydefor30minatroomtemperature,andthecross-
+of Metaviridae LTRs, where the presence of the chromodomain linkingreactionwasquenchedwith400mMglycine.Approximately
+enables recognition of specific histone modifications and targeted 50mgfixedalgaesuspendedin1mlnucleiisolationbuffer(0.1%triton
+insertionatassociatedgenomicsites70.Inplants,theCRMsubcladeof X-100,125mMsorbitol,20mMpotassiumcitrate,30mMMgCl2,5mM
+chromovirusLTRscontainsmanycentromere-targetingfamiliesthat EDTA, 5mM 2-mercaptoethanol, 55mM HEPES at pH 7.5) with 1X
+accompany satellite arrays and constitute a major component of protease-inhibitorina2mlVK05tube,thenhomogenizedbyPrecellys
+centromeric DNA71. Independent lineages of chromodomain- Evolutionbeadshomogenizer(Bertintechnologies)withthefollowing
+containingLTRshavebeenreportedinStramenopiles,includingthe settings: 7800rpm, 30s each time, 20s pause each grinding cycle,
+Chronos Metaviridae elements of oomycetes72 and the CoDi-like repeat5times.Over1millionnucleiwereisolatedanddigestedover-
+Pseudoviridae (i.e., Ty1/Copia) elements of diatoms73. Interestingly, night by Dpn II, DNA ends were labeled with biotin-14-dCTP, then
+ECR-1doesnotappeartobeamemberofeitherthechromovirusor ligatedbyT4DNAligaseenzyme.ThepurifiedHi-CDNAwassheared
+Chronoscladesandinsteadismostcloselyrelatedtochromodomain- by covaries E220 evolution and libraries were prepared using the
+containingoomyceteLTRsthatareyettobephylogeneticallyclassified NEBNextUltraIIDNALibraryPrepKit(NEB,no.E7645),andtheaver-
+(e.g.,Gypsy-20_PRfromPhytophthoraramorum).Wehypothesizethat agesizeofthelibrarywasdetectedbybioanalyzer,thefinallibrarywas
+the chromodomain of ECR-1 may enable centromere-targeted inte- sequencedwith150bppaired-endreadsonanIlluminaHiSeq3000
+gration in Ectocarpus, either by recognition of cenH3 or other platform.Twobiologicalreplicateswereperformedforeachstrain.
+centromere-associated proteins, implying evolutionary convergence
+withtheCRMelementsofplants.However,itisunlikelythatthetar- Nanoporesequencing
+getingmechanismisitselfconvergentsincethecentromere-targeting High molecule weight (HMW) DNA of Ectocarpus male (Ec32) and
+CRM elements feature derived chromodomains that lack the three female(Ec25)wereisolatedusingOmniPrep™kit(G-Biosciences)with
+conservedaromaticaminoacids71,whicharepresentinECR-1. slightmodifications.500mgoffreshcollectedtissuewasdriedand
+VirusesthattranscribetheirDNAwithinthenucleushavetoadapt resuspendedin1mllysisbuffer,thenhomogenizedusingaPrecellys
+tothemolecularmechanismsthatgoverntranscriptionalregulation. mixer. Samples were incubated at 60°C for 1h with proteinase K,
+Theinteractionbetweenchromatinandviral-directedmodulationof inversedevery15min.HMW-gDNAwasdriedandelutedby10mMph
+chromatin is a critical component of the viral-host interaction74. 8.0Tris-HCl,andincubatedat55°Cfor30minwith0.5μL10mg/ml
+However,thecomplexityofthehigher-orderorganizationofthehost RNaseA. The concentration of HMW-gDNA was quantified using an
+genomeanditspotentialinfluenceintheregulationofgeneexpres- InvitrogenQubit4Fluorometer,andmoleculesizedistributionswere
+sionraisesquestionsregardingthespatialarrangementofintegrated estimated using a FEMTO Pulse system (Agilent). The sample was
+viralDNAinthehost’sgenome.Phaeovirusesarelatentgiantdouble- furthercleanedandconcentratedusingAMPureXPSPRIparamagnetic
+stranded DNA viruses that insert their genomes into those of their beads(BeckmanColter)ataDNA:beadvolumeratioof1:0.6,followed
+brown algal (Phaeophyceae) hosts53,55. Remarkably, although about bytwowashesusingfreshlyprepared70%ethanolandresuspensionin
+50%ofindividualsinEctocarpusfieldpopulationsshowsymptomsof 10mMph8.0Tris-HCl.1μgHMW-gDNAwasusedfornanoporelibrary
+NatureCommunications|( 2024)1 5:9590 11
+
+=== Page 12 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+preparationandsequencingaccordingtothestandardprotocolofthe the guidelines provided in the documentation at https://cooltools.
+ONTLigationSequencingKit(Nanopore,https://store.nanoporetech. readthedocs.io/en/latest/notebooks/contacts_vs_distance.html. In
+com/eu/ligation-sequencing-kit110.html).Sequencingwasperformed short, P(s) was determined by dividing the number of observed
+onanONTMinIONMk1BwiththreeR9.4.1flowcells. interactionswithineachbinbythetotalnumberofpossiblepairs.
+Re-assemblyofgenomesassistedbyNanoporeandHi-C A/Bcompartmentidentification
+Base-calling was done by ONT Guppy v6.5.7 (--trim_adapters TheA/BcompartmentstatuswasdeterminedusingEigenvalues(E1)
+–trim_primers)(Wick et al., 2019). A de novo draft male genome obtainedthrougheigenvectordecompositionofHi-Ccontactmaps.
+assembly was generated based on Ec32 ONT data by the Canu TocalculatetheE1valuesata10kbresolution,Cooltoolssoftwarewas
+assemblerv2.2(genomeSize=220m-pacbio-raw)(Korenetal.,2017), utilizedwiththe“cooltoolseigs-trans”functionandGCdensityfile92.
+withthreeiterationsoferrorcorrectionbyPilonv1.2479.Anadditional TheresultingE1valueswerethenloadedintotheplaidpatternofHi-C
+scaffolding step was accomplished by ARCS v1.2.5 (z=1500m=8- contactmaps.Manualvalidationbasedonintraorinter-chromosomal
+10000s=70c=3l=3a=0.3)80.Aslong read sequencing input,the interactionsinHi-Cwasperformedalongeachchromosometoobtain
+originalONTreaddatawasextendedbythepreviousassembly31;the thefinallistof“E1”values.Sincethedirectionofeigenvaluesisarbi-
+samestrategywasusedforthenewEctocarpusfemaledraftchromo- trary,positivevalueswereassignedthelabel“A”,whilenegativevalues
+some13withEc25ONTreadsonlymappedtothemalechromosome13 wereassignedthelabel“B”basedontheirassociationwithGCorgene
+andpreviouspublishedfemaleSDRscaffold. density.Thecompartmentborderwasdefinedastheedgebinsepar-
+TheHi-CrawreadsunderwentapreprocessingstepusingTrim- atingtheAandBcompartments.
+momatic v.0.39 with a default setting to remove the adapters and
+other Illumina-specific sequences81. Subsequently, the clean reads ChIP-seqandRNA-seq
+werealigneddraftgenomesusinga3Ddenovoassembly(3D-DNA) ChIP-seqandRNA-seqdatafromthemale(Ec561)andfemale(Ec560)
+pipeline, following82. The resulting Hi-C contact map, based on the strainswereobtainedfrom44.Thedatasetsincludetworeplicatesof
+initialchromosomalassembly,wasvisualizedusingJuicebox83.Juice- H3K4me3,H3K9ac,H3K27ac,H3K36me3,andH3K79me2samples,as
+boxalsofacilitatedthemanualadjustmentofcontigorientationsand wellastwocontrolsamples(aninputcontrolcorrespondingtosoni-
+orderalongthechromosomes,basedontheobservedcontacts.Dur- catedDNAandanti-histoneH3).Toprocessthedata,thenf-coreChIP-
+ingthisadjustmentprocess,someincorrectlyplacedsequenceswere seqpipelinev2.0.0wasemployed93.Briefly,therawdataunderwent
+trimmedfromtheoriginalcontigsandreassembledwiththeappro- trimmingusingTrimGalorev0.6.494,andthepaired-endreadswere
+priateones.Theorientationofthefinalchromosomenamewascor- alignedtothereferencegenomeusingBWAv0.7.1795.Subsequently,
+rectedwiththepreviousreferencegenome30.Torefinetheassembly, MACS2 with default parameterswasused to call broadand narrow
+we employed TGS-GapCloser with error correction by racon v1.4.3, peaks96.PeakscalledwithMACS2foreachofthehistonemarks(nor-
+alongwithRFfillerutilizingONTreadsforgapfilling84,85.Subsequently, malizedbyH3)werecomparedintheAversusBcompartmentregions
+an assessment of genome quality was conducted by Benchmarking toexaminetheenrichmentofeachmarkpercompartment.Inshort,
+Universal Single-Copy Orthologs (BUSCO)34 together with its eukar- weusedMACS2tocallpeaksforeachIP,withH3asthecontrol.The
+yoteandstramenopilesdatabasesinversionodb10. ‘fold_enrichment’ values from the generated files were used for co-
+TobeconsistentwiththeV2genome,weextractedthegapless analysiswithcompartmentsA/B.Theplotvalues(representedonthey-
+1.55Mbfemalesex-determiningregion(SDR)ofthefemaleassembly axis)arethelog2-transformed‘fold_enrichment’valueslocatedineach
+and added it asa separate contigto the malegenome (fSDR). This compartmentAorB.
+‘reference’assemblyisthenewEctocarpusspV5referencegenome. ThreereplicatesofRNA-seqdataweretrimmedbyTrimmomatic
+Toidentifybacterialcontaminationinthegenomeassemblies,the v0.39andmappedontheEctocarpusV5referencegenome(Supple-
+newlyassembledscaffoldswereanalyzedbykraken2(version2.1.3)86, mentaryFig.1)byGSNAPalignerv2021-12-1781,97,uniquemappedread
+blastn(version2.13.0,ntdatabase2022-07-01)87andblobtools(ver- pairs were used to calculate read counts per gene by featureCount
+sion 1.1.1)88. Hits identified by all three tools were considered, and v2.0.3,DEseq2(v1.41.6,Bioconductor)wasusedfordetectiondiffer-
+corresponding contamination scaffolds were removed. During the entialexpressiongeneswiththethresholdofadjustedp-value=<0.01
+contaminationanalyses,weremovedtwoHi-Cscaffoldscorrespond- andlog2foldchange>=1,TPM(TranscriptsPerMillion)wasusedfor
+ingtothebacteriageneraParaglaciecolaandHalomonas. transcriptabundancequantification43,98,99.
+Hi-Cdataanalysis Centromerecharacterization
+TheHi-CreadswereprocessedusingtheJuicerpipeline89,andbinning Broadcentromericregionsweredeterminedbyvisuallyassessingthe
+wasperformed atvarious sizes,including 2,5, 10, 20, 50, 100, and Hi-C contact maps. To assess the repeat content of these regions,
+500kb. The clean Hi-C data was mapped to its corresponding re- RepeatModeler v2.0.2100 was run on the male Ec32 V5 genome
+assembledreferencegenome(maleorfemaleEctocarpusV5,Supple- assemblytogeneratedenovorepeatconsensusmodels,usingtheflag
+mentaryFig.1)usingBowtie290.Duringthealignment,thecleanreads “-LTRStruct” to perform LTR structural searches. The subsequent
+werealignedend-to-end,andspanningligationjunctionsweretrim- repeatlibrarywasprovidedasinputtoRepeatMaskerv4.0.9(https://
+med at their 3’-end and realigned to Ectocarpus newly assembled www.repeatmasker.org/RepeatMasker/) to identify the genomic
+genome.Theresultingalignedreadsfrombothfragmentmateswere coordinatesofrepeats.TandemRepeatsFinderv4.09.1101wasrunto
+thenpairedandstoredinapaired-endBAMfile.InvalidHi-Creads, identify coordinates of satellite and microsatellite DNA using the
+including discarding dangling-end reads, same-fragment reads, self- recommendedparameters“2578010502000”,enablingsatellite
+circled reads, and self-ligation reads, were removed from further DNAwithmonomersupto2kbtobeidentified.Finaltandemrepeat
+analyses. coordinates were achieved by combining the simple and low-
+complexity repeats identified by RepeatMasker with the repeats
+Chromosomalcontactprobability identifiedbyTandemRepeatsFinder.Allotherrepetitivecoordinates
+ThereadsinformationprocessedbytheJuicerpipelineinthe“mer- identifiedbyRepeatMaskerthatdidnotoverlaptandemrepeatswere
+ged_nodups.txt”wereconvertedtopairsusingthepairixtool91.The assumedtobeinterspersedrepeats(i.e.,transposableelements).
+draftgenomewasdividedinto1000bpbins,andthecontactprob- Putative centromeric repeats were identified by searching for
+abilityP(s)wascalculatedandvisualizedusingcooltools92following repeatfamiliesthatwerebothalmostexclusivelypresentinthebroad
+NatureCommunications|( 2024)1 5:9590 12
+
+=== Page 13 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+centromericregionsdefinedbythecontactmapsandcommontoall 16. Yue,J.etal.Theoriginandevolutionofsexchromosomes,
+chromosomes. The two repeat models that met these criteria were revealedbysequencingoftheSilenelatifoliafemalegenome.
+thenmanuallycuratedfollowingGoubertetal.102.Retrotransposons Curr.Biol.33,2504–2514(2023).
+relatedtoECR-1wereidentifiedbypassingthepredictedproteinto 17. Misteli,T.Theself-organizinggenome:Principlesofgenome
+RepbaseCensoronlinetool103.Centromericcoordinatesweredefined architectureandfunction.Cell183,28–45(2020).
+as the first to the last copy of ECR elements (see Supplementary 18. Chen,L.-F.&Long,H.K.Topologyregulatoryelements:From
+Data6).AllcentromericanalyseswereperformedonthemaleEc32V5 shapinggenomearchitecturetogeneregulation.Curr.Opin.
+genome,exceptfortheUchromosome,whichwasanalyzedusingthe Struct.Biol.83,102723(2023).
+femaleEc25genome. 19. Rowley,M.J.etal.Evolutionarilyconservedprinciplespredict3D
+chromatinorganization.Mol.Cell67,837–852(2017).
+Reportingsummary 20. Dixon,J.R.etal.Topologicaldomainsinmammaliangenomes
+Further information on research design is available in the Nature identifiedbyanalysisofchromatininteractions.Nature485,
+PortfolioReportingSummarylinkedtothisarticle. 376–380(2012).
+21. Sanborn,A.L.etal.Chromatinextrusionexplainskeyfeaturesof
+Dataavailability loopanddomainformationinwild-typeandengineeredgenomes.
+The Nanopore and Hi-C data generated in this study have been Proc.Natl.Acad.Sci.USA112,https://doi.org/10.1073/pnas.
+deposited in the NCBI database under the project number 1518552112(2015).
+PRJNA1105946.EctocarpusV5genomeandgeneannotation,thepro- 22. Rao,S.S.P.etal.Cohesinlosseliminatesallloopdomains.Cell
+cessedHi-C,ChIP-seq,andRNA-seqdataareavailableinEdmondof 171,305–320(2017).
+Max Planck Digital Library collection (https://doi.org/10.17617/3. 23. Dong,P.etal.3DChromatinarchitectureoflargeplantgenomes
+QXUAMNandhttps://doi.org/10.17617/3.NQDSLW).TheRNA-seqand determinedbylocalA/Bcompartments.Mol.Plant10,
+ChIP-seqdatasetsusedinthisstudywereretrievedfromtheNCBIGene 1497–1509(2017).
+ExpressionOmnibusrepository:PRJNA1055718. 24. Heger,P.,Marin,B.,Bartkuhn,M.,Schierenberg,E.&Wiehe,T.The
+chromatininsulatorCTCFandtheemergenceofmetazoan
+References diversity.Proc.Natl.Acad.Sci.USA109,17507–17512(2012).
+1. Bachtrog,D.etal.Areallsexchromosomescreatedequal?Trends 25. Szabo,Q.etal.Regulationofsingle-cellgenomeorganizationinto
+Genet.27,350–357(2011). TADsandchromatinnanodomains.Nat.Genet.52,
+2. Charlesworth,D.PlantSexChromosomes.Annu.Rev.PlantBiol. 1151–1157(2020).
+67,397–420(2016). 26. Wang,C.etal.Genome-wideanalysisoflocalchromatinpacking
+3. Abbott,J.K.,Nordén,A.K.&Hansson,B.Sexchromosomeevo- inArabidopsisthaliana.GenomeRes.25,246–256(2015).
+lution:historicalinsightsandfutureperspectives.Proc.R.Soc.B 27. Crevillén,P.,Sonmez,C.,Wu,Z.&Dean,C.Ageneloopcontaining
+Biol.Sci.284,20162806(2017). thefloralrepressorFLCisdisruptedintheearlyphaseofverna-
+4. Ponnikas,S.,Sigeman,H.,Abbott,J.K.&Hansson,B.Whydosex lization.EMBOJ.32,140–148(2012).
+chromosomesstoprecombining?TrendsGenet.34, 28. Ramirez-Prado,J.S.,Rodriguez-Granados,N.Y.,Ariel,F.,Raynaud,
+492–503(2018). C.&Benhamed,M.Chromatinarchitecture:Anewdimensionin
+5. Umen,J.&Coelho,S.Algalsexdeterminationandtheevolutionof thedynamiccontrolofgeneexpression.PlantSignal.Behav.11,
+anisogamy.Annu.Rev.Microbiol.73,267–291(2019). e1232224(2016).
+6. Olito,C.&Abbott,J.K.Theevolutionofsuppressedrecombina- 29. Lee,H.&Seo,P.J.Accessiblegenebordersestablishacore
+tionbetweensexchromosomesandthelengthsofevolutionary structuralunitforchromatinarchitectureinArabidopsis.Nucleic
+strata.Evolution77,1077–1090(2023). AcidsRes.51,10261–10277(2023).
+7. Charlesworth,B.ModelforevolutionofYchromosomesanddosage 30. Cormier,A.etal.Re-annotation,improvedlarge-scaleassembly
+compensation.Proc.Natl.Acad.Sci.USA75,5618–5622(1978). andestablishmentofacatalogueofnoncodinglociforthegen-
+8. Beukeboom,L.&Perrin,N.TheEvolutionofSexDetermination. omeofthemodelbrownalgaEctocarpus.N.Phytol.214,
+(OxfordUniversityPress,2015). 219–232(2017).
+9. Ahmed,S.etal.Ahaploidsystemofsexdeterminationinthe 31. Cock,J.M.etal.TheEctocarpusgenomeandtheindependent
+brownalgaEctocarpussp.Curr.Biol.CB24,1945–1957(2014). evolutionofmulticellularityinbrownalgae.Nature465,
+10. Mahajan,S.,Wei,K.H.-C.,Nalley,M.J.,Gibilisco,L.&Bachtrog,D. 617–621(2010).
+DenovoassemblyofayoungDrosophilaYchromosomeusing 32. Chaux-Jukic,F.etal.Architectureandevolutionofsubtelomeres
+single-moleculesequencingandchromatinconformationcap- intheunicellulargreenalgaChlamydomonasreinhardtii.Nucleic
+ture.PLOSBiol.16,e2006348(2018). AcidsRes.49,7571–7587(2021).
+11. Cechova,M.etal.DynamicevolutionofgreatapeYchromo- 33. Kawai,H.,Nakayama,T.,Inouye,I.&Kato,A.LINKAGEOF5S
+somes.Proc.Natl.Acad.Sci.USA117,26273–26280(2020). RIBOSOMALDNATOOTHERrDNASINTHECHROMOPHYTIC
+12. Montgomery,S.A.etal.Chromatinorganizationinearlyland ALGAEANDRELATEDTAXA1.J.Phycol.33,505–511(1997).
+plantsrevealsanancestralassociationbetweenH3K27me3, 34. Manni,M.,Berkeley,M.R.,Seppey,M.&Zdobnov,E.M.BUSCO:
+transposons,andconstitutiveheterochromatin.Curr.Biol.CB30, Assessinggenomicdataqualityandbeyond.Curr.Protoc.1,
+573–588(2020). https://doi.org/10.1002/cpz1.323(2021).
+13. Carey,S.B.etal.Gene-richUVsexchromosomesharborcon- 35. Ouyang,W.,Xiong,D.,Li,G.&Li,X.Unravelingthe3Dgenome
+servedregulatorsofsexualdevelopment.Sci.Adv.7,https://doi. architectureinplants:Presentandfuture.Mol.Plant13,
+org/10.1126/sciadv.abh2488(2021). 1676–1693(2020).
+14. Moraga,C.etal.TheSilenelatifoliagenomeanditsgiantYchro- 36. Lieberman-Aiden,E.etal.Comprehensivemappingoflong-range
+mosome.Preprintathttps://doi.org/10.1101/2023.09.21. interactionsrevealsfoldingprinciplesofthehumangenome.
+558754(2023). Science326,289–293(2009).
+15. Rhie,A.etal.ThecompletesequenceofahumanYchromosome. 37. Grob,S.,Schmid,M.W.&Grossniklaus,U.Hi-CAnalysisin
+Nature621,344–354(2023). arabidopsisidentifiestheKNOT,astructurewithsimilarities
+NatureCommunications|( 2024)1 5:9590 13
+
+=== Page 14 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+totheflamencolocusofDrosophila.Mol.Cell55,678–693 60. Luthringer,R.etal.Repeatedco-optionofHMG-boxgenesforsex
+(2014). determinationinbrownalgaeandanimals.Sciencehttps://doi.
+38. Nora,E.P.etal.Spatialpartitioningoftheregulatorylandscapeof org/10.1126/science.adk5466(2024).
+theX-inactivationcentre.Nature485,381–385(2012). 61. Corcoran,P.etal.Introgressionmaintainsthegeneticintegrityof
+39. Ruiz-Velasco,M.&Zaugg,J.B.Structuremeetsfunction:How themating-typedeterminingchromosomeofthefungusNeuro-
+chromatinorganisationconveysfunctionality.Curr.Opin.Syst. sporatetrasperma.GenomeRes.26,486–498(2016).
+Biol.1,129–136(2017). 62. Carpentier,F.etal.Convergentrecombinationcessationbetween
+40. Yin,X.etal.BindingbythePolycombcomplexcomponentBMI1 mating-typegenesandcentromeresinselfinganther-smutfungi.
+andH2Amonoubiquitinationshapelocalandlong-rangeinter- GenomeRes.29,944–953(2019).
+actionsintheArabidopsisgenome.PlantCell35, 63. Coelho,S.M.&Umen,J.Switchingitup:algalinsightsintosexual
+2484–2503(2023). transitions.PlantReprod.34,287–296(2021).
+41. Pei,L.,Li,G.,Lindsey,K.,Zhang,X.&Wang,M.Plant3Dgenomics: 64. Belton,J.-M.etal.TheconformationofyeastchromosomeIIIis
+theexplorationandapplicationofchromatinorganization.N. matingtypedependentandcontrolledbytherecombination
+Phytol.230,1772–1786(2021). enhancer.CellRep.13,1855–1867(2015).
+42. Bourdareau,S.etal.Histonemodificationsduringthelifecycleof 65. Li,M.,Fine,R.D.,Dinda,M.,Bekiranov,S.&Smith,J.S.ASir2-
+thebrownalgaEctocarpus.GenomeBiol.22,12(2021). regulatedlocuscontrolregionintherecombinationenhancerof
+43. Gueno,J.etal.Chromatinlandscapeassociatedwithsexualdif- SaccharomycescerevisiaespecifieschromosomeIIIstructure.
+ferentiationinaUVsexdeterminationsystem.NucleicAcidsRes. PLOSGenet.15,e1008339(2019).
+50,3307–3322(2022). 66. Dubin,M.,Fuchs,J.,Gräf,R.,Schubert,I.&Nellen,W.Dynamicsof
+44. Vigneau,J.etal.InteractionsbetweenUandVsexchromosomes anovelcentromerichistonevariantCenH3revealstheevolu-
+duringthelifecycleofEctocarpus.Development151, tionaryancestraltimingofcentromerebiogenesis.NucleicAcids
+dev202677(2024). Res.38,7526–7537(2010).
+45. Dixon,J.R.etal.Chromatinarchitecturereorganizationduring 67. Glöckner,G.&Heidel,A.J.Centromeresequenceanddynamicsin
+stemcelldifferentiation.Nature518,331–336(2015). Dictyosteliumdiscoideum.NucleicAcidsRes.37,
+46. Lipinskaetal.Sexualdimorphismandtheevolutionofsex-biased 1809–1816(2009).
+geneexpressioninthebrownalgaEctocarpus.Mol.Biol.Evol.32, 68. Fang,Y.etal.Longtransposon-richcentromeresinanoomycete
+1581–1597(2015). revealdivergenceofcentromerefeaturesinStramenopila-
+47. Cossard,G.G.etal.Selectiondrivesconvergentgeneexpression Alveolata-Rhizarialineages.PLOSGenet.16,e1008646(2020).
+changesduringtransitionstoco-sexualityinhaploidsexualsys- 69. Diner,R.E.etal.Diatomcentromeressuggestamechanismfor
+tems.Nat.Ecol.Evol.6,579–589(2022). nuclearDNAacquisition.Proc.Natl.Acad.Sci.USA114,https://
+48. Lipinska,A.P.etal.Multiplegenemovementsintoandoutof doi.org/10.1073/pnas.1700764114(2017).
+haploidsexchromosomes.GenomeBiol.18,104(2017). 70. Gao,X.,Hou,Y.,Ebina,H.,Levin,H.L.&Voytas,D.F.Chromo-
+49. Barrera-Redondoetal.Originandevolutionarytrajectoriesof domainsdirectintegrationofretrotransposonstohetero-
+brownalgalsexchromosomes.PreprintatbioRxivhttps://doi.org/ chromatin.GenomeRes.18,359–369(2008).
+10.1101/2024.01.15.575685(2024). 71. Neumann,P.etal.Plantcentromericretrotransposons:astruc-
+50. Avia,K.etal.GeneticdiversityintheUVsexchromosomesofthe turalandcytogeneticperspective.Mob.DNA2,4(2011).
+brownalgaEctocarpus.Genes9,https://doi.org/10.3390/ 72. Ustyantsev,K.,Blinov,A.&Smyshlyaev,G.Convergenceofret-
+genes9060286(2018). rotransposonsinoomycetesandplants.Mob.DNA8,4(2017).
+51. Talbert,P.B.&Henikoff,S.Whatmakesacentromere?Exp.Cell 73. Llorens,C.,Muñoz-Pomer,A.,Bernad,L.,Botella,H.&Moya,A.
+Res.389,111895(2020). NetworkdynamicsofeukaryoticLTRretroelementsbeyondphy-
+52. Yap,K.L.&Zhou,M.-M.Structureandmechanismsoflysine logenetictrees.Biol.Direct4,41(2009).
+methylationrecognitionbythechromodomainingenetran- 74. Knipe,D.M.etal.Snapshots:Chromatincontrolofviralinfection.
+scription.Biochemistry50,1966–1980(2011). Virology435,141–156(2013).
+53. Müller,D.G.,Kapp,M.&Knippers,R.Virusesinmarinebrown 75. McKeown,D.etal.PhaeoviralinfectionsarepresentinMacro-
+algae.Adv.VirusRes.50,49–67(1998). cystis,EckloniaandUndaria(Laminariales)andareinfluencedby
+54. Delaroque,N.,Maier,I.,Knippers,R.&Müller,D.G.Persistentvirus waveexposureinectocarpales.Viruses10,410(2018).
+integrationintothegenomeofitsalgalhost,Ectocarpussiliculo- 76. Stam,M.,Tark-Dame,M.&Fransz,P.3Dgenomeorganization:a
+sus(Phaeophyceae).J.Gen.Virol.80,1367–1370(1999). roleforphaseseparationandloopextrusion?Curr.Opin.Plant
+55. Delaroque,N.etal.ThecompleteDNAsequenceoftheEcto- Biol.48,36–46(2019).
+carpussiliculosusvirusEsV-1genome.Virology287, 77. Coelho,S.M.etal.HowtocultivateEctocarpus.ColdSpringHarb.
+112–132(2001). Protoc.2012,258–261(2012).
+56. Alvarez-Ponce,D.&Fares,M.A.Evolutionaryrateandduplicability 78. Liu,C.,Cheng,Y.-J.,Wang,J.-W.&Weigel,D.Prominenttopolo-
+intheArabidopsisthalianaprotein-proteininteractionnetwork. gicallyassociateddomainsdifferentiateglobalchromatinpacking
+GenomeBiol.Evol.4,1263–1274(2012). inricefromArabidopsis.Nat.Plants3,742–748(2017).
+57. Fransz,P.,DeJong,J.H.,Lysak,M.,Castiglione,M.R.&Schubert,I. 79. Walker,B.J.etal.Pilon:anintegratedtoolforcomprehensive
+InterphasechromosomesinArabidopsisareorganizedaswell microbialvariantdetectionandgenomeassemblyimprovement.
+definedchromocentersfromwhicheuchromatinloopsemanate. PloSone9,e112963(2014).
+Proc.Natl.Acad.Sci.USA99,14584–14589(2002). 80. Yeo,S.,Coombe,L.,Warren,R.L.,Chu,J.&Birol,I.ARCS:scaf-
+58. Doğan,E.S.&Liu,C.Three-dimensionalchromatinpackingand foldinggenomedraftswithlinkedreads.Bioinformatics34,
+positioningofplantgenomes.Nat.Plants4,521–529(2018). 725–731(2018).
+59. Ong,C.-T.&Corces,V.G.CTCF:anarchitecturalproteinbridging 81. Bolger,A.M.,Lohse,M.&Usadel,B.Trimmomatic:aflexible
+genometopologyandfunction.Nat.Rev.Genet.15, trimmerforIlluminasequencedata.Bioinforma.Oxf.Engl.30,
+234–246(2014). 2114–2120(2014).
+NatureCommunications|( 2024)1 5:9590 14
+
+=== Page 15 ===
+Article https://doi.org/10.1038/s41467-024-53453-5
+82. Dudchenko,O.etal.DenovoassemblyoftheAedesaegypti Acknowledgements
+genomeusingHi-Cyieldschromosome-lengthscaffolds.Science ThisworkwassupportedbytheMPG,theERC(grantn.864038),the
+356,92–95(2017). MooreFoundation(GBMF11489),andtheBettencourt-SchullerFounda-
+83. Durand,N.C.etal.JuiceboxprovidesavisualizationsystemforHi- tion.R.C.issupportedbyagrantHORIZON-MSCA-2022-PF-01(Project
+Ccontactmapswithunlimitedzoom.CellSyst.3,99–101(2016). ID:101109906).WethanktheBMBF-fundedde.NBICloudwithinthe
+84. Midekso,F.D.&Yi,G.RFfiller:arobustandfaststatisticalalgo- GermanNetworkforBioinformaticsInfrastructure(de.NBI)(031A532B,
+rithmforgapfillingindraftgenomes.PeerJ10,e14186(2022). 031A533A,031A533B,031A534A,031A535A,031A537A,031A537B,
+85. Xu,M.etal.TGS-GapCloser:Afastandaccurategapcloserfor 031A537C,031A537D,031A538A).WethankRemyLuthringerand
+largegenomeswithlowcoverageoferror-pronelongreads. AndreaBelkacemiforassistancewiththealgalcultures.
+GigaScience9,giaa094(2020).
+86. Wood,D.E.,Lu,J.&Langmead,B.Improvedmetagenomicana- Authorcontributions
+lysiswithKraken2.GenomeBiol.20,257(2019). P.L.:Investigation(lead),Formalanalysis(lead),Visualization(lead),
+87. Altschul,S.F.,Gish,W.,Miller,W.,Myers,E.W.&Lipman,D.J. Writing–originaldraft(equal).J.V.:Investigation(equal),Methodology
+Basiclocalalignmentsearchtool.J.Mol.Biol.215, (supporting),Formalanalysis(supporting).R.C.:Investigation(equal),
+403–410(1990). Methodology(supporting),Visualization(equal),Formalanalysis(equal),
+88. Laetsch,D.&Blaxter,M.BlobTools:Interrogationofgenome Writing–reviewandediting(supporting).J.B.R.Investigation(equal),
+assemblies.F1000Researchhttps://doi.org/10.12688/ Methodology(supporting),Visualization(equal),Formalanalysis(equal).
+f1000research.12232.1(2017). E.A.andC.M.:Investigation(supporting).M.B.:Methodology(support-
+89. Durand,N.C.etal.JuicerProvidesaOne-ClickSystemforAna- ing).F.B.H.andC.L.:Datacuration(equal),Visualization(supporting),
+lyzingLoop-ResolutionHi-CExperiments.CellSyst.3, Formalanalysis(equal),supervision(equal),Writing–reviewandediting
+95–98(2016). (supporting).S.M.C.:Conceptualization(lead),Fundingacquisition
+90. Langmead,B.&Salzberg,S.Fastgapped-readalignmentwith (lead),Methodology(equal),Projectadministration(lead),Supervision
+Bowtie2.Nat.Methods9,357–359(2012). (lead),Visualization(supporting),Writing–originaldraft(equal),Writing
+91. Lee,S.,Bakker,C.R.,Vitzthum,C.,Alver,B.H.&Park,P.J.Pairsand –reviewandediting(lead).
+Pairix:afileformatandatoolforefficientstorageandretrievalfor
+Hi-Creadpairs.Bioinformatics38,1729–1731(2022). Funding
+92. Open2C,etal.Cooltools:Enablinghigh-resolutionHi-Canalysisin OpenAccessfundingenabledandorganizedbyProjektDEAL.
+Python.PLoSComput.Biol.20,e1012067(2024).
+93. Ewels,P.A.etal.Thenf-coreframeworkforcommunity-curated Competinginterests
+bioinformaticspipelines.Nat.Biotechnol.38,276–278(2020). Theauthorsdeclarenocompetinginterests.
+94. Krueger,F.TrimGalore!:AwrappertoolaroundCutadaptand
+FastQCtoconsistentlyapplyqualityandadaptertrimmingto Additionalinformation
+FastQfiles.BabrahamInstitute(2015). SupplementaryinformationTheonlineversioncontains
+95. Li,H.&Durbin,R.Fastandaccurateshortreadalignmentwith supplementarymaterialavailableat
+Burrows-Wheelertransform.Bioinformatics25,1754–1760(2009). https://doi.org/10.1038/s41467-024-53453-5.
+96. Gaspar,J.M.Improvedpeak-callingwithMACS2.bioRxiv(2018).
+97. Wu,T.D.,Reeder,J.,Lawrence,M.,Becker,G.&Brauer,M.J.GMAP Correspondenceandrequestsformaterialsshouldbeaddressedto
+andGSNAPforgenomicsequencealignment:Enhancementsto SusanaM.Coelho.
+speed,accuracy,andfunctionality.MethodsMol.Biol.1418,
+283–334(2016). PeerreviewinformationNatureCommunicationsthanksCéliaBaroux
+98. Liao,Y.,Smyth,G.K.&Shi,W.FeatureCounts:Anefficientgeneral andtheotheranonymousreviewer(s)fortheircontributiontothepeer
+purposeprogramforassigningsequencereadstogenomicfea- reviewofthiswork.Apeerreviewfileisavailable.
+tures.Bioinformatics30,923–930(2014).
+99. Love,B.,Sidebotham,M.,Fenwick,J.,Harvey,S.&Fairbrother,G. Reprintsandpermissionsinformationisavailableat
+“Unscramblingwhat’sinyourhead”:Amixedmethodevaluation http://www.nature.com/reprints
+ofclinicalsupervisionformidwives.WomenBirth30,
+271–281(2017). Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+100. Flynn,J.M.etal.RepeatModeler2forautomatedgenomicdis- isdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+coveryoftransposableelementfamilies.Proc.NatlAcad.Sci.USA
+117,9451–9457(2020). OpenAccessThisarticleislicensedunderaCreativeCommons
+101. Benson,G.Tandemrepeatsfinder:aprogramtoanalyzeDNA Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+sequences.NucleicAcids.Res.27,573–580(1999). adaptation,distributionandreproductioninanymediumorformat,as
+102. Goubert,C.etal.Abeginner'sguidetomanualcurationof longasyougiveappropriatecredittotheoriginalauthor(s)andthe
+transposableelements.MobileDNA13,7(2022). source,providealinktotheCreativeCommonslicence,andindicateif
+103. Kohany,O.,Gentles,A.J.,Hankus,L.&Jurka,J.Annotation,sub- changesweremade.Theimagesorotherthirdpartymaterialinthis
+missionandscreeningofrepetitiveelementsinRepbase:Repba- articleareincludedinthearticle’sCreativeCommonslicence,unless
+seSubmitterandCensor.BMCBioinforma.7,474(2006). indicatedotherwiseinacreditlinetothematerial.Ifmaterialisnot
+104. Hoencamp,C.etal.3Dgenomicsacrossthetreeoflifereveals includedinthearticle’sCreativeCommonslicenceandyourintended
+condensinIIasadeterminantofarchitecturetype.Science372, useisnotpermittedbystatutoryregulationorexceedsthepermitted
+984–989(2021). use,youwillneedtoobtainpermissiondirectlyfromthecopyright
+105. Oluwadare,O.,Zhang,Y.&Cheng,J.Amaximumlikelihood holder.Toviewacopyofthislicence,visithttp://creativecommons.org/
+algorithmforreconstructing3Dstructuresofhumanchromo- licenses/by/4.0/.
+somesfromchromosomalcontactdata.BMCGenomics19,
+161(2018). ©TheAuthor(s)2024
+NatureCommunications|( 2024)1 5:9590 15

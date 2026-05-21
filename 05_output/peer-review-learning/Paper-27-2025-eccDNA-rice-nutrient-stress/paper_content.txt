@@ -1,0 +1,2654 @@
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Adaptive dynamics of extrachromosomal
+circular DNA in rice under nutrient stress
+Hanfang Ni
+1,2,5, Lenin Yong-Villalobos
+3,5, Mian Gu1,2,
+Damar Lizbeth López-Arredondo
+3, Min Chen1,2, Liyan Geng1,2,
+Guohua Xu
+1,2
+& Luis Rafael Herrera-Estrella
+3,4
+Extrachromosomal circular DNAs (eccDNAs) have been identiﬁed in various
+eukaryotic organisms and are known to play crucial roles in genomic plasticity.
+However, in crop plants, the role of eccDNAs in responses to environmental
+cues, particularly nutritional stresses, remains unexplored. Rice (Oryza sativa
+ssp. japonica), a vital crop for over half the world’s population and an excellent
+model plant for genomic studies, faces numerous environmental challenges
+during growth. Therefore, we conduct comprehensive studies investigating
+the distribution, sequence, and potential responses of rice eccDNAs to nutri-
+tional stresses. We describe the changes in the eccDNA landscape at various
+developmental stages of rice in optimal growth. We also identify eccDNAs
+overlapping with genes (ecGenes), transposable elements (ecTEs), and full-
+length repeat units (full-length ecRepeatUnits), whose prevalence responds to
+nitrogen (N) and phosphorus (P) deﬁciency. We analyze multiple-fragment
+eccDNAs and propose a potential TE-mediated homologous recombination
+mechanism as the origin of rice’s multiple-fragment eccDNAs. We provide
+evidence for the role of eccDNAs in the rice genome plasticity under nutri-
+tional stresses and underscore the signiﬁcance of their abundance and
+speciﬁcity.
+Exploring genomic plasticity has led to the identiﬁcation of extra-
+chromosomal circular DNAs (eccDNAs) across a wide range of
+eukaryotes1. Using light microscopy, large extrachromosomal circular
+molecules known as Double Minutes (DMs) were initially observed in
+mammalian cells and higher plants2. These observations supported
+Franklin Stahl’s hypothesis that DNAs might be organized as circular
+molecules within chromosomes in higher organisms3. Subsequent
+analyzes revealed that DMs carried chromatin bodies with chromo-
+somal homologous sequences of megabase length but lacking telo-
+meres and centromeres, linking them to oncogene ampliﬁcation in
+tumors in mammals4. Further research highlighted the presence of
+eccDNAs in diverse eukaryotic cells, including yeast (Saccharomyces
+cerevisiae) and other higher plants5–7. Moreover, the chromosomal
+topology rearrangements caused by the formation of large eccDNAs
+can co-amplify enhancer elements and over-express oncogenes8,9.
+Smaller eccDNAs, which cover only exon fragments from genes, can
+produce mature regulatory short RNAs and modulate the expression
+of theirchromosomal counterparts10. Additionally, eccDNAs have been
+shown to possess innate immunostimulatory activity, primarily due to
+their circularity, independent of their sequence content11.
+In yeast, eccDNAs harboring functional genes enhance environ-
+mental adaptability and drive genomic evolution. For instance, in
+Received: 25 July 2024
+Accepted: 23 April 2025
+Check for updates
+1National Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing, China. 2MOA Key Laboratory
+of Plant Nutrition and Fertilization in Lower-Middle Reaches of the Yangtze River, Nanjing, China. 3Department of Plant and Soil Science, Institute of Genomics
+for Crop Abiotic Stress Tolerance (IGCAST), Texas Tech University, Lubbock, TX, USA. 4Unidad de Genómica Avanzada/Langebio, Centro de Investigación y de
+Estudios Avanzados del Instituto Politécnico Nacional, Irapuato, Gto, Mexico. 5These authors contributed equally: Hanfang Ni, Lenin Yong-Villalobos.
+e-mail: ghxu@njau.edu.cn; luis.herrera-estrella@ttu.edu
+Nature Communications|   (2025) 16:4150 
+1
+1234567890():,;
+1234567890():,;
+yeast, the copy number of the copper-resistance gene CUP1 increases
+via eccDNA formation in response to environmental stress12. Likewise,
+limiting nitrogen (N) supply enhances the expression levels of the
+general amino acid permease gene GAP1 in yeast by eccDNA ampliﬁ-
+cation (GAP1circles), facilitating the transport of amino acids across the
+plasma membrane13. GAP1circle are produced via Homologous Recom-
+bination (HR) between two Long Terminal Repeat (LTR) elements
+surrounding the chromosomal GAP1 gene, causing deletions and
+supporting the role of HR in eccDNA formation13. These studies high-
+light the crucial role of eccDNAs in environmental stress responses in
+eukaryotic cells.
+The presence of eccDNAs has been reported in several plant
+species14, including Arabidopsis (Arabidopsis thaliana)15, sugarcane
+(Saccharum ofﬁcinarum)16, rice (Oryza sativa)17, and Palmer amaranth
+(Amaranthus palmeri)18. The latter represents a notable example of the
+functional role of eccDNAs in plants conferring glyphosate resistance18
+in the noxious weed Palmer amaranth, resulting from the eccDNA
+increased copy number of the gene encoding the target enzyme of this
+herbicide, 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS)19.
+This eccDNA replicon, which carries EPSPS along with 58 other genes,
+contributes to widespread glyphosate resistance in Amaranthus pal-
+meri across America20,21. Additionally, bioinformatic analysis of eccD-
+NAs in cold-tolerant potato cultivars identiﬁed valuable markers for
+molecular breeding22. These ﬁndings suggest that eccDNAs in plants
+play a crucial role in rapid adaptation and evolution, highlighting their
+potential impact on plant biology and agricultural practices.
+Analyzing eccDNA sequences can also aid in identifying active
+LTRs in different plant tissues and enhance our understanding of
+Transposable
+Elements
+(TE)-driven
+evolution
+and
+genetic
+adaptation22,23. High TE-derived eccDNA loads in Arabidopsis mutants
+of the chromatin remodeler DDM1(Decreased DNA methylation1),
+ddm1, suggested a role for eccDNAs in genome instability by altering
+DNA repair pathways23. Recently, dynamic analysis in rice also revealed
+signiﬁcant insights on eccDNA origin17. Although increasing data on
+the functional roles of eccDNAs on adaptive mechanisms and genome
+evolution has been recently reported, the role of eccDNAs in plant
+adaptation to environmental pressures, including nutritional stresses,
+remains largely unexplored7.
+To address this gap, we investigate the landscape of both single-
+fragment and multiple-fragment eccDNAs in rice plants subjected to
+nitrogen (N) and phosphorus (P) stresses. We examine the differences
+in the abundance of genes and TEs in rice eccDNAs during optimal
+growth and in response to N and P stresses. Our results demonstrate
+that eccDNAs respond to ﬂuctuations in nutritional supply and con-
+tribute to rice genomic plasticity.
+Results
+eccDNAs are derived from diverse regions across the
+rice genome
+Rice (Oryza sativa ssp. japonica cv. Nipponbare) shoot tissues were
+collected from eight treatments with two biological replicates each to
+isolate eccDNAs. For the reliable observation of nutrient limitations
+during different growth stages, strict optimal nutrient growing con-
+ditions were set for 1 (Ctrl_D1), 3 (Ctrl_D3), 7 (Ctrl_D7), and 14 days
+(Ctrl_D14), and low nitrogen (LN) treatments set for 3 (LN_D3) and
+7 days (LN_D7), low phosphorus (LP) treatments for 7 (LP_D7) and
+14 days (LP_D14) (Supplementary Figs. 1a–b; see “Method”). Shoot tis-
+sue was selected for this analysis as the most severe symptoms of
+nutrient deﬁciency are observed in leaves, and a higher eccDNA
+accumulation has been reported in the shoot compared to the root17.
+After removing contaminant chromosomal DNA, the extracted eccD-
+NAs were puriﬁed and then ampliﬁed using random Rolling Circle
+Ampliﬁcation (rRCA) to generate high-quality libraries for Oxford
+Nanopore
+long-read
+sequencing
+(Supplementary
+Fig.
+1c,
+see
+“Method”). Arbitrarily primed-like PCR (apLike PCR) was used to
+conﬁrm the total removal of linear DNA and EcoR1 digestion of rRCA
+products to conﬁrm the isolation and ampliﬁcation of eccDNAs (Sup-
+plementary Fig. 2a–b). After de-branching on ampliﬁed eccDNAs, high-
+quality samples were used for Oxford Nanopore sequencing libraries.
+Nanopore sequencing data was further quality controlled (Supple-
+mentary Data 1) and analyzed as described in the “Methods” section
+and Supplementary Fig. 3a. Long reads facilitate eccDNA character-
+ization compared to Illumina short-read sequencing, which is generally
+insufﬁcient to identify eccDNAs from repeated loci of large genomes.
+Instead of using the advanced tools of CIDER-Seq224, FLED25, and
+CReSIL26, we opted for ecc_ﬁnder27 for eccDNA identiﬁcation in rice.
+This decision was based on ecc_ﬁnder’s precise bioinformatics frame-
+work, which accounts for genomic repeats, applies size ﬁltering, and
+optimizes redundancy for eccDNA characterization (Supplementary
+Fig. 3b). Moreover, ecc_ﬁnder has performed excellently with long-
+read Nanopore sequencing data in plants17,23,27.
+Only reads mapping to the rice chromosomal genome were kept
+during the eccDNA identiﬁcation through the long-read pipeline of
+ecc_ﬁnder. Analysis showed that the eccDNA size distribution ranged
+from 200 bp to 37 kb, with all eccDNAs having a minimum size of
+200 bp due to ecc_ﬁnder’s identiﬁcation criteria (Figs. 1a and Supple-
+mentary Fig. 3b). Although a few eccDNAs were over 37 kb, the average
+size across all the treatments was ~500 bp. This size distribution was
+similar to that observed in other organisms, such as human cells11,
+Arabidopsis15, and the short-read sequencing analysis from rice17
+(Supplementary Fig. 4a). It is worth mentioning that there were no
+signiﬁcant statistical differences in size distribution between the
+treatments (Supplementary Fig. 4b). Based on chromosomal dis-
+tribution (Fig. 1b), eccDNAs are widely distributed across the rice
+genome, with the highest eccDNA density in pericentromeric and
+centromeric regions (Fig. 1c). Furthermore, these high-density eccDNA
+regions also overlap with areas of high transposable elements (TEs)
+and DNA methylation density.
+During eccDNA identiﬁcation with ecc_ﬁnder in each sample,
+redundancy has already been optimized27, and enabled the assignment
+of unique IDs for eccDNA regions. However, when generating IDs
+across all samples, certain genomic regions can lead to the artiﬁcial
+duplication of IDs. For further characterization, we designed a process
+to minimize ID duplication and ensure accurate ID assignment across
+samples. Brieﬂy, we assigned the same ID to the eccDNA regions with
+overlaps of more than 200 bp among samples, preserving the full
+diversity of eccDNAs and ensuring that the original loci from ecc_ﬁn-
+der’s output remained unchanged (Supplementary Fig. 5a). From the
+initial 140,619 eccDNAs, we obtained 96,757 eccDNA IDs (Supple-
+mentary Fig. 5b). These ID-eccDNAs were classiﬁed into different
+genomic features, namely genes (5’UTR, CDS, 3’UTR), 2 kb upstream of
+the genes (up2kb), 2 kb downstream of the genes (down2kb), and
+intergenic regions. 30.3% of ID-eccDNAs overlapped gene regions
+(ecGenes) (Fig. 1d), of which 267 covered full-length genes. 15.8% of ID-
+eccDNAs mapped to up2kb regions, 8.8% to down2kb, and 45.1% to
+intergenic regions. A more detailed analysis of eccDNAs classiﬁed as
+genes showed that 40.1% overlapped to CDS regions (Fig. 1g), 18.9% to
+3’UTRs, and 8.0% to 5’UTRs.
+When mapping to transposable elements or non-coding RNAs,
+51.2% ID-eccDNAs overlapped to TEs (ecTEs) (Fig. 1e), 40.3% to non-
+coding RNAs (ecNon-codingRNAs) (Fig. 1f). Most ID-eccDNAs mapped
+to single genomic features, however, 3,504 originated from regions
+encompassing genes, TEs, and non-coding RNAs (Fig. 1h) and 5,668 to
+regions covering up2kb, TEs, and non-coding RNAs (Fig. 1i). Addi-
+tionally, we identiﬁed 2843 ID-eccDNAs covering a region spanning
+from the down2kb, TEs, and non-coding RNAs (Fig. 1j).
+Although the organellar genome was removed from the reference
+during eccDNA identiﬁcation, the regions of nuclear mitochondrial
+DNA (NUMT) and nuclear plastid DNA (NUPT) were kept in the chro-
+mosomal genome28 for this analysis. We speciﬁcally determined the
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+2
+proportion of ID-eccDNAs that originated from NUMTs and NUPTs.
+Our analysis showed that only 0.82% of ID-eccDNAs were derived from
+NUMTs and 0.64% from NUPTs (Supplementary Fig. 5c), which agrees
+with previously published data17. Among ID-eccDNAs spanning NUMT
+and NUPT regions, we identiﬁed 17 classiﬁed as ecGenes (Supplemen-
+tary Fig. 5d), 75 as ecTEs (Supplementary Fig. 5e), and 156 as ecNon-
+codingRNAs (Supplementary Fig. 5f). These data demonstrate that the
+rice eccDNA landscape is widely spread across the rice chromosomal
+genome, with a higher density in TE and centromeric regions.
+Gene-overlapped eccDNAs (ecGenes) show dynamic changes
+during rice growth
+To explore the dynamic changes of eccDNA production during rice
+growth, we investigated ecGenes at three stages of rice development in
+optimal growth conditions: short-term (Ctrl_D1 vs. Ctrl_D3), mid-term
+(Ctrl_D1 vs. Ctrl_D7), and long-term (Ctrl_D1 vs. Ctrl_D14). After per-
+forming GMPR normalization and EMDomics differential analysis, we
+identiﬁed ecGenes as differentially enriched if their q-value < 0.05 (see
+“Methods”). We further classiﬁed differentially enriched ecGenes as
+exclusive if they were present in both biological replicates of one
+treatment but absent in the two replicates of the other, and as differ-
+ential if the number of reads for one ecGene was higher in one treat-
+ment than the other. We further classiﬁed differential and exclusive
+ecGenes based on Gene Ontology (GO) enrichment analysis and sum-
+marized using REVIGO (see “Methods). When comparing GO results of
+differential + exclusive ecGenes with exclusive ecGenes alone, we found
+no substantial differences in the total counts or the GO enriched
+categories (Supplementary Figs. 6 and Supplementary Data 2),
+reﬂecting that exclusive ecGenes were the most statistically signiﬁcant.
+In the short-term optimal growth stage, we identiﬁed 863 exclu-
+sive ecGenes, including ﬁve that contain full-length genes (Supple-
+mentary Data 3). Among exclusive ecGenes, 230 were unique to Ctrl_D1
+and 633 to Ctrl_D3 (Fig. 2a). To better understand their functional roles,
+we performed GO enrichment analysis on exclusive ecGenes from both
+samples to identify eccDNAs associated with positive and negative
+effects on speciﬁc biological processes. GO enrichment analysis on
+these 863 exclusive ecGenes (Fig. 2d) revealed that enriched categories
+included ‘reproductive system development’ (2.86-fold) and ‘devel-
+opmental process involved in reproduction’ (2.83-fold), as well as
+categories associated with metabolic processes, among which ‘N
+other
+(59.7%)
+non-coding
+RNA
+(40.3%)
+other
+(48.8%)
+TE
+(51.2%)
+0
+2
+4 
+(×10  )
+4
+6
+Size of eccDNAs (kb)
+Count of eccDNAs
+eccDNAs
+overlapped to genes
+4
+2
+0
+a
+b
+Chromosomal 
+distribution
+of eccDNAs
+c
+Regions of Centromere
+Density of eccDNAs
+Density of TEs
+Density of methylated positions
+Density of genes
+Density of non-coding RNAs
+Density of motifs
+intergenic
+(45.1%)
+down2kb
+(8.8%)
+up2kb
+(15.8%)
+gene
+(30.3%)
+total
+96,757
+d
+e
+total
+96,757
+f
+total
+96,757
+j
+i
+h
+g
+17174
+4893
+21111
+3702
+3504
+20004
+11760
+Genes
+TEs
+Non-conding RNAs
+3888
+2345
+23659
+3385
+5668
+17840
+12077
+up2kb
+TEs
+Non-conding RNAs
+2509
+1376
+24628
+1797
+2843
+20665
+13665
+down2kb
+TEs
+Non-conding RNAs
+(8.0%)
+(18.9%)
+(15.7%)
+(4.1%)
+(11.9%)
+5’UTR
+CDS
+3’UTR
+CDS+3’UTR
+(40.1%)
+5’UTR+CDS
++3’UTR
+5’UTR+CDS
+Fig. 1 | Genome-wide distribution and global characterization of rice eccDNAs.
+a Size distribution (kb) of eccDNAs (blue bars) and eccDNAs that overlap with genes
+(red bars) detected in all 16 samples. Only the most abundant eccDNas ranging
+from 200 bp to 6 kb are shown. b Karyoplot displaying the chromosomal dis-
+tribution of eccDNAs found in all samples. c Density distribution (in 100 kb win-
+dows) of eccDNAs in all samples, TEs, methylated positions, genes, non-coding
+RNAs, and motifs across the 12 chromosomes of rice. d Proportion of overall
+eccDNAs overlapping with genes (ecGenes), upstream 2 kb regions (up2kb),
+downstream 2 kb regions (down2kb), and intergenic regions. e Proportion of
+overall eccDNAs overlapping with Transposable Elements (ecTEs). f Proportion of
+overall eccDNAs overlapping with non-coding RNAs (ecNon-codingRNAs).
+g Proportion of all ecGenes overlapping with unique 5’UTR, unique CDS, unique
+3’UTR, 5’UTR together with CDS (5’UTR + CDS), CDS together with 3’UTR (CDS +
+3’UTR), and all together with 5’UTR, CDS, and 3’UTR (5’UTR + CDS + 3’UTR)
+regions. h Venn diagram showing all ecGenes (Genes in red), ecTEs (TEs in green),
+and ecNon-codingRNAs (Non-coding RNAs in pink). i Venn diagram showing overall
+eccDNAs overlapping with upstream 2 kb regions (up2kb in orange), ecTEs (TEs in
+green), and ecNon-codingRNAs (Non-coding RNAs in pink). j Venn diagram showing
+overall eccDNAs overlapping with downstream 2 kb regions (down2kb in yellow),
+ecTEs (TEs in green), and ecNon-codingRNAs (non-coding RNAs in pink).
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+3
+compound metabolic process’ was signiﬁcantly represented with 177
+enriched ecGenes (Supplementary Data 4). Notably, there is signiﬁcant
+enrichment in the ‘regulation of short-day photoperiodism/ﬂowering’
+category, exhibiting the highest fold enrichment value of 20.19 (Sup-
+plementary Data 4). This category includes ecGenes mapping to
+OsCO3, OsMADS51, and SDG718, all essential in regulating short-day
+ﬂowering in rice29–31.
+In the mid-term optimal growth phase, we identiﬁed 331 exclusive
+ecGenes, including three containing full-length genes (Supplementary
+Data 3). Among these, 210 were unique to Ctrl_D1 and 121 to Ctrl_D7
+(Fig. 2b). GO enrichment analysis of these ecGenes revealed four enri-
+ched categories (Fig. 2d). The cellular process category was observed
+for both the short-term and mid-term growth phases. The ‘lysyl-tRNA
+aminoacylation’ category had the highest fold enrichment value
+(>100), which may indicate the role of eccDNAs in regulating the
+mechanisms of transferring activated amino acids to the 3’-OH group
+of lysine-accepting tRNA in rice (Supplementary Data 5). It is worth
+mentioning that unlike the developmental pathways enriched in the
+short-term growth phase, the ‘ﬂower development’ category was
+uniquely identiﬁed in the mid-term phase, suggesting that ecGenes
+dynamics respond to speciﬁc developmental processes along initial
+growth.
+In the long-term optimal growth stage, we identiﬁed 404 exclu-
+sive ecGenes, including ﬁve containing full-length genes (Supplemen-
+tary Data 3). Among these, 182 were unique to Ctrl_D1 and 222 to
+Ctrl_D14 (Fig. 2c). GO enrichment analysis (Fig. 2d) revealed enrich-
+ment of the ‘N compound metabolic process’ category, though with
+fewer ecGenes (81) than in the short-term growth stage (177). Notably,
+the ‘DNA damage response pathway’ category had the highest fold
+enrichment value (4.44), suggesting a potential association between
+eccDNA formation mechanisms and DNA damage during long-term
+optimal growth32.
+The number of exclusive ecGenes across different growth stages
+showed signiﬁcant ﬂuctuations, decreasing sharply from the short-
+term to the mid-term growth stage but increasing from the mid-term
+to the long-term stage (Fig. 2a–c). Compared to the short-term growth
+stage, the number of signiﬁcantly enriched pathways was lower in the
+mid-term and long-term growth stages. However, speciﬁc pathways
+showed higher fold enrichment values in the later growth phases.
+Among the GO enrichment related to cellular component, the ‘cellular
+Ctrl_D1 vs. Ctrl_D3
+Ctrl_D1 vs. Ctrl_D7
+Ctrl_D1 vs. Ctrl_D14
+anatomical structure development 
+biological regulation 
+cellular aromatic compound metabolic process 
+cellular component organization 
+cellular component organization or biogenesis 
+cellular developmental process 
+cellular metabolic process 
+cellular nitrogen compound metabolic process 
+cellular process 
+cellular response to stimulus 
+developmental process 
+developmental process involved in reproduction 
+DNA damage response 
+DNA metabolic process 
+flower development 
+heterocycle metabolic process 
+localization 
+lysyl-tRNA aminoacylation 
+macromolecule metabolic process 
+macromolecule modification 
+metabolic process 
+nitrogen compound metabolic process 
+nucleic acid metabolic process 
+nucleobase-containing compound metabolic process 
+organelle organization 
+organic cyclic compound metabolic process 
+organic substance metabolic process 
+organonitrogen compound metabolic process 
+post-embryonic development 
+primary metabolic process 
+protein metabolic process 
+protein modification process 
+protein transport 
+regulation of biological process 
+regulation of cellular process 
+regulation of metabolic process 
+regulation of short-day photoperiodism, flowering 
+regulation of transcription by RNA polymerase II 
+reproductive system development 
+transport 
+log2(Fold enrichment)
+Count
+100
+200
+FDR
+0.01
+0.02
+0.03
+0.04
+2
+4
+6
+2
+4
+6
+2
+4
+6
+0
+200
+400
+600
+identified
+in Ctrl_D1
+identified
+in Ctrl_D3
+Counts of exclusive ecGenes
+0
+200
+400
+600
+identified
+in Ctrl_D1
+identified
+in Ctrl_D7
+Counts of exclusive ecGenes
+0
+200
+400
+600
+identified
+in Ctrl_D1
+identified
+in Ctrl_D14
+Counts of exclusive ecGenes
+100
+0
+691
+0
+ONT
+Coverage
+Chr10:15806500-15811000
+Region of eccDNAs
+Region of eccDNAs
+Regions of inverse PCR-SANGERseq
+<<<  Os10g0439924  <<<
+SANGERseq regions from primer F
+SANGERseq regions from primer R
+UTRs
+CDS
+Intron
+Ctrl_D14_1
+Ctrl_D14_2
+a
+b
+c
+e
+f
+1500
+750
+250
+gDNA
+RCA
+Ctrl_D14
+M
+(bp)
+d
+REVIGO biological process (pin=0.7)
+Fig. 2 | Identiﬁcation of exclusive ecGenes in rice during optimal growth.
+a Count distribution of identiﬁed exclusive ecGenes between 1-day control samples
+(Ctrl_D1) and 3-day control samples (Ctrl_D3). b Count distribution of identiﬁed
+exclusive ecGenes between 1-day control samples (Ctrl_D1) and 7-day control sam-
+ples (Ctrl_D7). c Count distribution of identiﬁed exclusive ecGenes between 1-day
+control samples (Ctrl_D1) and 14-day control samples (Ctrl_D14). d Dot-plot illus-
+trating the signiﬁcantly enriched GO biological process categories summarized by
+REVIGO for the exclusive ecGenes during optimal growth from Ctrl_D1 vs. Ctrl_D3,
+Ctrl_D1 vs. Ctrl_D7, and Ctrl_D1 vs. Ctrl_D14. e Karyoplots of the Chr10:15806500-
+15811000 locus showing (from top to bottom) regions of eccDNAs and ONT
+sequencing coverage in two replicates of 14-day control samples (Ctrl_D14_1 and
+Ctrl_D14_2), regions of SANGER sequencing (SANGERseq) fragments from inverse
+PCR validation in 14-day control samples, and the transcript structure of
+Os10g0439924. f Gel electrophoresis of inverse PCR products from the ecGene
+derived from the Os10g0439924 locus in 14-day control samples (Ctrl_D14). The
+experiment was conducted twice. M: DNA Marker; bp: base pair; gDNA: template
+genomic DNA from Ctrl_D14; RCA: template rRCA products from Ctrl_D14; forward
+primer: 5’-CCCTACATATTGCCCATGCATTCAC-3’; reverse primer: 5’-GTATTGGAA-
+GAGTGCCGAGGAG-3’. Circles in red: symbol used for pointing out ampliﬁed pro-
+ducts of ecGene.
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+4
+anatomical entity’ category was identiﬁed in all growth stages with
+similar fold enrichment values (1.31 in short-term growth, 1.36 in both
+mid-term and long-term growth) (Supplementary Fig. 7b). Moreover,
+in the long-term growth stage, ‘transferase complex’ was observed as
+the category with the highest fold enrichment value (3.00). Thus, our
+GO results indicate that ecGenes are enriched speciﬁcally at different
+growth stages, suggesting a role of ecGenes in rice development.
+We validated one ecGene detected in 14-day control samples
+through inverse PCR and SANGER sequencing (SANGERseq) (Fig. 2e, f).
+This ecGene originated from the Os10g0439924 locus region and
+covered most of the CDS (Fig. 2e). When comparing the typical raw
+Oxford Nanopore sequencing (ONT) reads to the reference sequence
+of Os10g0439924, two types of looping structures were characterized
+(Supplementary Figs. 8a–c). These structures agreed with the SAN-
+GERseq results of two sets of inverse PCR products shown in electro-
+phoresis analysis (Fig. 2f). Additionally, we validated another ecGene
+detected in all control samples through inverse PCR and SANGERseq
+(Supplementary Figs. 8e–f). This ecGene originated from the last intron
+of the Os06g0651100 locus and overlapped with a set of repeat units
+named ORSgTEMT01602424 (Supplementary Fig. 8d).Considering that
+the sequence of these repeat units is not unique across the entire
+chromosomal genome, the comparison between typical raw ONT
+reads, and the genomic sequence of Os06g0651100 was performed to
+validate the detailed looping structure of this ecGene (Supplemen-
+tary Fig. 8g).
+Gene-overlapped eccDNAs respond to N stress
+N deﬁciency is the most prevalent environmental stress affecting
+plants in natural ecosystems33. According to our previous research34, N
+concentration in shoot tissue usually starts to decrease rapidly on the
+third day after LN treatment, and a stronger transcriptional response
+to N starvation is activated after seven days of treatment. To investi-
+gate the role of eccDNAs under N limitation, we conducted LN treat-
+ments on rice plants in a short-term treatment of 3 days (Ctrl_D3 vs.
+LN_D3) and a long-term of 7 days (Ctrl_D7 vs. LN_D7). Consistent with
+the analysis of developmental stages, no statistical differences in GO-
+enriched categories were found when differential ecGenes were added
+to exclusive ecGenes for LN treatments (Supplementary Figs. 9a–b; and
+Supplementary Data 6), which further suggested that de novo forma-
+tion rather than an increase in the abundance of ecGenes differentiate
+growth stages and responses to stress treatment.
+We identiﬁed 2,424 exclusive ecGenes during short-term LN
+treatment, including six containing full-length genes (Supplementary
+Data 7). Among these, 639 were unique to Ctrl_D3, while 1785 were
+speciﬁc to LN_D3 (Fig. 3a). GO enrichment analysis revealed signiﬁcant
+enrichment in the ‘N compound metabolic process’ category, with 443
+ecGenes (Supplementary Data 8; Fig. 3c). Compared to the same
+category during short-term optimal growth, the count of enriched
+ecGenes increased from 177 in optimal growth to 443 in LN treatment.
+Furthermore, we highlight several of these 443 enriched ecGenes with
+known functions that are related to N stress (Supplementary Data 8).
+Interestingly, we also identiﬁed the ‘N compound transport’ category
+under short-term LN treatment (Supplementary Data 8). These GO
+enrichment results indicate that, in response to LN stress, ecGenes
+abundance shifted from a potential developmental role to a more
+speciﬁc N starvation response. In addition to pathways related to N
+stress, we also found an enriched category in the ‘phosphate-con-
+taining compound’ metabolic process related to phosphorus meta-
+bolism. Moreover, signiﬁcantly enriched categories of ‘response to
+stimulus’ and ‘response to stress’ suggest a relationship between
+exclusive ecGenes and the general response to abiotic stress (Supple-
+mentary Data 8; and Fig. 3c).
+In the long-term LN treatment, we identiﬁed 1033 exclusive
+ecGenes, 29 of which contain full-length genes (Supplementary Data 7).
+Among these exclusive ecGenes, 101 were speciﬁc to Ctrl_D7, and 932
+for LN_D7 (Fig. 3b). GO enrichment analysis of these exclusive ecGenes
+showed that ‘N compound transport’ category was still enriched
+(Fig. 3d; and Supplementary Data 9), suggesting the roles of ecGenes in
+responding to long-term N stress. Additionally, the ‘chloroplast
+protein-transporting ATPase activity’ category was enriched in mole-
+cular function with the highest fold enrichment value of 45.34 (Sup-
+plementary Fig. 10a). This indicates that ecGenes are involved in
+chloroplast-related molecular functions to respond to the long-term N
+stress.
+Compared to the short-term LN treatment, the number of exclu-
+sive ecGenes in long-term samples has decreased. However, the pro-
+portion of exclusive ecGenes detected only in LN_D7 (932/1033) is
+higher than in LN_D3 (1785/2424), with only 104 ecGene in common
+(Supplementary Fig. 9c). When considering the exclusive ecGenes
+detected in Ctrl_D3 or Ctrl_D7, only 8 ecGenes were common to both
+developmental stages (Supplementary Fig. 9d). Although fewer cate-
+gories from biological process were enriched during the long-term LN
+treatment, the ‘N compound transport’ was still statistically signiﬁcant,
+revealing that speciﬁc ecGenes are produced in response to LN along
+different growth phases.
+We validated one ecGene that showed signiﬁcant induction in the
+long-term
+LN
+treatment,
+which
+overlaps
+with
+OsNPF2.4
+(Os03g0687000) (Fig. 3e). The chromosomal expression level of
+OsNPF2.4 in old leaves is induced by N starvation and plays an
+important role in nitrate acquisition and long-distance transport35.
+Inverse PCR and SANGERseq analyzes showed that this ecGene is
+clearly detected in the 7-day LN sample and had the same sequence as
+that originally obtained from our eccDNA sequencing (Fig. 3f). The
+detailed looping structure of this ecGene was obtained by comparing
+typical raw ONT reads with the Os03g0687000 genomic sequence
+(Supplementary Fig. 9e).
+We performed classic RNA-seq on short-term and long-term LN
+treatments to identify the relationship between chromosomal dif-
+ferentially expressed genes (DEGs) and exclusive ecGenes. During the
+short-term LN treatment, 546 chromosomal DEGs were identiﬁed, of
+which 32 were common to exclusive ecGenes (Supplementary
+Fig. 11a). When these 32 genes were categorized into up- and down-
+regulated DEGs speciﬁc to exclusive Ctrl_D3 or LN_D3 ecGenes, we
+observed that 15 exclusive ecGenes in LN_D3 exhibited down-
+regulated expression of their chromosomal genes (Supplementary
+Fig. 11b). During the long-term LN treatment, we identiﬁed 2,550
+chromosomal DEGs, 88 of which were also classiﬁed as exclusive
+ecGenes (Supplementary Fig. 11c). Among these, the corresponding
+chromosomal genes for 42 LN_D7-exclusive ecGenes were down-
+regulated (Supplementary Fig. 11d). Of the LN_D7 exclusive ecGenes
+that correlated with differential gene expression, two covered the
+full-length chromosomal gene (Supplementary Figs. 11g–h). One is
+Os11g0634200, which is up-regulated in response to N starvation
+(Supplementary Figs. 11e, i), and the other is Os12g0573600, which is
+down-regulated (Supplementary Figs. 11f, i). These results suggest a
+complex relationship between the presence of genes or partial genes
+in eccDNA and the expression levels of the corresponding chromo-
+somal genes.
+Gene-overlapped eccDNAs respond to P stress
+In addition to N deﬁciency, plants often experience P deﬁciency in
+most soils due to low P availability36. Given the lower demand of P
+compared to N at early tillering stages, rice takes longer to respond to
+LP treatment at both the global transcription and phenotypic levels37.
+Transcriptome analysis indicates that the initial signiﬁcant response of
+key P starvation-related genes in rice is observed 7 days after
+treatment37. Consequently, the short-term LP treatment for eccDNA
+analysis was set at 7 days (Ctrl_D7 vs. LP_D7), while the long-term LP
+treatment was established at 14 days (Ctrl_D14 vs. LP_D14). No statistical
+differences in GO-enriched categories were found when differential
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+5
+ecGenes were added to exclusive ecGenes for LP treatments (Supple-
+mentary Figs. 12a–b and Supplementary Data 10).
+In the short-term LP treatment, we identiﬁed 556 exclusive
+ecGenes, two of which contain full-length genes (Supplementary
+Data 11). Among these, 91 were speciﬁc to Ctrl_D7 and 465 to LP_D7
+(Fig. 4a). GO enrichment analysis (Fig. 4c) identiﬁed three highly
+enriched categories among those categorized as biological processes:
+‘tissue development’ (fold enrichment value = 5.87), ‘meristem main-
+tenance’ (fold enrichment value = 8.52), and ‘meristem development’
+(fold enrichment value = 10.60). These categories highlight the
+potential roles of ecGenes in plant developmental responses to P
+deﬁciency, which is known to alter root and shoot architecture36.
+Additionally, we identiﬁed the ‘N compound metabolic process’ cate-
+gory,
+encompassing
+100
+ecGenes
+(Supplementary
+Data
+12).
+multicellular organismal process 
+nitrogen compound transport 
+cellular component organization 
+organic substance transport 
+cellular component organization or biogenesis 
+localization 
+establishment of localization 
+regulation of metabolic process 
+regulation of cellular metabolic process 
+organic cyclic compound metabolic process 
+biological regulation 
+organic substance biosynthetic process 
+heterocycle metabolic process 
+cellular process 
+regulation of cellular process 
+biosynthetic process 
+primary metabolic process 
+regulation of biological process 
+cellular biosynthetic process 
+cellular aromatic compound metabolic process 
+organic substance metabolic process 
+metabolic process 
+cellular metabolic process 
+specification of plant organ identity 
+cell morphogenesis 
+glycosyl compound metabolic process 
+post-embryonic plant organ morphogenesis 
+cell growth 
+nuclear transport 
+nucleocytoplasmic transport 
+RNA transport 
+RNA localization 
+cell differentiation 
+isoprenoid biosynthetic process 
+developmental process involved in reproduction 
+reproductive system development 
+isoprenoid metabolic process 
+regulation of transcription by RNA polymerase II 
+reproduction 
+positive regulation of metabolic process 
+post-embryonic development 
+positive regulation of biological process 
+carbohydrate metabolic process 
+cellular localization 
+macromolecule localization 
+developmental process 
+establishment of protein localization 
+FDR
+0.01
+0.02
+0.03
+0.04
+Count
+100
+200
+300
+20
+40
+0
+500
+1000
+1500
+2000
+identified
+in Ctrl_D3
+identified
+in LN_D3
+Counts of exclusive ecGenes
+0
+500
+1000
+1500
+2000
+identified
+in Ctrl_D7
+identified
+in LN_D7
+Counts of exclusive ecGenes
+Region of eccDNAs
+Chr03:27413000-27419000
+Regions of inverse PCR-
+SANGERseq
+LN_D7_2
+<<<  Os03g0687000  <<<
+78
+0
+ONT
+Coverage
+39
+UTRs
+CDS
+Intron
+e
+f
+a
+b
+lipid metabolic process 
+nucleic acid metabolic process 
+cellular component organization or biogenesis 
+cellular component organization 
+regulation of cellular process 
+regulation of biological process 
+nucleobase-containing compound metabolic process 
+biological regulation 
+macromolecule localization 
+regulation of metabolic process 
+nitrogen compound transport 
+heterocycle metabolic process 
+phosphate-containing compound metabolic process 
+regulation of cellular metabolic process 
+phosphorus metabolic process 
+cellular component biogenesis 
+macromolecule biosynthetic process 
+cellular nitrogen compound metabolic process 
+protein modification process 
+RNA metabolic process 
+gene expression 
+response to stress 
+organic substance biosynthetic process 
+organic cyclic compound metabolic process 
+cellular aromatic compound metabolic process 
+response to stimulus 
+biosynthetic process 
+nitrogen compound metabolic process 
+cellular process 
+cellular biosynthetic process 
+organic substance transport 
+macromolecule metabolic process 
+cellular metabolic process 
+macromolecule modification 
+organic substance metabolic process 
+primary metabolic process 
+localization 
+transport 
+metabolic process 
+organonitrogen compound metabolic process 
+protein metabolic process 
+N-acetylglucosamine metabolic process 
+centromere complex assembly 
+adenylate cyclase-modulating G protein-coupled receptor signaling pathway 
+NADH oxidation 
+G protein-coupled receptor signaling pathway 
+cortical cytoskeleton organization 
+homologous recombination 
+reciprocal meiotic recombination 
+transcription by RNA polymerase II 
+DNA recombination 
+organelle localization 
+supramolecular fiber organization 
+protein-DNA complex organization 
+chromosome organization 
+cell division 
+DNA metabolic process 
+cytoskeleton organization 
+cellular response to stress 
+regulation of transcription by RNA polymerase II 
+cellular response to endogenous stimulus 
+cell cycle process 
+cellular response to organic substance 
+organelle organization 
+intracellular signal transduction 
+protein phosphorylation 
+cell cycle 
+ncRNA processing 
+cellular response to stimulus 
+negative regulation of biological process 
+signaling 
+protein localization 
+cell communication 
+negative regulation of cellular process 
+cellular lipid metabolic process 
+ncRNA metabolic process 
+response to oxygen-containing compound 
+protein-containing complex organization 
+response to endogenous stimulus 
+cellular localization 
+response to organic substance 
+FDR
+0.01
+0.02
+0.03
+0.04
+Count
+200
+400
+600
+800
+80
+160
+0 1 2 3
+0 1 2 3
+log2(Fold enrichment)
+REVIGO biological process (pin=0.7)
+Ctrl_D3 vs. LN_D3
+c
+d
+log2(Fold enrichment)
+REVIGO biological process
+(pin=0.7)
+Ctrl_D7 vs. LN_D7
+0
+1
+2
+3
+4 0
+1
+2
+3
+4
+1500
+750
+(bp)
+500
+gDNA
+RCA
+LN_D7
+M
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+6
+Interestingly, despite the absence of P-related categories in biological
+process, we highlight the ‘monoatomic cation transmembrane trans-
+porter activity pathway’ category, enriched in molecular function
+(Supplementary Fig. 13a). These ﬁndings suggest that eccDNAs may
+play a role in modulating membrane transporter activity in response to
+the short-term LP treatment (Supplementary Data 12).
+In the long-term LP treatment, we identiﬁed 348 exclusive
+ecGenes, three of which contain full-length genes (Supplementary
+Data 11). Among these exclusive ecGenes, 206 were detected only in
+Ctrl_D14 and 142 in LP_D14 (Fig. 4b). GO enrichment analysis (Fig. 4c)
+identiﬁed again the ‘N compound metabolic process’ category,
+encompassing 72 ecGenes (Supplementary Data 13). We identiﬁed the
+‘response to stimulus’ category as the general response to abiotic
+stress. Notably, the highest fold enrichment was found for the ‘reg-
+ulation of macroautophagy’ category with a value over 100 (Supple-
+mentary Data 13). This category suggests a potential role for ecGenes in
+Fig. 3 | Identiﬁcation of exclusive ecGenes in response to low nitrogen (LN)
+in rice. a Count distribution of identiﬁed exclusive ecGenes between 3-day control
+samples (Ctrl_D3) and 3-dayLN treatment (LN_D3).b Count distribution of identiﬁed
+exclusive ecGenes between 7-day control samples (Ctrl_D7) and 7-day LN treatment
+(LN_D7). c Dot-plot illustrating the signiﬁcantly enriched GO biological process
+categories summarized by REVIGO for the exclusive ecGenes from Ctrl_D3 vs. LN_D3.
+d Dot-plot illustrating the enriched GO biological process categories summarized
+by REVIGO for the exclusive ecGenes from Ctrl_D7 vs. LN_D7. e Karyoplots of the
+Chr03:27413000-27419000 locus showing (from top to bottom) region of
+eccDNAs, ONT sequencing coverage in one replicate of 7-day LN treatment
+(LN_D7_2), regions of SANGER sequencing (SANGERseq) fragments from inverse
+PCR validation under 7-day LN treatments, and the transcript structure of
+Os03g0687000. f Gel electrophoresis of inverse PCR products from the ecGene
+derived from the Os03g0687000 locus under 7-day LN treatment (LN_D7). The
+experiment was conducted twice. M: DNA Marker; bp: base pair; gDNA: template
+genomic DNA from LN_D7; RCA: template rRCA products from LN_D7; forward
+primer: 5’-CAGAAGTGGCTCTCGCTATCAAAC-3’; reverse primer: 5’-GATAAT-
+CAGCCATAAGAGTGTTC-3’. Circle in red: ampliﬁed products of ecGene.
+0
+100
+200
+300
+400
+500
+identified
+in Ctrl_D14
+identified
+in LP_D14
+Counts of exclusive ecGenes
+0
+100
+200
+300
+400
+500
+identified
+in Ctrl_D7
+identified
+in LP_D7
+Counts of exclusive ecGenes
+a
+b
+d
+e
+c
+88
+0
+ONT
+Coverage
+Chr01:30025000-30027000
+Region of eccDNAs
+Region of inverse PCR-SANGERseq
+<<<  Os01g0720400  <<<
+UTRs
+CDS
+LP_D14_1
+44
+Region of inverse PCR-KBseq
+0
+1100
+275
+550
+825
+0
+720
+180
+360
+540
+Fragment from inverse PCR-KBseq
+(bp)
+(bp)
+Reference sequence of Os01g0720400 (-)
+f
+1500
+750
+500
+(bp)
+RCA
+Ctrl_D14
+M
+250
+Ctrl_D7 vs. LP_D7
+Ctrl_D14 vs. LP_D14
+biological regulation 
+biosynthetic process 
+carboxylic acid biosynthetic process 
+cellular aromatic compound metabolic process 
+cellular biosynthetic process 
+cellular component assembly 
+cellular component organization 
+cellular component organization or biogenesis 
+cellular lipid metabolic process 
+cellular metabolic process 
+cellular nitrogen compound metabolic process 
+cellular process 
+cellular response to stimulus 
+chromatin organization 
+DNA duplex unwinding 
+DNA metabolic process 
+DNA repair 
+heterocycle metabolic process 
+lipid metabolic process 
+macromolecule metabolic process 
+meristem development 
+meristem maintenance 
+metabolic process 
+negative regulation of biological process 
+negative regulation of cellular process 
+nitrogen compound metabolic process 
+nucleic acid metabolic process 
+nucleobase-containing compound metabolic process 
+organelle organization 
+organic acid metabolic process 
+organic cyclic compound metabolic process 
+organic substance biosynthetic process 
+organic substance metabolic process 
+primary metabolic process 
+protein-containing complex organization 
+protein-RNA complex assembly 
+protein-RNA complex organization 
+regulation of biological process 
+regulation of cellular component organization 
+regulation of cellular process 
+regulation of macroautophagy 
+regulation of reproductive process 
+response to stimulus 
+response to stress 
+small molecule biosynthetic process 
+tissue development 
+transport 
+log2(Fold enrichment)
+REVIGO biological process (pin=0.7)
+Count
+50
+100
+150
+FDR
+0.01
+0.02
+0.03
+0.04
+2
+4
+6
+2
+4
+6
+Fig. 4 | Identiﬁcation of exclusive ecGenes in response to low phosphorus (LP)
+in rice. a Count distribution of identiﬁed exclusive ecGenes between 7-day control
+samples (Ctrl_D7) and 7-day LP treatment (LP_D7). b Count distribution of identiﬁed
+exclusive ecGenes between 14-day control samples (Ctrl_D14) and 14-day LP treat-
+ment (LP_D14). c Dot-plot illustrating the signiﬁcantly enriched GO biological pro-
+cess categories summarized by REVIGO for the exclusive ecGenes from both Ctrl_D7
+vs. LP_D7 and Ctrl_D14 vs. LP_D14. d Karyoplots of the Chr01:30025000-30027000
+locus showing (from top to bottom) region of eccDNAs, ONT coverage in one
+replicate of 14-day LP treatment (LP_D14_1), regions of SANGER sequencing (SAN-
+GERseq) fragments from inverse PCR validation under 14-day LP treatment, regions
+of KBseq (based on Illumina platform) fragments from inverse PCR validation under
+14-day LP treatment, and transcript structure of Os01g0720400. e Dot-plot show-
+ing the correlation between individual sequences from KBseq of inverse PCR vali-
+dation under 14-day LP treatment and the reference sequence of Os01g0720400.
+Black dots: Seq2PlusStrand; Red dots: Seq2MinusStrand). f Gel electrophoresis of
+inverse PCR products from the ecGene derived from the Os01g0720400 locus
+under 14-day LP treatmen (LP_D14). The experiment was conducted twice. M: DNA
+Marker; bp: base pair; RCA: template rRCA products from LP_D14; forward primer:
+5’-CAGGTTCCTCTCCTCGAGGAGCAC-3’; reverse primer: 5’-CTCGACTGCAAGCTC-
+GAGTCGTTG-3’. Circle in red: symbol used for pointing out ampliﬁed products of
+ecGene.
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+7
+modulating macroautophagy frequency, rate, or extent during long-
+term LP treatment. Within the enrichment of cellular component, we
+identiﬁed a high fold enrichment (43.97) for ‘phosphatidylinositol
+3-kinase complex’ (Supplementary Fig. 13b). This indicates that during
+long-term LP treatment, ecGenes actively participate in modulating the
+expression of the phosphatidylinositol 3-kinase (PI3K) complex (Sup-
+plementary Data 13).
+Comparing the long-term LP treatment to the short-term treat-
+ment, we found a decrease in the count and proportion of exclusive
+ecGenes in the long-term LP samples. Only ﬁve exclusive ecGenes were
+identiﬁed as common between LP_D7 and LP_D14 (Supplementary
+Fig. 12c). Notably, there were no common exclusive ecGenes between
+Ctrl_D7 and Ctrl_D14 (Supplementary Fig. 12d). The number of cate-
+gories in GO enrichment of biological process and cellular component
+did not change signiﬁcantly, and most categories related to metabolic
+process were enriched in both short-term and long-term LP treatment.
+However, speciﬁc pathways were still considerably enriched for each
+of the two low P treatments (Fig. 4c). The variation and abundance of
+ecGenes in response to LP treatment were generally less pronounced
+than in LN, regardless of the duration of P-starvation. However, a dis-
+tinct and speciﬁc ecGene response to limited P supply was still evident
+in rice. Furthermore, based on the dynamics observed in GO enrich-
+ment results, we propose that extending the stress duration can
+modify the set of ecGenes involved in the response.
+We performed inverse PCR, SANGERseq, and KBseq (based on
+Illumina platform) for one of the differential ecGenes identiﬁed in the
+long-term LP treatment spanning nearly the entire length of OsACP1
+(Os01g0720400) (Fig. 4d–e). This gene has been previously reported
+to play a role in rice P starvation38. Our results validated the presence of
+this ecGene in the 14-day LP sample (Fig. 4f). The dot plot between
+typical ONT reads and the reference sequence from OsACP1 showed
+the detailed looping structures of this ecGene fragment (Supplemen-
+tary Fig. 12e). Additionally, we found that the expression level of the
+chromosomal OsACP1 was up-regulated at 14 days of LP treatments
+(Supplementary Fig. 14g).
+Classic RNA-seq was performed on short-term and long-term LP
+treatments to clarify the association between chromosomal DEGs and
+exclusive ecGenes. During the short-term LP treatment, 10 of 858
+chromosomal DEGs were also characterized as exclusive ecGenes
+(Supplementary Fig. 14a). Five were LP_D7 exclusive ecGenes exhibiting
+down-regulated expression of their chromosomal genes (Supple-
+mentary Fig. 14b). In the long-term LP treatment, 1,088 chromosomal
+DEGs were characterized of which 14 were exclusive ecGenes (Sup-
+plementary Fig. 14c). Six exclusive Ctrl_D14 ecGenes were down-
+regulated (Supplementary Fig. 14d). We analyzed one of the exclu-
+sive ecGenes, which covered the full-length gene of Os01g0373700 in
+at least one biological replicate of Ctrl_D14 (Supplementary Fig. 14e–g).
+Together, the results in both LN and LP treatments suggest that
+ecGenes that overlapped to partial or full-length genes all display a
+complex association with chromosomal gene expression, while also
+being assumed to involve different regulatory mechanisms.
+Nutritional stresses lead to variation in TE-overlapped eccDNAs
+in rice
+The relationship between eccDNAs and TEs has been recently studied
+in several organisms, particularly in plants, such as Arabidopsis and
+potato14,22,23. We quantitatively analyzed eccDNAs that overlap with TEs
+(ecTEs) and full-length repeat units (full-length ecRepeatUnits) across
+all treatments. We identiﬁed 35,485 ecTEs and 6866 full-length ecRe-
+peatUnits from all 16 samples spanning eight treatments (Supple-
+mentaryFig. 15a). Among the ecTEs, 611 were common to all treatments
+(Supplementary Fig. 15b).
+Over 70% of ecTEs were DNA transposons, with over 60%
+belonging to the Zator and hAT families (Fig. 5a, b). The proportion of
+DNA transposons in ecTEs did not change signiﬁcantly during short-
+term and mid-term optimal growth (Fig. 5b). However, under LN
+treatment, we highlight a substantial change in the ratio of DNA
+transposons to retrotransposons (Fig. 5b, d). The ratio of retro-
+transposons increased from 16.57% in Ctrl_D3 and 16.79% in Ctrl_D7 to
+21.27% in the short-term LN treatment and 26.72% in the long-term LN
+treatment. This increase was more prevalent for the Gypsy family of
+LTRs (Fig. 5c, d). A similar trend was also observed for the LP treat-
+ments, in which the proportion of retrotransposons among ecTEs
+increased from 16.79% in Ctrl_D7 to 17.47% in LP_D7 and from 19.40% in
+Ctrl_D14 to 20.94% in LP_D14 (Fig. 5d). These ﬁndings suggest that both
+LN and LP treatments induce an increase in the ratio of retro-
+transposons in ecTEs, with more signiﬁcant induction in longer
+treatments.
+Among the full-length ecRepeatUnits, 68 were common to all
+treatments (Supplementary Fig. 15c). We then focused on the main
+DNA transposon families (Fig. 5e–g), especially Stowaway, which
+makes up about 2% of the rice genome39,40. We characterized 364 full-
+length ecRepeatUnits from Stowaway family. The count of Stowaway-
+full-length ecRepeatUnits was higher in all nutrient-stressed samples
+(226) than in all controls (138) (Supplementary Fig. 16a). However,
+prolonged nutritional stresses reduced the count of Stowaway units
+(from 134 in LN_D3 to 19 in LN_D7, and from 47 in LP_D7 to 4 in LP_D14).
+We identiﬁed 26 out of the 36 Stowaway subfamilies in the full-length
+ecRepeatUnits from all treatments (Supplementary Fig. 16a). Both LN
+and LP treatments inﬂuenced the number of subfamilies and the
+average reads per subfamily. Samples at 3 days had the highest count
+of subfamilies (20 in Ctrl_D3, 24 in LN_D3), followed by samples at
+7 days (12 in Ctrl_D7, 13 in LN_D7, 16 in LP_D7), and 14 days (5 in Ctrl_D14,
+3 in LP_D14), revealing a negative correlation between prolonged
+treatment or developmental stage with the number of Stowaway
+subfamilies (Supplementary Fig. 16a). It is also worth mentioning that
+full-length ecRepeatUnits of a speciﬁc set of STOWAWAY11_OS, located
+in the region on chromosome 7, were identiﬁed in all eight treatments
+(Supplementary Fig. 16b). Analysis of the chromosomal loci of repeat
+units and TEs revealed that an element from Tc1_Mariner superfamily
+overlaps with one of the STOWAWAY11_OS elements. A higher methy-
+lated position density was also detected in and around these STOW-
+AWAY11_OS regions. Considering these ﬁndings along with previous
+studies on Stowaway and Tc1_Mariner39,40, which suggest that Mariner-
+like transposases are required for Stowaway’s transposable activity in
+rice, we propose a potential activity of STOWAWAY11_OS full-length
+ecRepeatUnits.
+In addition to Stowaway, we identiﬁed another DNA transposon
+family, Kiddo, which was detected only in eccDNAs of LN and LP
+treatment samples at 3 and 7 days (Fig. 5e–g). We found 3 of the 4
+Kiddo subfamilies in the full-length ecRepeatUnits from these treat-
+ments. The ecRepeatUnits in LN_D3 samples covered a full-length KID-
+DO_D of chromosome 8 (Supplementary Fig. 15d), while in LN_D7
+samples, ecRepeatUnits covered two consecutive full-length KIDDO_B
+of chromosome 1 (Supplementary Fig. 15e). In addition, in LP_D7
+samples, a full-length KIDDO_C on chromosome 2 was covered by the
+eccDNAs together with another nearby repeat unit (Supplementary
+Fig. 15f). Previous studies suggested that Kiddo might still be active in
+the rice genome41. These results highlight the dynamic nature of full-
+length ecRepeatUnits linked to DNA transposon families in response to
+nutritional stresses and treatment duration, particularly emphasizing
+the prevalence and potential activity of the Stowaway and Kiddo ele-
+ments in eccDNAs.
+Identiﬁcation and validation of multiple-fragment eccDNAs
+in rice
+Single fragment is typically the predominant eccDNA class found in all
+organisms examined to date11 and in this study (Fig. 6a). However, a
+fraction of eccDNAs can have sequences derived from different
+genomic regions, consisting of either two or more non-contiguous
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+8
+fragments from the same chromosome, or two or more sequences
+from different chromosomes. Here, we refer to this kind of eccDNAs as
+multiple-fragment eccDNAs (MF-eccDNAs), as previously deﬁned11. To
+complement the comprehensive understanding of rice eccDNAs,
+eccDNA_RCA_Nanopore42, a tool reported with good performance in
+MF-eccDNA detection in human cells11, was used for the identiﬁcation
+of MF-eccDNAs in reads that mapped to the rice genome (Supple-
+mentary Figs. 3a, c). eccDNA_RCA_Nanopore contains a speciﬁc fra-
+mework designed to detect cross-chromosomal or far-distance
+junctional reads from long-read sequencing42. When comparing
+ecGenes identiﬁed by eccDNA_RCA_Nanopore to ecc_ﬁnder, an average
+of 95.5% were detected by both pipelines among all samples, validating
+the reliability of the identiﬁed eccDNAs. Based on eccDNA_RCA_Na-
+nopore analysis, 99.7% of eccDNA reads consisted of only one frag-
+ment (Nfragment = 1) (Fig. 6a), while the remaining 0.3% consisted of
+two to ten non-contiguous DNA regions (Nfragment ≥2).
+We mapped all MF-eccDNA reads to the rice genome and
+grouped the results by core gene IDs and the number of fragments
+(Nfragment) to reduce redundancy43 (see “Methods”). The origin of
+sequences present in MF-eccDNAs was widespread in the rice gen-
+ome (Fig. 6b). A notable example is a set of MF-eccDNAs that range
+from 3 to 5 fragments containing a common core gene ID,
+Os04g0343050 (cytochrome c oxidase subunit 2). This set of MF-
+eccDNAs had a high load in LN_D7 (Fig. 6c, d). One unique looping
+structure of this 5-fragment eccDNA (5 f eccDNA) was characterized
+by comparing raw ONT reads with the reference sequence in the
+corresponding rice genomic regions (Fig. 6f, g). This structure was
+then validated by inverse PCR (Fig. 6h, i) and whole plasmid
+sequencing using ONT for both 7-day LN and 14-day LP treatments
+(Fig. 6j, k).
+We also identiﬁed another set of MF-eccDNAs with a putative
+cytochrome P450 as the core gene (Os05g0372300), composed of 2 to
+7 fragments, with the 5-fragment variant being the most common
+(Fig. 6e). These MF-eccDNAs were more prevalent in both LN_D7 and
+LP_D14 (Fig. 6c). It is also important to note that we did not identify MF-
+eccDNAs with Os04g0343050 in any samples of Ctrl_D3 or Ctrl_D7.
+Similarly, MF-eccDNAs with Os05g0372300 were absent in our Ctrl_D1
+samples. Interestingly, when analyzing the chromosomal counterpart
+positions of fragments in these two sets of MF-eccDNAs, an LTR unit
+was observed on one side and a DNA transposon unit on the other
+(Supplementary Data 14), suggesting a mechanism for their origin
+based on the function of TEs in rice.
+0.0
+0.1
+0.2
+Classification of
+Retrotransposon
+LTR-Gypsy
+LTR-Copia
+LTR-ERV
+Non-LTR-SINE
+Non-LTR-LINE
+0.0
+0.2
+0.4
+Classification of
+DNA Transposon
+TIR-Zator
+TIR-hAT
+TIR-Tc1-Mariner
+TIR-CMC
+TIR-Sola
+TIR-Novosib
+Helitron
+MITE
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+5%
+10%
+15%
+20%
+30%
+0%
+25%
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+5%
+10%
+15%
+20%
+80%
+30%
+35%
+40%
+45%
+55%
+60%
+65%
+70%
+85%
+0%
+25%
+50%
+75%
+Ctrl_D3
+(809)
+LN_D3
+(1791)
+others (1848)
+Youren (2)
+Stowaway (236)
+Explorer (7)
+LTR (482)
+WANDERER_OS (3)
+Tourist/OLO24 (10)
+CACTA/ENSPM (11)
+Kiddo (1)
+Ctrl_D7
+(559)
+LN_D7
+(1190)
+LP_D7
+(848)
+others (2167)
+Stowaway (104)
+Explorer (1)
+LTR (312)
+Tourist/OLO24 (6)
+CACTA/ENSPM (4)
+Kiddo (3)
+Ctrl_D14
+(729)
+LP_D14
+(516)
+others (1129)
+Stowaway (10)
+LTR (105)
+Tourist/OLO24 (1)
+e
+f
+g
+Ratio of DNA Transposon
+in ecTEs
+b
+d
+Ratio of Retrotransposon
+in ecTEs
+a
+c
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+Ratio
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+Ratio
+Fig. 5 | Classiﬁcation and characterization of ecTEs and full-length ecRepeatU-
+nits in rice. a Ratio distribution on DNA transposon classiﬁcation in ecTEs across all
+treatments. b Proportion of DNA transposon in ecTEs for all treatments. c Ratio
+distribution on Retrotransposon classiﬁcation in ecTEs across all treatments.
+d Proportion of Retrotransposon in ecTEs for all treatments. e Sankey diagram
+illustrating the distribution of full-length ecRepeatUnits in 3-day control samples
+(Ctrl_D3) vs. 3-day LN treatment (LN_D3) with connections to speciﬁc repeat unit
+families. f Sankey diagram illustrating the distribution of full-length ecRepeatUnits
+in 7-day control samples (Ctrl_D7) vs. 7-day LN treatment (LN_D7) and 7-day LP
+treatment (LP_D7) with connections to speciﬁc repeat unit families. g Sankey dia-
+gram illustrating the distribution of full-length ecRepeatUnits in 14-day control
+treatments (Ctrl_D14) vs. 14-day LP treatment (LP_D14) linking with speciﬁc repeat
+unit families.
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+9
+Multiple-fragment eccDNAs with 
+Os05g0372300 as core gene
+2 Fragments (4.9%)
+3 Fragments (8.9%)
+4 Fragments (9.9%)
+5 Fragments (72.1%)
+6 Fragments (2.9%)
+7 Fragments (1.3%)
+Multiple-fragment eccDNAs with
+Os04g0343050 as core gene
+3 Fragments (52.9%)
+4 Fragments (17.6%)
+5 Fragments (29.4%)
+ķ
+1.50 105
+1.60 106
+2.83 106
+Treatment
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+0
+4 103
+8 103
+×
+×
+×
+×
+×
+1
+10
+9
+8
+7
+6
+5
+4
+3
+2
+Read number of eccDNAs
+Nfragment
+Chromosomal distribution 
+of all fragments identified from 
+multiple-fragment eccDNAs
+b
+a
+c
+d
+e
+f
+h
+g
+i
+j
+k
+1500
+650
+500
+(bp)
+1000
+1500
+650
+500
+1000
+(bp)
+M
+gDNA
+pure eccDNAs
+LP_D14
+M
+gDNA
+pure eccDNAs
+LN_D7
+0
+2000
+500
+1000
+1500
+0
+7300
+1825
+3650
+5475
+0
+2000
+500
+1000
+1500
+0
+870
+217
+434
+651
+0
+2000
+500
+1000
+1500
+0
+880
+220
+440
+660
+(bp)
+(bp)
+(bp)
+(bp)
+(bp)
+(bp)
+Reference sequence of 
+5-fragment eccDNA
+Reference sequence of 
+5-fragment eccDNA
+Reference sequence of 
+5-fragment eccDNA
+ONT read
+32de3a20-77d1-4c48-a691-0fb9843e397c
+Inverse PCR sequence from
+LN_D7
+Inverse PCR sequence from
+LP_D14
+Reference structure of 
+5-fragment eccDNA
+ķ
+Ļ
+ĸ
+Ĺ
+ĺ
+ķ
+ĸ
+Ĺ
+ĺ
+Ļ
+chr01:39117110-39117254 (Os01g0899387)
+chr04:16289091-16289534 (Os04g0343050)
+chr05:4660227-4660288
+chr12:20628012-20629814
+chr01:39122248-39122531
+5-fragment
+eccDNA
+(Os04g0343050)
+0
+100
+200
+300
+400
+Os04g0343050
+Os05g0372300
+Treatment
+Ctrl_D1
+Ctrl_D3
+Ctrl_D7
+Ctrl_D14
+LN_D3
+LN_D7
+LP_D7
+LP_D14
+Count of reads
+Core gene in multiple-fragment eccDNAs
+Fig. 6 | Characterization of multiple-fragment eccDNAs (MF-eccDNAs). a Count
+distribution of sequencing reads on the number of fragments (Nfragment) for
+eccDNAs by treatment. b Karyoplot showing the chromosomal distribution of all
+the fragments identiﬁed in the MF-eccDNA reads. c Count distribution on the reads
+of MF-eccDNAs with Os04g0343050 (cytochrome c oxidase subunit 2) or
+Os05g0372300 (putative cytochrome P450) as core gene by treatments. d Count
+distribution on the number of fragments in MF-eccDNAs with Os04g0343050 as
+the core gene identiﬁed in all treatments. e Count distribution on the number of
+fragments in MF-eccDNAs with Os05g0372300 as the core gene identiﬁed in all
+treatments. f Circular representation and detailed fragment location of the
+5-fragment (5 f) eccDNAs with Os04g0343050 as the core gene. g Dot-plot showing
+the correlation between individual sequence from ONT sequencing read and
+reference sequence of Os04g0343050-5f eccDNAs under 14-day LP treatments.
+Black dots: Seq2PlusStrand; Red dots: Seq2MinusStrand; bp: base pair. h Gel
+electrophoresis of inverse PCR products from the Os04g0343050-5f eccDNAs
+under 7-day LN treatments (LN_D7). The experiment was conducted twice. M: DNA
+Marker; bp: base pair; gDNA: template genomic DNA from LN_D7; pure eccDNAs:
+template pure eccDNAs from LN_D7; forward primer, 5’-GAAGACCA-
+CACTCAGGATGT-3’; reverse primer, 5’-CACTTAAATCACCCTCGCTAAGAG-3’. Cir-
+cle in red: ampliﬁed products of eccDNA). i Gel electrophoresis of inverse PCR
+products from the Os04g0343050-5f eccDNAs under 14-day LP treatments
+(LP_D14). The experiment was conducted twice. M: DNA Marker; bp: base pair;
+gDNA: template genomic DNA from LP_D14; pure eccDNAs: template pure eccDNAs
+from LP_D14; forward primer, 5’-GAAGACCACACTCAGGATGT-3’; reverse primer, 5’-
+CACTTAAATCACCCTCGCTAAGAG-3’. Circle in red: ampliﬁed products of eccDNA.
+j Dot-plot showing the correlation between the individual sequence from Whole
+Plasmid Sequencing (based on ONT) of inverse PCR validation under 7-day LN
+treatments (LN_D7) and the reference sequence of Os04g0343050-5f eccDNAs.
+Black dots: Seq2PlusStrand; Red dots: Seq2MinusStrand. k Dot plot showing the
+correlation between individual sequence from Whole Plasmid Sequencing of
+inverse PCRvalidation under 14-day LPtreatments (LP_D14) and referencesequence
+of Os04g0343050- 5 f eccDNAs. Black dots: Seq2PlusStrand; Red dots:
+Seq2MinusStrand.
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+10
+On the other hand, two sets of MF-eccDNAs with Os01g0791033
+or Os12g0423313 as core genes appeared in all samples, predominantly
+composed of 2-fragment types (Supplementary Figs. 17a–e). As shown
+in the karyoplots (Supplementary Fig. 17f–g), some pairs of fragments
+were positioned adjacent to and ﬂanked by multipleLTR units from the
+same subfamilies (Supplementary Data 14), suggesting a potential LTR-
+related homologous recombination (HR) mechanism in MF-eccDNA
+formation13 (Supplementary Fig. 18).
+An increased count of these MF-eccDNAs during longer growth
+(Supplementary Figs. 17a and Fig. 6c) suggests that an extended
+optimal growth phase leads to the accumulation of speciﬁc MF-
+eccDNAs. We also observed an increase in the number of reads of these
+MF-eccDNA sets in both LN_D3 and LN_D7 (Supplementary Figs. 17a and
+Fig. 6c), being much higher in LN_D7. Although not as pronounced as
+under LN stress, we observed that MF-eccDNA repertoire and abun-
+dance are inﬂuenced by P status in rice. These ﬁndings indicate that
+nutrient stress induces the accumulation of MF-eccDNAs, under-
+scoring the dynamic genomic responses of rice to nutritional signals.
+ATAC-seq effectively validates high-density regions of rice
+eccDNAs
+To further validate the high eccDNA density regions in rice, we per-
+formed the Assay for Transposase-Accessible Chromatin (ATAC-seq)
+using high-throughput sequencing on Ctrl_D7, LN_D7 and LP_D7. As
+reported in other organisms, circular DNA molecules are retained
+during ATAC-seq library preparation and can be identiﬁed through
+split-read analysis in sequencing data44,45. However, because ATAC-seq
+does not speciﬁcally enrich circular DNA, it is limited to detecting high-
+density regions of eccDNAs45. While ATAC-seq has been used for
+eccDNA detection in animal cells, its application in plants remains
+unexplored.
+Considering the requirement of a more precise framework for
+eccDNA identiﬁcation in the plant genome, the short-read mode43,45
+from ecc_ﬁnder was applied to ATAC-seq clean data (Supplementary
+Data 15) with the rice chromosomal genome as a reference. As shown in
+the analysis (Fig. 7a), 14 regions were characterized as high-density
+regions of single-fragment eccDNAs (ecc_ﬁnder) or MF-eccDNAs
+(eccDNA_RCA_Nanopore), and ﬁve of these mapped inside or near
+centromeres, which our research has identiﬁed as typical high-density
+eccDNA regions in rice (Figs. 6i and 1c). Seven regions did not exhibit
+signiﬁcant differences between treatments (Fig. 6j). However, the read
+number of eccDNAs, such as those overlapping with chr01:39110652-
+39128615 or chr11:11895489-11900602, increased substantially in
+LN_D7 when compared to Ctrl_D7 or LP_D7 (Fig. 7b).
+Since Kumar et al.44 and Kang et al.45 reported the potential of
+ATAC-seq to identify eccDNAs, this technique was previously validated
+in human cancer cell lines, and now in rice in our work. Thus, this
+approach provides valuable insights into eccDNA dynamics in plants
+and offers strategies and tools for future research.
+Discussion
+Here, we comprehensively analyze single-fragment and multiple-
+fragment eccDNAs (MF-eccDNAs) in rice. We characterized the pre-
+sence and abundance of eccDNAs throughout plant development
+under optimal growth conditions and their dynamics under both
+short-term and long-term N and P stresses. Our ﬁndings showed that
+rice eccDNAs could contribute to plant development and responses to
+nutritional stresses by altering the abundance of ecGenes and ecTEs.
+Recently, extensive research to characterize eccDNAs in various
+organisms has been conducted6,11,15,17. Our ONT sequencing data
+uncover the eccDNA size distribution in rice, with the majority ranging
+between 200 bp and 600 bp (Fig. 1a). Our results are consistent with a
+previous study on rice eccDNAs using short Illumina reads17. However,
+we identiﬁed a 4-fold higher number of distinct eccDNAs in rice shoots
+(96,757) than that previously reported (22,183)17, likely due to the
+analysis strategy of samples subjected to nutritional treatment and the
+chr01
+chr02
+chr03
+chr04
+chr05
+chr06
+chr07
+chr08
+chr09
+chr10
+chr11
+chr12
+a
+Centromere
+eccDNAs identified
+through ecc_finder
+Multiple-fragment eccDNAs identified
+through eccDNA_RCA_Nanopore
+eccDNAs identified
+from ATAC-seq (Ctrl_D7)
+eccDNAs identified
+from ATAC-seq (LN_D7)
+eccDNAs identified
+from ATAC-seq (LP_D7)
+b
+chr01:33548591-33574914
+chr01:39110652-39128615
+chr02:14239815-14289647
+chr03:19562246-19568728
+chr04:9089920-9210427
+chr05:29656548-29664010
+chr09:1005-37809
+chr10:10789981-10920944
+chr11:11895489-11900602
+chr11:12180242-12191280
+chr12:13380240-13383669
+chr12:13385341-13397428
+chr12:20496057-20552442
+chr12:20602896-20646603
+Regions of eccDNAs identified from ATAC-seq
+Read
+number
+0
+100
+200
+300
+400
+Ctrl_D7
+LN_D7
+LP_D7
+Fig. 7 | ATAC-seq validation of high-density eccDNA regions in rice. a Karyoplot
+showing the chromosomal distribution of high-density eccDNA regions validated
+through the ATAC-seq-ecc_ﬁnder pipeline, along with the distribution of fragments
+generated from single-fragment eccDNAs (ONT sequencing-ecc_ﬁnder pipeline)
+and multiple-fragment eccDNAs (ONT sequencing-eccDNA_RCA_ONT pipeline) in
+the same regions. b Heat map displaying the read count distribution from repre-
+sentative regions of eccDNAs detected by ATAC-seq-ecc_ﬁnder pipeline in 7-day
+control samples (Ctrl_D7), 7-day LN treatments (LN_D7) and 7-day LP treat-
+ments (LP_D7).
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+11
+long read sequencing platform used. Additionally, we observed a high
+percentage of eccDNAs mapping to CDS regions (Fig. 1g), which differs
+from ﬁndings in human cancer cell lines, where most eccDNAs origi-
+nate from 5’UTR regions3.
+LTRs in eccDNA dynamics suggest a hypothetical mechanism
+of origin
+Previous reports have shown a strong relationship between eccDNAs
+and TEs in rice14 and Arabidopsis23. LTRs have garnered particular
+attention due to their higher activity potential compared to other TEs
+and their ability to circularize through DNA repair mechanisms14,22. Our
+study indicates that nutritional stresses increase the abundance of
+LTRs in ecTEs (Fig. 5c, d). Although we did not directly evaluate the
+activity of these LTRs, our ﬁndings suggest the involvement of active
+retrotransposons in the variation of eccDNAs under nutritional
+stresses.
+Our analysis of MF-eccDNAs suggests a mechanism of HR based
+on retrotransposons or remnants of LTRs (Supplementary Fig. 18).
+According to the karyoplots (Supplementary Fig. 17f), two regions of a
+unique set of MF-eccDNAs are ﬂanked by several LTRs from the same
+family, Os4_05_6L. Moreover, the gap region between these two frag-
+ments skipped a long LTR from Os4_05_6L, suggesting a mechanism for
+generating some rice eccDNAs, similar to the mechanism previously
+reported for the formation of the GAPcircle in yeast13. Based on the for-
+mation mechanism of single-fragment eccDNAs in yeast, our ﬁndings
+support the hypothesis of LTR-mediated HR mechanism producing
+MF-eccDNAs in rice and probably other plant species (Supplemen-
+tary Fig. 18).
+Potential roles of Stowaway and Kiddo DNA transposons in
+eccDNA dynamics
+Unlike previous studies on eccDNA dynamics in rice17, our ﬁndings
+highlight the signiﬁcant accumulation of DNA transposons rather than
+retrotransposons. We observed the widespread identiﬁcation of the
+Stowaway family in full-length ecRepeatUnits (Figs. 5e–g and Supple-
+mentary Fig. 16a). Although our classiﬁcation in ecTEs did not reveal a
+signiﬁcant number of miniature inverted-repeat transposable ele-
+ments (MITEs), which include the Stowaway family46, we noted an
+enrichment of Tc1-Mariner elements across all treatments (Fig. 5a).
+Previous studies have shown that Tc1-Mariner elements share similar
+terminal inverted repeats (TIR) and target site duplications (TSD) with
+Stowaway40. A complex relationship between Tc1-Mariner and Stow-
+away elements has been previously reported39, which could clarify the
+discrepancy in classiﬁcation. Moreover, the identiﬁcation of STOW-
+AWAY11_OS elements in full-length ecRepeatUnits from all treatments
+showed the close association between Stowaway and Tc1-Mariner
+elements (Supplementary Fig. 16b). Although the mechanisms behind
+Stowaway’s activity in plants are not yet fully understood, it has been
+shown that Stowaway elements interact with Mariner-like transposases
+to enable transposable activity in rice40. Given the accumulation of Tc1-
+Mariner in ecTEs and Stowaway elements in the full-length ecRepea-
+tUnits, we propose that these Stowaway units, such as STOW-
+AWAY11_OS, capable of forming circular molecules, may be active
+in rice.
+The regulatory function of the MITE-type DNA transposon Kiddo,
+located in the rice ubiquitin2 promoter, was previously reported41. This
+work demonstrated the role of Kiddo elements in regulating gene
+expression in vitro and showed that sequence-speciﬁc epigenetic
+modiﬁcations reduce the transcriptional enhancement of Kiddo
+in vivo47. A comparison of different rice cultivars revealed that in some
+cultivars, Kiddo had been excised from the ubiquitin2 promoter (or
+inserted in some cultivars), indicating that at least some members of
+the MITE family are active and capable of excising from genomic
+DNA41. Our full-length ecRepeatUnits analysis identiﬁed Kiddo in nutri-
+tionally stressed samples (Supplementary Figs. 15d–f), indicating that
+Kiddo can form circular molecules in response to environmental sig-
+nals like nutrient availability (Fig. 5e–g). This further supports the
+potential activity of Kiddo-full-length ecRepeatUnits in rice. While fur-
+ther research is needed to determine how these circular units function
+under nutritional stress and whether they contribute to local or distant
+changes in gene expression, the observed increase in TE-related
+eccDNAs in the ddm1 Arabidopsis mutant supports the hypothesis that
+DNA methylation plays a role in the formation of MITE-family full-
+length ecRepeatUnits23.
+eccDNAs overlapped to functional genes are involved in rice
+growth and responses to N and P stresses
+Our research highlights the potential role of gene-overlapped eccDNAs
+(ecGenes) in rice development and their response to nutritional stress.
+Generally, most exclusive ecGenes contain gene segments, with only a
+few containing full-length genes (Supplementary Data 3, 7, 11). Future
+studies are needed to determine the detailed biological signiﬁcance of
+these exclusive ecGenes and the mechanisms by which ecGenes may
+modulate gene expression or induce epigenetic changes.
+A GO analysisof exclusive ecGenes revealed that the enrichment of
+biological process categories varies across growth stages (Fig. 2d).
+During mid-term growth, we observed signiﬁcant categories related to
+lysyl-tRNA aminoacylation (biological process) and lysine-tRNA ligase
+activity (molecular function), both showing exceptionally high fold
+enrichment values (>100) (Fig. 2d and Supplementary Fig. 7a). Lysyl-
+tRNA synthetases (LysRS) are thought to be nonhomologous dupli-
+cations of aminoacyl-tRNA synthetases and, in some instances, assist in
+the aminoacylation of the rare amino acid pyrrolysine48,49. During the
+long-term growth phase, we observed that the ‘DNA damage response
+pathway’ exhibited the highest fold enrichment value (4.44), suggest-
+ing that eccDNAs may help prevent DNA damage during the repro-
+ductive stage or act as a response to environmental factors causing
+DNA damage during normal development. Our ﬁndings also indicate
+that exclusive ecGenes are more abundant during the early stages of
+growth. Further research is needed to clarify the biological function
+and the mechanisms by which these ecGenes contribute to rice growth
+and development.
+When subjected to LN stress, changes in ecGenes were more
+pronounced than those observed during optimal growth. In short-
+term LN treatment, ‘N compound metabolic process’ showed a much
+higher accumulation of exclusive ecGenes (443) (Fig. 3c), several of
+which gene IDs were associated with LN stress (Supplementary Data 8).
+For instance, we identiﬁed ecGenes containing segments of OsTIR1,
+whosechromosomalgene expression is regulated by the accumulation
+of OsmiR393. Nitrogen-induced expression of OsTIR1 promotes rice
+tillering50. Additionally, we discovered ecGenes derived from OsGO-
+GAT1, a gene encoding a central enzyme in ammonium assimilation in
+rice, which works in conjunction with OsAMT1;2 to enhance rice sur-
+vival under LN stress51. We also detected ecGenes associated with
+OsNAR2.1, a component of the high-afﬁnity nitrate transporter system
+OsNRT2.1/2.2 and OsNRT2.352. OsNAR2.1 facilitates nitrate absorption
+across various concentration levels and regulates auxin transport from
+shoot to root as part of the rice nitrate signaling system53,54. Moreover,
+we identiﬁed ecGenes overlapping with OsNIT2, a gene activated by
+OsNAR2.1 that may contribute to root growth maintenance under
+varied N forms and concentrations55. These ﬁndings suggest that
+ecGenes play critical roles in the rice response to LN stress, highlighting
+their importance in N metabolism and signaling pathways essential for
+plant adaptation and survival under short-term N-limited conditions.
+In addition to the ‘N compound metabolic process’ category, we
+identiﬁed several enriched ecGenes in the ‘N compound transport
+pathway’ during both short-term (Supplementary Data 8) and long-
+term (Supplementary Data 9) LN treatments. In short-term LN treat-
+ment, exclusive ecGenes enriched in ‘N compound transport’ included
+Os06g0633800, a putative amino acid transporter. We also noted
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+12
+enriched ecGenes of the peptide transporter gene OsPTR3 (OsNPF5.5) in
+this category56. During the long-term treatment, the proﬁle of exclu-
+sive ecGenes enriched in N compound transport shifted. We identiﬁed
+exclusive ecGenes that overlap with another putative peptide trans-
+porter gene, PTR2 (Os05g0431700), and an amino acid transporter
+gene, OsGAT3, known for its role in gamma-aminobutyric acid
+transport57. Also, we identiﬁed two amino acid permease genes among
+the exclusive ecGenes, OsAAP11 (Os11g0195600) and OsAAP3, which
+have been shown to signiﬁcantly improve N use efﬁciency58. These
+ﬁndings underscore the speciﬁc response of rice ecGenes to environ-
+mental LN pressure, highlighting the dynamic regulation of N com-
+pound transport and the potentially crucial role of ecGenes in
+adaptation to N-limited conditions.
+In both short-term (7 days) and long-term (14 days) LP treatments,
+we observed enrichment of the ‘N compound metabolic process’
+category. However, a comparison of the enriched exclusive ecGenes in
+this category of LP to those of LN (Supplementary Data 8, 12, and 13)
+revealed distinct gene IDs, indicating differences in the ecGenes
+response to different nutritional stress. During the short-term LP
+treatment, GO enrichment analysis highlighted OsPI4K2 in the catalytic
+activity category. OsPI4K2, or β-type Phosphatidylinositol 4-kinase, is
+critical for membrane targeting and phospholipid binding, which is
+part of the lipid remodeling process during P starvation response59. In
+the long-term treatment, we identiﬁed the PI3K complex category in
+cellular component (Supplementary Data 13). Although the functions
+of the genes enriched in this category have not been extensively stu-
+died, PI3K plays an important role in growth regulation and stress
+responses, acting as a positive regulator of gibberellin (GA) signaling
+and abscisic acid (ABA)-induced hydrogen peroxide production in rice
+leaves60–62. We also found exclusive ecGenes overlapping with
+OsPHT4;3,
+a
+member
+of
+the
+OsPHT4
+family
+of
+phosphate
+transporters63. Thus, our study reveals that ecGenes could play speciﬁc
+functions in the LP rescue response of rice.
+Potential functions of ecGenes in regulating chromosomal gene
+expression
+Although a previous study suggested a minimal impact of rice eccD-
+NAs on gene expression17, our analysis revealed the complex associa-
+tion between partial or full-length exclusive ecGenes and the
+expression of their chromosomal counterparts in response to nutri-
+tional stresses (Supplementary Figs. 11 and 14). A key ﬁnding of our
+work is that half of the common gene IDs associated with ecGenes
+exclusive to LN or short-term LP treatments showed increased pre-
+sence and were also identiﬁed as down-regulated DEGs (15/32 in short-
+term LN treatment; 42/88 in long-term LN treatment; 5/10 in short-
+term LP treatment). These results suggest that ecGenes may play a role
+in negatively regulating the expression of chromosomal genes. Studies
+on small eccDNAs (200–600 bp) in mammalian cell lines10 have shown
+that eccDNAs containing exon fragments can repress host gene
+expression by producing microRNAs or siRNAs. Based on these ﬁnd-
+ings, we propose that a similar mechanism of negative regulation by
+ecGenes in rice may involve microRNAs or siRNAs. However,
+consensus-based and executable protocols in rice have not been found
+recently to determine whether siRNAs or microRNAs are produced
+from eccDNA molecules. Future research should focus on developing
+effective strategies to identify the prospective transcripts from
+eccDNA molecules and also validate their functions on local or distant
+gene regulations.
+We further observed other associations between exclusive
+ecGenes and chromosomal DEGs, beyond the repressing tendency
+(Supplementary Figs. 11e–i and 14e–f). We found one ecGene covering
+full-length Os11g0634200 thathad a higher transcript level in response
+to 7-day LN treatments, suggesting that either the eccDNA stimulated
+the expression of the chromosomal gene or that the Os11g0634200
+gene present in eccDNA molecules expressed itself. Another ecGene
+that partially overlapped with OsACP1 was more abundant in the 14-day
+LP treatments, wherein chromosomal gene expression also exhibited
+an up-regulation. Therefore, the potential role of eccDNAs harboring
+complete or partial genes on the positive regulation of gene expres-
+sion should also be considered. Strategies for analyzing transcripts
+spanning junction sites must be developed to distinguish whether they
+originate from chromosomal genes or eccDNAs.
+Additionally, systems for exploring how gene ampliﬁcation driven
+by eccDNAs affects plant phenotype should be established for future
+research. The valuable example of EPSP synthase gene ampliﬁcation
+conferring glyphosate resistance in A. palmeri highlights the genomic
+plasticity provided by eccDNAs that enable plants to adapt to various
+stresses19. Our work opens research avenues to understand how
+nutrient deﬁciency regulates gene expression, potentially shedding
+light on how certain species thrive in soils with low nutrient availability.
+In conclusion, our study provides critical insights into the role of
+rice eccDNAs in plant biology. We identify potential mechanisms
+linking ecGenes and ecTEs to growth, development, and adaptive
+strategies, particularly under N- and P-limiting conditions (Fig. 8).
+Moreover, we developed robust statistical workﬂows to analyze dif-
+ferential elements within eccDNAs, uncovering signiﬁcant genomic
+plasticity in rice. This research advances our understanding of rice
+eccDNAs and presents opportunities for further exploration of the
+regulation of plant responses to environmental stresses.
+Methods
+Plant material and genomic DNA isolation
+Rice (Oryza sativa ssp. japonica cv. Nipponbare) was grown using a
+hydroponic system with modiﬁed Yoshida solution under controlled
+conditions (30 oC for 14 h during light/day and 26 oC for 10 h at dark/
+night). After pre-germination in tap water for 2 days, seeds were
+transferred to optimal nutrient solution containing 0.3125 mM
+(NH4)2SO4, 0.3125 mM Ca(NO3)2, 0.1 mM NaH2PO4, 0.2565 mM K2SO4,
+0.1865 mM CaCl2, 0.8215 mM MgSO4, 4.5 μM MnCl2, 0.0375 μM
+(NH4)6Mo7O24, 9.5 μM H3BO3, 0.076 μM ZnSO4, 0.0775 μM CuSO4 and
+0.018 mM EDTA-Fe. Seedlings were grown for 8 days, and the growth
+solution was renewed every 2 days before being transferred to nutrient
+stress treatments. For the low nitrogen (LN) treatment, seedlings were
+grown in solution with 0.0625 mM (NH4)2SO4 and Ca(NO3)2 each for
+3 days (short-term LN) and 7 days (long-term LN) treatments. For the
+low phosphorus (LP) treatments, seedlings were grown in a growth
+medium containing 5 μM phosphate (NaH2PO4) for 7 days (short-term
+LP) and 14 days (long-term LP). Nutrient solutions for both nutrient
+stress treatments and optimal conditions were renewed daily during
+the whole period. Two biological replicates of each group were per-
+formed strictly for harvesting shoot tissue to continue the subsequent
+experiments. Plants for tissue harvesting were selected randomly.
+Genomic DNA (gDNA) from rice shoots was isolated using the
+CTAB method to prepare Oxford Nanopore sequencing templates64.
+RNAse A (omega BIO-TEK, Cat. No. AC118-1) treatment was required to
+maintain a higher quality gDNA. After the column puriﬁcation with
+Genomic DNA Clean & ConcentratorTM-10 kit (ZYMO RESEARCH, Cat.
+No. D4011), gDNA quality and concentration were determined through
+agarose gel electrophoresis and Nanodrop™One Spectrophotometer
+(Thermo Scientiﬁc™Invitrogen™).
+Linear DNA digestion
+5 μg of puriﬁed gDNA from each sample was treated with ATP-
+dependent PlasmidSafe DNase (Lucigen, Cat. No. E3110K) to remove
+linear DNAs following the midi-size reaction protocol. In brief, 10 μL of
+PlasmidSafe DNase and 10 μL of 10 mM ATP were added every 24 h.
+After 4 days, products were puriﬁed using the Genomic DNA Clean &
+Concentrator™−10 kit (ZYMO RESEARCH, Cat. No. D4011) and eluted
+with 24 μL of 0.3 × TE Buffer. This was followed by a mini-size pre-
+paration with an additional 16 h of digestion. The products were
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+13
+puriﬁed and eluted again. Then, it was followed by a mini-size pre-
+paration with 16 h of digestion. Finally, the pure eccDNAs, after 128 h of
+digestion, were concentrated in 15 μL of 0.3 × TE Buffer for later
+enrichment.
+Enrichment of extrachromosomal circular DNAs
+The random Rolling Circle Ampliﬁcation (rRCA) was performed using
+the illustraTM TempliPhi 100 Ampliﬁcation Kit (GE Healthcare Life Sci-
+ences, Cat. No. 25-6400-10) following the manufacturer’s instructions.
+In brief, 0.5 μL eccDNA template was mixed with 5 μL Sample Buffer,
+and then heated at 95 oC for 3 min. After cooling down the template to
+4 °C, 5 μL of Reaction Buffer and 0.2 μL of Enzyme Mix were added and
+incubated at 28 °C for 65 h for eccDNA ampliﬁcation. After the
+enrichment, products were tested with EcolR1 digestion and compared
+to the gDNAs.
+Debranching and polishing steps were required to prepare de-
+hyperbranched rRCA products for Oxford Nanopore sequencing.
+rRCA products were puriﬁed using magnetic beads (Omega BIO-TEK,
+Cat. No. M1378-00), and 200 μL samples from 5 rRCA reactions were
+mixed with 36 U DNA polymerase phi29 (New England Biolabs, Cat.
+No. M0269S), reaction buffer containing BSA, then incubated at
+30 °C for 2 h. The reaction was inactivated by heating at 65 °C for
+5 min. 200 U S1 nuclease (Thermo Scientiﬁc™Invitrogen™, Cat. No.
+EN0321) digested the single-strand rRCA branches at 37 °C for
+30 min, followed by magnetic bead puriﬁcation. For gap ﬁlling and
+polishing, 12 U T4 DNA polymerase and 40 U DNA polymerase I (New
+England Biolabs, Cat. No. M0209S) were incubated with NEB buffer II
+at 25 °C for 1 h and inactivated at 75 °C for 10 min. The ﬁnal deb-
+ranched and polished products were puriﬁed using magnetic beads
+and quantitated using Quant-iTTM PicoGreenTM dsDNA Assay Kit
+(Thermo ScientiﬁcTM InvitrogenTM, Cat. No. P7589), then quality
+controlled for library preparation to generate the library that was
+ready for sequencing.
+Sequencing and data analysis
+Library preparation for the Oxford Nanopore sequencing platform was
+conducted using the Ligation Sequencing Kit (SQK-LSK110), following
+the manufacturer’s instructions, and loaded into a PromethION ﬂow
+cell (FLO-PRO002) for sequencing. After sequencing, raw data from
+each sample were basecalled using Guppy (version6.1.5). The para-
+meters used for Guppy were as follows: --ﬂowcell FLO-PRO002 --kit
+SQK-LSK110 --calib_detect --trim_barcodes --trim_strategy dna --dis-
+able_pings --device auto --num_callers 16. The output data in fastq
+format was further processed through Porechop (version0.2.4) to
+remove adapters. The parameters used for Porechop were as follows:
+--format fastq --extra_end_trim 0 --discard_middle. Clean data were
+then quality control analyzed using LongQC (version1.2.0c) to be ready
+for eccDNA identiﬁcation. The parameters used were the following:
+sampleqc --x ont-ligation. LongQC results on raw data and clean data
+are presented in Supplementary Data 1.
+Identiﬁcation and distribution analysis of eccDNAs
+ecc_ﬁnder27
+(version1.0.0)
+(https://github.com/njaupan/ecc_ﬁnder)
+was used to identify eccDNAs, with the chromosomal rice genome as
+the reference. This tool excludes long reads originating from linear
+genomic repeats and removes alignments shorter than 200 bp with
+fewer than two repeat units, or those with a divergence rate exceeding
+25% between repeat units. Finally, it retains loci covered by at least
+three reads, with a minimum of 80% of read length aligning to the
+region where eccDNAs originate. This ensures high accuracy and efﬁ-
+ciency in plant eccDNA identiﬁcation from nanopore sequencing data.
+The chromosomal distribution of eccDNAs across the whole genome
+was plotted through karyoploteR (version1.20.3). The density of
+eccDNAs per 100 kb was calculated through samtools (version1.12) and
+bedtools (version2.30.0), then plotted through circlize (version0.4.16).
+The size distribution of eccDNAs, together with the other visualiza-
+tions, were plotted through ggplot2 (version3.3).
+ecTEs
+and
+ecGenes
+full-length
+ecRepeatUnits
+ORIGIN
+RESPONSE
+single-fragment
+eccDNAs
+multiple-fragment
+eccDNAs
+LTR-RTs
+DNA
+Transposons
+Putative Origin Mechanism based on Homologous Recombination
+Optimal Growth
+LN
+LP
+eccDNAs in
+Rice Shoot
+Stowaways
+Kiddos
+Exclusive
+or differential 
+ecGenes
+GO
+categories
+OsCO3, OsMADS51,
+SDG718...
+• Short-day
+photoperiodism –
+flowering; 
+• Flower development.
+OsGOGAT1,
+OsNAR2.1, OsNIT2,
+OsNPF2.4, OsAAP3...
+OsPI4K2, OsPHT4;3,
+OsACP1...
+Identified 2f
+eccDNAs
+Identified 5f
+eccDNAs
+• Nitrogen compound
+metabolic process; 
+• Nitrogen compound
+transport.
+• Nitrogen compound
+metabolic process; 
+• Phosphatidylinositol 
+3-kinase complex.
+Lightly induced during
+long-term
+Strongly induced
+Strongly induced
+Absent
+Exist
+Exist
+Induced during
+short-term
+Induced during
+short-term
+Induced during
+short-term
+Absent from short-term
+or mid-term
+Strongly induced
+Induced
+Exist in all samples
+Strongly induced
+Induced
+Fig. 8 | Global eccDNA dynamics under optimal growth and nutritional stress
+conditions in rice shoot tissue. eccDNAs are derived across the rice genome with
+single-fragment as the typical predominant class. Gene-overlapped eccDNAs
+(ecGenes), Transposable Element-overlapped eccDNAs (ecTEs), and full-length
+repeat unit-overlapped eccDNAs (full-length ecRepeatUnits) show dynamic changes
+during rice optimal growth, and in response to short-term and long-term low
+nitrogen (LN) and low phosphorus (LP) stresses. The accumulation of identiﬁed
+two-fragment and ﬁve-fragment eccDNAs (2 f and 5 f eccDNAs) is induced by
+nutritional stresses. Furthermore, a putative eccDNA origin mechanism based on
+Homologous Recombination (HR) among LTRs has been proposed by analyzing
+identiﬁed 2 f eccDNAs.
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+14
+Differential ecGenes analysis
+The overlap between genes and eccDNAs was identiﬁed using bedtools
+(version2.30.0), with eccDNAs overlapping genes designated as
+ecGenes. A counting matrix of ecGenes detected in each treatment was
+constructed based on reads number for differential analysis. The count
+data exhibited a zero-inﬂated poisson distribution, as determined
+using the performance package (version 0.10.9) in R. Given this dis-
+tribution, the GMPR65 function from GUniFrac package (version1.8)
+was applied to normalize the counting matrix. Differential analysis of
+ecGenes was performed using EMDomics66 (version 2.24.0) following
+its instructions, considering ecGenes with a q-value below 0.05 as dif-
+ferentially enriched. Differentially enriched ecGenes present exclu-
+sively in both replicates of a single treatment were classiﬁed as
+exclusive ecGenes, while those with higher read numbers in one
+treatment compared to another were categorized as differential
+ecGenes. Visualizations of speciﬁc differential and exclusive ecGenes
+were generated using karyoploteR and DNAMAN (version10.2.108).
+Gene Ontology enrichment and REVIGO analysis
+GO enrichment analysis was performed for differentially enriched
+ecGenes and exclusive ecGenes through the web page supported by
+PANTHER67 (http://geneontology.org). To reduce highly redundant
+categories and make a more accurate interpretation, both p-values
+from the GO enrichment analysis, together with the IDs of GO cate-
+gories, were used for REVIGO68 summary through the online program
+REVIGO (version 1.8.1) (http://revigo.irb.hr). The ﬁltering settings were
+adjusted to “Medium (pin=0.7)” as recommended68. The resulting lists
+from REVIGO were visualized as dot plots using ggplot2.
+RNA-seq analysis
+Rice shoot tissue from all treatments, with three biological replicates
+each, was used to isolate total RNA for RNA-seq. Plants for tissue har-
+vesting were selected randomly. Fastp (version0.23.2) was utilized for
+trimming adapters and ﬁltering low-quality reads to generate clean
+data.Pseudo-alignments wereperformed using Kallisto (version0.50.1)
+quantiﬁcation. The parameters used for Kallisto were as follows: kal-
+listo quant -i index -o output -b 150 -t 4. After performing the function
+of “abundance estimates to matrix” from the Trinity RNA-seq (ver-
+sion2.15.1) assembly software package with the parameters as --est_-
+method
+kallisto
+--gene_trans_map
+none
+--out_preﬁx
+output
+--name_sample_by_basedir, the gene expression matrix has been cre-
+ated from kallisto abundance ﬁles and rounding adjusted for the dif-
+ferential statistical analysis through default setting of DESeq2
+(version1.34.0). All visualizations were done with R packages, including
+ggplot2 and pheatmap (version1.0.12).
+Transposable elements and repeat units analysis
+The rice TEs database was annotated using TransposonUltimate69 and
+downloaded from the O_SATIVA_JAP folder named Annotation on the
+web
+page
+(https://cellgeni.cog.sanger.ac.uk/browser.html?shared=
+transposonultimate/).
+TransposonUltimate,
+a
+newer
+and
+well-
+developed tool for TE detection and classiﬁcation in rice, provides
+more comprehensive information on the classiﬁcation. The overlap
+analysis between TEs and eccDNAs was done by bedtools. eccDNAs
+that overlapped with TEs were named as ecTEs. Based on the classiﬁ-
+cation information from TransposonUltimate69, ecTEs were sorted into
+DNA transposons and Retrotransposons. Then, the detailed cate-
+gories, for instance, Zator, hAT, and Tc1-Mariner from DNA transposon,
+as well as Gypsy and Copia from Long Terminal Repeat (LRT) retro-
+transposon, were described and visualized for each treatment through
+ggplot2.
+To gain more information on the unique family of full-length
+repeat units that are associated with rice eccDNAs, the overlap
+between the repeat unit database (downloaded from RAP-DB70 https://
+rapdb.dna.affrc.go.jp/download/irgsp1.html) and eccDNAs was done
+with bedtools. Unique eccDNAs that fully cover the repeat units were
+named full-length ecRepeatUnits. Besides LTRs, DNA transposon
+families, for instance, Stowaway and Kiddo, were taken to the Sankey
+diagram using the sankeyNetwork function from the networkD3
+package (version0.4) in R. The visualizations of speciﬁc full-length
+ecRepeatUnits were plotted through karyoploteR.
+Multiple-fragment eccDNA characterization
+eccDNA_RCA_Nanopore11
+(https://github.com/icebert/eccDNA_RCA_
+nanopore) was utilized to identify multiple-fragment eccDNAs (MF-
+eccDNAs) using rice chromosomal genome as a reference. After
+applying the ﬁlters for the parameters “Nfullpass” and “Nfragment,”
+both set to 1, the resulting eccDNAs were classiﬁed as MF-eccDNAs. By
+continuing the overlap with the gene reference ﬁle through bedtools,
+MF-eccDNAs were further grouped based on the detected core genes
+to count read numbers and reduce redundancy. The chromosomal
+distribution and visualizations on unique MF-eccDNAs were plotted
+through karyoploteR and DNAMAN. The statistical analysis of MF-
+eccDNAs was represented through the use of ggplot2.
+Inverse PCR validation
+Genomic DNA was extracted from rice shoot tissue using the CTAB
+method. After digestion with ATP-dependent PlasmidSafe DNase
+(Lucigen, Cat. No. E3110K) for 128 h, rRCA was performed and puriﬁed
+with Genomic DNA Clean & ConcentratorTM-10 kit (ZYMO RESEARCH,
+Cat. No. D4011). gDNA, pure eccDNA products following PlasmidSafe
+DNase digestion, and the rRCA products were used as the templates
+for inverse PCR validations. Inverse primers were designed and blasted
+using NCBI’s online tool: https://blast.ncbi.nlm.nih.gov/Blast.cgi. Both
+2x Phanta Max Master Mix (Vazyme, Cat. No. P515-01) and Taq DNA
+Polymerase with ThermoPol® Buffer (New England Biolabs, Cat. No.
+M0267S) were utilized in PCR validation following their ofﬁcial
+recommendations. PCR products were checked through agarose gel
+electrophoresis ﬁrst and then puriﬁed using E.Z.N.A.® Gel Extraction
+Kit (Omega BIO-TEK, Cat. No. D2500-01) for further validations of
+sequences from SANGERseq, KBseq based on the Illumina platform, or
+the Whole Plasmid Sequencing based on the ONT. The visualizations of
+speciﬁc sequencing fragments were plotted through karyoploteR and
+DNAMAN.
+ATAC-seq and eccDNA validation
+ATAC-seq was conducted on two biological replicates of rice samples
+subjected to three different conditions: 7-day control samples
+(Ctrl_D7), 7-day low nitrogen treatment (LN_D7), and 7-day low phos-
+phorus treatments (LP_D7), to further validate the presence of eccD-
+NAs in rice. Plants for tissue harvesting were selected randomly. Nuclei
+Isolation Buffer (NIB), PBS with BSA, and PBSBR (PBS with BSA and
+RNAse inhibitor), and 60% Percoll solution were prepared then pre-
+cooled for nuclei isolation. ~0.2 g of rice shoot tissue was chopped in
+2 mL of NIB and ﬁltered through a 40 µm cell strainer. The nuclear
+suspension was centrifuged at 4 °C, 2000 g, for 15 min. The nuclei
+pellet was washed with PBS, centrifuged again, and then washed with
+60% Percoll solution. After washing with Percoll, the suspension was
+centrifuged at 4 °C, 1000 g for 10 min. The nuclei pellet was washed
+twice with PBSBR and resuspended in 200 µL of PBSBR. The nuclear
+suspension was quantiﬁed, and 10^6 nuclei were used for subsequent
+Tn5 transposase digestion. Following the manufacturer’s instructions
+for the TruePrep® DNA Library Prep Kit V2 for Illumina (Vazyme, Cat.
+No. TD501), the nuclei were digested with Tn5 transposase. The
+resulting products were puriﬁed, followed by PCR to add adapters.
+Fragments were size-selected between 250 bp and 1000 bp using
+magnetic beads. The quality-controlled ATAC-seq libraries were then
+prepared for sequencing on the Illumina Novaseq6000 platform.
+ATAC-seq raw data were adapter-trimmed, and low-quality reads were
+ﬁltered through fastp (version0.23.2), followed by quality control with
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+15
+FastQC (version0.11.5). FastQC results on raw data and clean data were
+obtained in Supplementary Data 15. Clean data were further analyzed
+using the short-read pipeline from ecc_ﬁnder45 with chromosomal
+genome as a reference for detecting high-density regions of eccDNAs
+in rice.
+Statistics and reproducibility
+Each section of the Methods provides details on the study design,
+sample size, and statistical analyses of the data. For classic ATACseq, all
+procedures were done by two graduate students who were not aware
+of the expected results concerning eccDNAs (M.C., L.G., co-authors),
+from hydroponic planting to library preparation. All sequencing was
+done by the scientiﬁc-technical team, who knew nothing related to
+eccDNA analysis. Other experiments have no requirements for blind-
+ing. No data were excluded from the analysis.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The raw sequencing data generated in this study have been deposited
+at the National Center for Biotechnology Information (NCBI) under
+Bioproject accession-ID: PRJNA1136237. Source data are provided with
+this paper.
+References
+1.
+Cao, X. et al. Extrachromosomal circular DNA: category, biogenesis,
+recognition, and functions. Front. Vet. Sci. 8, 693641 (2021).
+2.
+Hotta, Y. & Bassel, A. Molecular size and circularity of DNA in cells of
+mammals and higher plants. Proc. Natl. Acad. Sci. USA 53,
+356–362 (1965).
+3.
+Paulsen, T., Kumar, P., Koseoglu, M. M. & Dutta, A. Discoveries of
+extrachromosomal circles of DNA in normal and tumor cells. Trends
+Genet.: TIG 34, 270–278 (2018).
+4.
+Wahl, G. M. The importance of circular DNA in mammalian gene
+ampliﬁcation. Cancer Res. 49, 1333–1340 (1989).
+5.
+Noer, J. B., Hørsdal, O. K., Xiang, X., Luo, Y. & Regenberg, B.
+Extrachromosomal circular DNA in cancer: history, current knowl-
+edge, and methods. Trends Genet.: TIG 38, 766–781 (2022).
+6.
+Møller, H. D., Parsons, L., Jørgensen, T. S., Botstein, D. & Regenberg,
+B. Extrachromosomal circular DNA is common in yeast. Proc. Natl.
+Acad. Sci. USA 112, E3114–E3122 (2015).
+7.
+Peng, H., Mirouze, M. & Bucher, E. Extrachromosomal circular DNA:
+a neglected nucleic acid molecule in plants. Curr. Opin. plant Biol.
+69, 102263 (2022).
+8.
+Wu, S. et al. Circular ecDNA promotes accessible chromatin and
+high oncogene expression. Nature 575, 699–703 (2019).
+9.
+Morton, A. R. et al. Functional enhancers shape extrachromosomal
+oncogene ampliﬁcations. Cell 179, 1330–1341.e13 (2019).
+10.
+Paulsen, T., Shibata, Y., Kumar, P., Dillon, L. & Dutta, A. Small
+extrachromosomal circular DNAs, microDNA, produce short reg-
+ulatory RNAs that suppress gene expression independent of
+canonical promoters. Nucleic Acids Res. 47, 4586–4596 (2019).
+11.
+Wang, Y. et al. eccDNAs are apoptotic products with high innate
+immunostimulatory activity. Nature 599, 308–314 (2021).
+12.
+Hull, R. M. et al. Transcription-induced formation of extra-
+chromosomal DNA during yeast ageing. PLoS Biol. 17,
+e3000471 (2019).
+13.
+Gresham, D. et al. Adaptation to diverse nitrogen-limited environ-
+ments by deletion or extrachromosomal element formation of the
+GAP1 locus. Proc. Natl. Acad. Sci. USA 107, 18551–18556 (2010).
+14.
+Lanciano, S. et al. Sequencing the extrachromosomal circular
+mobilome reveals retrotransposon activity in plants. PLoS Genet.
+13, e1006630 (2017).
+15.
+Wang, K. et al. Deciphering extrachromosomal circular DNA in
+Arabidopsis. Computational Struct. Biotechnol. J. 19,
+1176–1183 (2021).
+16.
+Huang, Y. et al. The formation and evolution of centromeric satellite
+repeats in Saccharum species. Plant J.: Cell Mol. Biol. 106,
+616–629 (2021).
+17.
+Zhuang, J. et al. Dynamics of extrachromosomal circular DNA in
+rice. Nat. Commun. 15, 2413 (2024).
+18.
+Gaines, T. A. et al. Gene ampliﬁcation confers glyphosate resistance
+in Amaranthus palmeri. Proc. Natl. Acad. Sci. USA 107,
+1029–1034 (2010).
+19.
+Koo, D. H. et al. Extrachromosomal circular DNA-based ampliﬁca-
+tion and transmission of herbicide resistance in crop weed Amar-
+anthus palmeri. Proc. Natl. Acad. Sci. USA 115, 3332–3337 (2018).
+20. Molin, W. T., Patterson, E. L. & Saski, C. A. Homogeneity among
+glyphosate-resistant Amaranthus palmeri in geographically distant
+locations. PloS one 15, e0233813 (2020).
+21.
+Molin, W. T., Yaguchi, A., Blenner, M. & Saski, C. A. The EccDNA
+replicon: a heritable, extranuclear vehicle that enables gene
+ampliﬁcation and glyphosate resistance in Amaranthus palmeri.
+Plant cell 32, 2132–2140 (2020).
+22. Esposito, S. et al. LTR-TEs abundance, timing and mobility in Sola-
+num commersonii and S. tuberosum genomes following cold-stress
+conditions. Planta 250, 1781–1787 (2019).
+23. Zhang, P. et al. Extrachromosomal circular DNA and structural
+variants highlight genome instability in Arabidopsis epigenetic
+mutants. Nat. Commun. 14, 5236 (2023).
+24. Mehta, D., Cornet, L., Hirsch-Hoffmann, M., Zaidi, S. S. & Van-
+derschuren, H. Full-length sequencing of circular DNA viruses and
+extrachromosomal circular DNA using CIDER-Seq. Nat. Protoc. 15,
+1673–1689 (2020).
+25. Li, F. et al. FLED: a full-length eccDNA detector for long-reads
+sequencing data. Brief. Bioinforma. 24, bbad388 (2023).
+26. Wanchai, V. et al. CReSIL: accurate identiﬁcation of extra-
+chromosomal circular DNA from long-read sequences. Brief.
+Bioinforma. 23, bbac422 (2022).
+27.
+Zhang, P., Peng, H., Llauro, C., Bucher, E. & Mirouze, M. ecc_ﬁnder:
+a robust and accurate tool for detecting extrachromosomal cir-
+cular DNA from sequencing data. Front. Plant Sci. 12, 743742
+(2021).
+28. Michalovova, M., Vyskot, B. & Kejnovsky, E. Analysis of plastid and
+mitochondrial DNA insertions in the nucleus (NUPTs and NUMTs) of
+six plant species: size, relative age and chromosomal localization.
+Heredity 111, 314–320 (2013).
+29. Kim, S. K. et al. OsCO3, a CONSTANS-LIKE gene, controls ﬂowering
+by negatively regulating the expression of FT-like genes under SD
+conditions in rice. Planta 228, 355–365 (2008).
+30. Kim, S. L., Lee, S., Kim, H. J., Nam, H. G. & An, G. OsMADS51 is a
+short-day ﬂowering promoter that functions upstream of Ehd1,
+OsMADS14, and Hd3a. Plant Physiol. 145, 1484–1494 (2007).
+31.
+Liu, X. et al. The rice enhancer of zeste [E(z)] genes SDG711 and
+SDG718 are respectively involved in long day and short day sig-
+naling to mediate the accurate photoperiod control of ﬂowering
+time. Front. Plant Sci. 5, 591 (2014).
+32. Yan, Y. et al. Current understanding of extrachromosomal circular
+DNA in cancer pathogenesis and therapeutic resistance. J. Hematol.
+Oncol. 13, 124 (2020).
+33. Xu, G., Fan, X. & Miller, A. J. Plant nitrogen assimilation and use
+efﬁciency. Annu. Rev. Plant Biol. 63, 153–182 (2012).
+34. Li, B., Xin, W., Sun, S., Shen, Q. & Xu, G. Physiological and molecular
+responses of nitrogen-starvedrice plants to re-supply of different
+nitrogen sources. Plant Soil 287, 145–159 (2006).
+35. Xia, X. et al. Rice nitrate transporter OsNPF2.4 functions in low-
+afﬁnity acquisition and long-distance transport. J. Exp. Bot. 66,
+317–331 (2015).
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+16
+36. Chang, M. X. et al. OsPHT1;3 mediates uptake, translocation, and
+remobilization of phosphate under extremely low phosphate
+regimes. Plant Physiol. 179, 656–670 (2019).
+37. Secco, D. et al. Spatio-temporal transcript proﬁling of rice roots and
+shoots in response to phosphate starvation and recovery. Plant cell
+25, 4285–4304 (2013).
+38. Hur, Y. J. et al. A phosphate starvation-induced acid phosphatase
+from Oryza sativa: phosphate regulation and transgenic expression.
+Biotechnol. Lett. 29, 829–835 (2007).
+39. Feschotte, C., Swamy, L. & Wessler, S. R. Genome-wide analysis of
+mariner-like transposable elements in rice reveals complex rela-
+tionships with stowaway miniature inverted repeat transposable
+elements (MITEs). Genetics 163, 747–758 (2003).
+40. Feschotte, C., Osterlund, M. T., Peeler, R. & Wessler, S. R. DNA-
+binding speciﬁcity of rice mariner-like transposases and interac-
+tions with Stowaway MITEs. Nucleic Acids Res. 33,
+2153–2165 (2005).
+41.
+Yang, G., Dong, J., Chandrasekharan, M. B. & Hall, T. C. Kiddo, a new
+transposable element family closely associated with rice genes.
+Mol. Genet. genomics: MGG 266, 417–424 (2001).
+42. Wang, Y., Wang, M. & Zhang, Y. Puriﬁcation, full-length sequencing
+and genomic origin mapping of eccDNA. Nat. Protoc. 18,
+683–699 (2023).
+43. Gao, X. et al. Comparative analysis of methodologies for detecting
+extrachromosomal circular DNA. Nat. Commun. 15, 9208 (2024).
+44. Kumar, P. et al. ATAC-seq identiﬁes thousands of extra-
+chromosomal circular DNA in cancer and cell lines. Sci. Adv. 6,
+eaba2489 (2020).
+45. Kang, J., Dai, Y., Li, J., Fan, H. & Zhao, Z. Investigating cellular het-
+erogeneity at the single-cell level by the ﬂexible and mobile
+extrachromosomal circular DNA. Computational Struct. Biotechnol.
+J. 21, 1115–1121 (2023).
+46. Bureau, T. E. & Wessler, S. R. Stowaway: a new family of inverted
+repeat elements associated with the genes of both mono-
+cotyledonous and dicotyledonous plants. Plant cell 6,
+907–916 (1994).
+47. Yang, G. et al. A two-edged role for the transposable element Kiddo
+in the rice ubiquitin2 promoter. Plant cell 17, 1559–1568 (2005).
+48. Rubio Gomez, M. A. & Ibba, M. Aminoacyl-tRNA synthetases. RNA
+(N. Y., N. Y.) 26, 910–936 (2020).
+49. Pang, Y. L., Poruri, K. & Martinis, S. A. tRNA synthetase: tRNA ami-
+noacylation and beyond. Wiley Interdisciplinary Reviews. RNA 5,
+461–480 (2014).
+50. Li, X. et al. MicroRNA393 is involved in nitrogen-promoted rice til-
+lering through regulation of auxin signal transduction in axillary
+buds. Sci. Rep. 6, 32158 (2016).
+51.
+Lee, S. et al. Concurrent activation of OsAMT1;2 and OsGOGAT1 in
+rice leads to enhanced nitrogen use efﬁciency under nitrogen
+limitation. Plant J.: Cell Mol. Biol. 103, 7–20 (2020).
+52. Liu, X. et al. Identiﬁcation and functional assay of the interaction
+motifs in the partner protein OsNAR2.1 of the two-component sys-
+tem for high-afﬁnity nitrate transport. N. Phytologist 204,
+74–80 (2014).
+53. Yan, M. et al. Rice OsNAR2.1 interacts with OsNRT2.1, OsNRT2.2 and
+OsNRT2.3a nitrate transporters to provide uptake over high and low
+concentration ranges. Plant, Cell Environ. 34, 1360–1372 (2011).
+54. Huang, S. et al. Knockdown of the partner protein OsNAR2.1 for
+high-afﬁnity nitrate transport represses lateral root formation in a
+nitrate-dependent manner. Sci. Rep. 5, 18192 (2015).
+55. Song, M. et al. OsNAR2.1 interaction with OsNIT1 and OsNIT2
+functions in root-growth responses to nitrate and ammonium. Plant
+Physiol. 183, 289–303 (2020).
+56. Léran, S. et al. A uniﬁed nomenclature of NITRATE TRANSPORTER 1/
+PEPTIDE TRANSPORTER family members in plants. Trends Plant Sci.
+19, 5–9 (2014).
+57. Zhao, H., Ma, H., Yu, L., Wang, X. & Zhao, J. Genome-wide survey
+and expression analysis of amino acid transporter gene family in
+rice (Oryza sativa L.) PloS one 7, e49210 (2012).
+58. Lu, K. et al. Blocking amino acid transporter OsAAP3 improves grain
+yield by promoting outgrowth buds and increasing tiller number in
+rice. Plant Biotechnol. J. 16, 1710–1722 (2018).
+59. Lou, Y. et al. The highly charged region of plant beta-type phos-
+phatidylinositol 4-kinase is involved in membrane targeting and
+phospholipid binding. Plant Mol. Biol. 60, 729–746 (2006).
+60. Liu, J., Zhou, J. & Xing, D. Phosphatidylinositol 3-kinase plays a vital
+role in regulation of rice seed vigor via altering NADPH oxidase
+activity. PloS one 7, e33817 (2012).
+61.
+Day, P. Phosphatidylinositol 3-Kinase is a Positive Regulator Of
+Gibberellin Signaling. Ph.D. thesis (The Pennsylvania State
+University, 2008).
+62. Hung, K. & Kao, C. Phosphatidylinositol 3-phosphate is required for
+abscisic acid-induced hydrogen peroxide production in rice leaves.
+Plant Growth Regul. 45, 95–101 (2005).
+63. Li, R. et al. Functional analysis of phosphate transporter OsPHT4
+family members in rice. Rice Sci. 27, 493–503 (2020).
+64. Healey, A., Furtado, A., Cooper, T. & Henry, R. J. Protocol: a simple
+method for extracting next-generation sequencing quality genomic
+DNA from recalcitrant plant species. Plant Methods 10, 21 (2014).
+65. Chen, L. et al. GMPR: A robust normalization method for zero-
+inﬂated count data with application to microbiome sequencing
+data. PeerJ 6, e4600 (2018).
+66. Nabavi, S., Schmolze, D., Maitituoheti, M., Malladi, S. & Beck, A. H.
+EMDomics: a robust and powerful method for the identiﬁcation of
+genes differentially expressed between heterogeneous classes.
+Bioinforma. (Oxf., Engl.) 32, 533–541 (2016).
+67. Mi, H., Muruganujan, A., Ebert, D., Huang, X. & Thomas, P. D. PAN-
+THER version 14: more genomes, a new PANTHER GO-slim and
+improvements in enrichment analysis tools. Nucleic Acids Res. 47,
+D419–D426 (2019).
+68. Supek, F., Bošnjak, M., Škunca, N. & Šmuc, T. REVIGO summarizes
+and visualizes long lists of gene ontology terms. PloS one 6,
+e21800 (2011).
+69. Riehl, K., Riccio, C., Miska, E. A. & Hemberg, M. TransposonUltimate:
+software for transposon classiﬁcation, annotation and detection.
+Nucleic Acids Res. 50, e64 (2022).
+70. Kawahara, Y. et al. Improvement of the Oryza sativa Nipponbare
+reference genome using next generation sequence and optical
+map data. Rice (N. Y., N. Y.) 6, 4 (2013).
+Acknowledgements
+This study was partially supported by the National Key Research and
+Development Program of China (2021YFF1000400), Jiangsu Seed
+Industry Revitalization Project (JBGS [2021] 011) to G.X., and State of
+Texas Governor’s University Research Initiative (GURI)/ Texas Tech Uni-
+versity (grant 05-2018) to L.H.-E. We thank the technical support from
+the high-performance computing platform of Bioinformatics Center,
+Nanjing Agricultural University. We thank Zhitao Zhu (Bioinformatics
+Center, Nanjing Agricultural University) for his outstanding assistance in
+computing platform testing. We thank Shichao Wang member of the
+National Key Laboratory of Crop Genetics & Germplasm Enhancement
+and Utilization, Nanjing Agricultural University, and Gerardo Alejo-
+Jacuinde, Francisco Pérez-Zavala, Gabriela Cabrales-Orona, Benjamin
+Pérez-Sánchez, and Valeria Flores-Tinoco, members of the Institute of
+Genomics for Crop Abiotic Stress Tolerance, Texas Tech University, for
+their invaluable advice on this research.
+Author contributions
+Experimental design: H.N., L.Y.-V., G.X., and L.H.-E.; eccDNAs extraction,
+detection, and validation: H.N., L.Y.-V., and M.G.; Nuclear extraction and
+ATAC-seq: M.C., L.G., L.Y.-V., and M.G.; data analysis: H.N., L.Y.-V., D.L.-
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+17
+A., G.X., and L.H.-E.; manuscript writing and revision: H.N., L.Y.-V., D.L.-
+A., G.X., and L.H.-E. All authors read and approved the manuscript.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-025-59572-x.
+Correspondence and requests for materials should be addressed to
+Guohua Xu or Luis Rafael Herrera-Estrella.
+Peer review information Nature Communications thanks Marie Mirouze,
+Tingting Lu, Chuang Guo and the other, anonymous, reviewers for their
+contribution to the peer review of this work. A peer review ﬁle is avail-
+able.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jur-
+isdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as
+long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate if
+changes were made. The images or other third party material in this
+article are included in the article's Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article's Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit http://creativecommons.org/
+licenses/by/4.0/.
+© The Author(s) 2025
+Article
+https://doi.org/10.1038/s41467-025-59572-x
+Nature Communications|   (2025) 16:4150 
+18

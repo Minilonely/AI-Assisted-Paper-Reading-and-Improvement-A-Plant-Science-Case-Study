@@ -1,0 +1,1723 @@
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Paternal DNA methylation is remodeled to
+maternal levels in rice zygote
+Qian Liu
+1,3, Xuan Ma
+1,3, Xue Li
+1, Xinran Zhang
+1, Shaoli Zhou1,
+Lizhong Xiong
+1, Yu Zhao
+1
+& Dao-Xiu Zhou
+1,2
+Epigenetic reprogramming occurs during reproduction to reset the genome
+for early development. In ﬂowering plants, mechanistic details of parental
+methylation remodeling in zygote remain elusive. Here we analyze allele-
+speciﬁc DNA methylation in rice hybrid zygotes and during early embryo
+development and show that paternal DNA methylation is predominantly
+remodeled to match maternal allelic levels upon fertilization, which persists
+after the ﬁrst zygotic division. The DNA methylation remodeling pattern
+supports the predominantly maternal-biased gene expression during zygotic
+genome activation (ZGA) in rice. However, parental allelic-speciﬁc methyla-
+tions are reestablished at the globular embryo stage and associate with allelic-
+speciﬁc histone modiﬁcation patterns in hybrids. These results reveal that
+paternal DNA methylation is remodeled to match the maternal pattern during
+zygotic genome reprogramming and suggest existence of a chromatin mem-
+ory allowing parental allelic-speciﬁc methylation to be maintained in the
+hybrid.
+The zygotic transition, from a fertilized egg to an embryo, is central to
+animal and plant reproduction. In animals, embryo development
+depends on maternally provided factors until zygotic genome activa-
+tion (ZGA) that takes place after one to several cell divisions depending
+on the species1. In ﬂowering plants, ZGA is rapidly initiated and occurs
+before the ﬁrst zygotic division2–5. Studies in plants have found a large
+number of de novo expressed genes that are required for zygotic
+division6–10. Parent-of-origin contributions to plant early embryogen-
+esis have been studied at genetic and transcriptomic levels10. However,
+parental contribution to the zygotic transcriptome in plants is under
+debate5,11. Studies in Arabidopsis revealed that maternal transcripts
+dominate the transcriptomes of embryos at the 2–4 cell and globular
+stages12,13, whereas other results indicated that maternal and paternal
+genomes contribute equally to the transcriptome of early embryos,
+even at the 1–2 cell stage or elongated zygotes6,7,14. However, a reana-
+lysis of the published data6,7 showed that, on a gene-by-gene basis, the
+Arabidopsis hybrid (Col/Ler) zygotes do not show equal parental
+transcriptome contributions; thousands of genes in hybrid zygotes are
+represented by transcripts from either the maternal or paternal allele,
+but not both13. There is also genetic evidence that maternal alleles of
+most embryo genes make a more important contribution functional to
+early embryogenesis than paternal alleles, and that hybridization itself
+can affect parental genome contributions to early embryogenesis13,15.
+In rice, analysis of allele-speciﬁc transcriptome in the zygote revealed
+that transcription of the zygotic genome is mainly from the maternal
+alleles, which results in a maternally dominated transcriptome9. ZGA is
+a gradual process that relies on large-scale chromatin reprogramming
+leading to an increasing number of zygotically expressed genes1, which
+may involve crosstalk between the parental epigenomes to control
+zygote and early development.
+In mammals, it is generally assumed that two distinct phases of
+epigenetic reprogramming serve to prevent inheritance of ancestrally
+acquired epigenetic signatures. This reprogramming process com-
+prises the erasure of DNA methylation marks from the previous gen-
+eration followed by a re-establishment of DNA methylation16. Unlike in
+mammals, plant DNA methylation is found to be only partially
+Received: 5 June 2023
+Accepted: 9 October 2023
+Check for updates
+1National Key Laboratory of Crop Genetic Improvement, Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070, China. 2Institute of
+Plant Science Paris-Saclay (IPS2), CNRS, INRAE, University Paris-Saclay, 91405 Orsay, France. 3These authors contributed equally: Qian Liu, Xuan Ma.
+e-mail: zhaoyu@mail.hzau.edu.cn; dao-xiu.zhou@universite-paris-saclay.fr
+Nature Communications|   (2023) 14:6571 
+1
+1234567890():,;
+1234567890():,;
+
+remodeled or reconﬁgured in the gametes and the unicellular
+zygote17–20. The partial epigenetic reprogramming of DNA methylation
+may contribute to stable epigenetic inheritance relatively frequently
+observed in plants16. In the meantime, the DNA methylation remodel-
+ing is also essential for plant reproduction, as perturbation of DNA
+methylation by mutation of DNA demethylase genes affects function
+of the gametes and impairs the development of zygote and embryo as
+well as endosperm in rice20–22. In plants, knowledge on epigenetic basis
+and dynamics of the parental contributions during fertilization and
+early embryogenesis is limited, despite its importance in under-
+standing epigenetic inheritance and the effects of parental genome
+interactions in the context of non-self pollination in plants.
+In this work, we show that in rice hybrid zygotes paternal DNA
+methylation is remodeled to match the maternal levels, consistent with
+the predominant maternal transcripts in the zygote transcriptome.
+Interestingly, the parental allelic or sequence-speciﬁc methylations are
+reestablished at the globular stage of the hybrid embryos and main-
+tained during development. These results reveal a maternal pattern of
+zygotic epigenome reprogramming in plant and highlight genetic
+control of parental allelic-speciﬁc methylation reestablishment and
+maintenance in hybrid.
+Results
+Remodeling of the rice gamete methylomes in the zygote upon
+fertilization
+To investigate the parental epigenome dynamics in the zygote, we ﬁrst
+analyzed the egg, sperm and zygote (at 6.5 h after pollination, HAP,
+after the gamete nuclear fusion9) DNA methylation patterns of elite
+hybrid rice “SY63” parental lines (MH63 and ZS97), using a bisulﬁte
+sequencing (BS-seq) protocol developed for small numbers of
+cells20,23,24. DNA methylomes data were obtained from 25 eggs or
+zygotes and 150 sperm cells, two biological replicates were performed
+with a sequencing depth of about 24.7–75.4 × genome coverage per
+replicate (Supplementary Table 1). Principal component analysis
+revealed a high reproducibility of the replicates and a clear difference
+between the two parental lines (Supplementary Fig. 1a). Boxplots
+indicated that sperm cells showed globally lower CHG methylation
+(mCHG) than egg cells in TEs (Supplementary Fig. 2a). Unlike in Ara-
+bidopsis sperm where CHH methylation (mCHH) is lost17, the rice
+sperm mCHH was higher than the egg level (Supplementary Fig. 1b, c;
+Supplementary Fig. 2a), which may be due to a different landscape and
+higher levels of mCHH in the rice genome25,26. In the zygote mCG and
+mCHH levels were lower than in the sperm, while the mCHG was at the
+intermediate levels of the egg and sperm cells (Supplementary Fig. 2a).
+Density plots revealed lower mCG in the zygote relative to sperm and
+egg, and lower mCHH but higher mCHG in the zygote versus sperm
+(Supplementary Fig. 2b). The analysis conﬁrmed that the parental DNA
+methylation was rapidly remodeled upon fertilization in rice20, and
+suggested a predominant remodeling of the male methylome in the
+zygote. Scanning differentially methylated regions (DMRs, within 50-
+bp windows with the cutoff of methylation difference at CG > 0.5,
+CHG > 0.3, and CHH > 0.1, P < 0.05) between the gametes and zygotes
+revealed that about a third or more of the DMRs concerned non-
+transposable element (non-TE) regions (Supplementary Fig. 2c).
+Comparisons between MH63 egg and ZS97 sperm or between ZS97
+egg and MH63 sperm, as used in the reciprocal crosses, revealed
+higher DNA methylation variations than between egg and sperm within
+the inbred lines (Supplementary Fig. 1c, d).
+A number of given loci tend to be remodeled in the zygote
+Next, we analyzed the methylomes of the reciprocal hybrid zygotes (at
+6.5 HAP) and globular embryos (GE, at 72 HAP) of SY63 (ZS97 as
+female, MH63 as male, hereafter referred to as ZM) and MZ (MH63 as
+female, ZS97 as male) (Supplementary Fig. 1a; Supplementary Table 1).
+In the hybrid zygotes, the methylation levels appeared higher than in
+the male and female gametes, particularly at genic CG and CHG sites
+(Fig. 1a, b), which was conﬁrmed by density plots (Fig. 1c) and/or DMR
+scanning (Fig. 1d) and was consistent with previous observations of
+enhanced DNA methylation in hybrid vegetative tissues27,28. Although
+such reinforcement was not observed in the inbred zygotes (Supple-
+mentary Fig. 2a), substantial portions (about 30-66%) of CG and CHG
+hyper DMRs of the inbred zygote versus sperm (Z – S) or egg (Z – E)
+(Supplementary Fig. 2c) overlapped with those found in the reciprocal
+hybrid zygotes (Supplementary Fig. 3a, b), suggesting that DNA
+methylation at a number of speciﬁc loci (Supplementary Fig. 3c, d)
+tended to be reinforced upon fertilization. Genes with diverse func-
+tions were associated the hyper DMRs in the hybrid and inbred zygotes
+versus sperm (Supplementary Fig. 3c-f; Supplementary Data 1). Most of
+the genes were lowly expressed or repressed in both sperm and
+zygotes, while a number of genes were expressed in sperm but
+repressed in the zygotes (Supplementary Data 1, labeled in red).
+Density plots revealed a clear bimodal distribution pattern of CHH
+DMR between zygote and sperm (Z – S) or between zygote and egg (Z –
+E) (Fig. 1c), indicating a fraction of loci showed clearly increased
+(hyper) or decreased (hypo) methylation at CHH sites in the zygote
+genome. Further analysis indicated that the hyper methylated CHH
+sites were enriched in genic regions whereas the hypo-methylated sites
+were mainly located in TE regions (Supplementary Fig. 4a). Genes with
+the CHH DMRs were mainly enriched in RNA silencing, defense and
+developmental pathways (Supplementary Fig. 4b). In the hybrid
+globular embryos (GE), genic methylation levels were maintained or
+even augmented compared to the zygote levels, while TE methylation
+(mainly mCG and mCHG) was lower than in the zygote but close to the
+gametes or seedling levels (Fig. 1a, b)29, indicating that DNA methyla-
+tion continued to be remodeled during early embryogenesis.
+Male genome methylation is remodeled to match the female
+levels in the zygote
+To follow up the egg versus sperm (E – S) DMRs in the zygote, we
+analyzed their methylation levels in both inbred and hybrid zygotes. In
+the hybrid zygotes the overall methylation levels of the CG and CHG
+DMRs between egg and sperm were close to the egg levels, while those
+of the CHH DMRs paralleled the lower parental levels (Fig. 2a, b).
+Similar proﬁles were observed in the inbred zygotes (Supplementary
+Fig. 5). To conﬁrm the observation, we separated the parental allele-
+speciﬁc reads from the hybrid zygote BS-seq data by using the
+1,351,242 single nucleotide polymorphisms (SNPs) between MH63 and
+ZS97 genomes30. The allele-speciﬁc methylation reads in the hybrid
+zygotes were about 10.6–14.1% of the total reads, similar to those
+observed in DNA methylomes of hybrid rice vegetative tissues29,31. In
+the hybrid zygotes, the methylation levels of both the maternal and
+paternal alleles of the E – S CG and CHG DMRs (both hypo and hyper)
+were close to the egg but distinct from the sperm levels (Fig. 2a, b, d, e).
+To further conﬁrm the results, we crossed the ZH11 variety with MH63
+(ZH11 as female, MH63 as male, hereafter referred to as ZHM) and
+obtained methylation data from 2-cell embryos (harvested at 12 HAP)
+(Supplementary Table 1). Analysis of parental allele-speciﬁc methyla-
+tion in the 2-cell embryos by using the SNPs between the MH63 and
+ZH11 genomes32, obtained a similar result (Fig. 2c). To distinguish
+between paternal methylation changing to maternal levels from
+reverting to vegetative levels in the hybrid zygotes, we analyzed the
+methylation levels of the E – S DMRs in sperm, egg, zygote, shoot and
+panicles of the paternal lines used to produce the three hybrids (ZM,
+MZ and ZHM). We observed that the methylation levels of the DMRs in
+sperm were similar to shoot and panicle of the 3 paternal lines (Sup-
+plementary Fig. 6a–c). DNA methylations in egg and sperm of inbred
+lines are differentially remodeled (Supplementary Fig. 1)20. These
+observations suggested that the paternal alleles of the E – S CG and
+CHG DMRs were remodeled to match the levels of the maternal alleles
+rather than to restore to the vegetative levels in the zygote. The data
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+2
+
+together indicated that the paternal allele-speciﬁc methylation is
+remodeled to the levels similar to the maternal alleles in the zygote,
+which persists till at least the 2-cell embryo stage.
+Parental allele-speciﬁc methylation was restored during
+embryogenesis and stably maintained in the hybrids
+To investigate whether the zygotic remodeling of paternal methy-
+lation was maintained during embryogenesis, we analyzed the
+methylation levels of the E – S DMRs in the GEs of the reciprocal
+crosses. In the GEs, methylations of the CG and CHG DMRs were at
+the intermediate levels of the gametes (Fig. 3). However, the levels of
+CHH DMRs remained to parallel the lower parental levels (Fig. 3),
+consistent with the observation of mCHH loss during embryogen-
+esis in Arabidopsis33. Transcript levels of genes involved in CHH
+methylation (e.g. AGO4, DCL3, DRM2, and Pol IV) were lower in the GE
+than in the zygote (Supplementary Fig. 7). However, the paternal
+d
+a
+b
+c
+mCG
+mCHG
+mCHH
+0
+2
+4
+6
+8
+MZ (Z) –ZS97 (S)
+Fractional difference
+0
+2
+4
+6
+ZM (Z) –MH63 (S)
+–1
+0
+1 –1
+0
+1 –1
+0
+1
+0
+2
+4
+6
+ZM (Z) –ZS97 (E)
+Density
+0
+3
+6
+9
+MZ (Z) –MH63 (E)
+Density
+Density
+Density
+TE
+TE-gene
+Gene
+Intergenic
+DMR numbers
+12541
+5599
+806
+327
+10594
+3329
+2661
+1316
+69162
+57449
+78159
+26208
+DMR numbers
+16658
+12413
+2988
+171
+31614
+5687
+9960
+2107
+39884
+130887
+47745
+78948
+Gene
+TE
+mCG
+mCHG
+mCHH
+0
+1.0
+0
+0.5
+0
+0.15
+0
+1.0
+0
+1.0
+0
+0.5
+S
+E
+Z GE Pa
+S
+E
+Z GE Pa
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+ns
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+mCG
+mCHG
+mCHH
+Gene
+TE
+0
+1.0
+0
+0.5
+0
+0.15
+0
+1.0
+0
+1.0
+0
+0.6
+S E Z GE SePa
+S E Z GE SePa
+****
+****
+****
+********
+****
+****
+****
+****
+****
+****
+****
+****
+********
+***
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+****
+Fig. 1 | Parental DNA methylation remodeling in the hybrid zygotes. Boxplots
+showing TE (number = 375,397) and gene (number = 39,407) CG, CHG, and CHH
+methylation levels in the hybrid ZM (a) zygote (Z), globular embryo (GE), seedling
+(Se), and panicle (Pa, ZM) compared with MH63 sperm (S) and ZS97 egg (E), and in
+the hybrid MZ (b) zygote (Z),globular embryo (GE), and panicle (Pa) compared with
+ZS97 sperm (S) and MH63 egg (E). Values of the methylation levels are averages
+from the two replicates (***P < 0.001, ****P < 0.0001, ns, not signiﬁcant, two-sided
+Wilcoxon rank-sum test). The horizontal line within the box represents the median,
+box limits represent the interquartile range (IQR), and whiskers represent 1.5 × IQR.
+c Density plot showing the frequency distribution of fractional methylation dif-
+ference between the reciprocal hybrid (ZM and MZ) zygotes (Z) and the respective
+sperm (S) and egg (E) cells from ZS97 or MH63. d DMR numbers in the hybrid (ZM
+and MZ) zygote (Z) versus egg (E) or sperm (S) from MH63 (MH) or ZS97 (ZS).
+Upper panel, MZ, lower panel, ZM. DMRs in gene body, intergenic, TE-gene and TE
+regions are denoted by red, blue, gray and white, respectively. Source data are
+provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+3
+
+allelic methylations of the CG and CHG DMRs were close to the
+sperm levels, whereas those of maternal alleles were close to the egg
+levels (Fig. 3), suggesting that the parental allelic or DNA sequence-
+speciﬁc methylation, which had been observed in seedling and
+panicle tissues of ZM and MZ29, and detected in the reciprocal
+hybrids between NIP and 9311 varieties (Supplementary Fig. 8), are
+reestablished at the GE stage (Fig. 3).
+Parental methylation difference was associated with distinct
+histone modiﬁcations
+To study whether the reestablishment of parental allelic-speciﬁc DNA
+methylation in the hybrid embryos was related to speciﬁc chromatin
+signatures,
+we
+analyzed
+histone
+modiﬁcation
+marks
+including
+H3K27ac, H3K4me3 and H3K9me2 in the E (ZS97) – S (MH63) DMRs
+using the ChIP-seq data obtained from MH63 and ZS97 seedling
+d
+ZS-E
+MH-S
+ZM-Z
+mat
+pat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+mat
+pat
+ZM-Z
+OsMH_01G0376900
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+Chr01:24213400-24213900
+OsMH_01G0571900
+Chr01:36422650-36422950
+OsMH_02G0307600
+Chr02:19787400-19787700
+OsMH_02G0153200
+Chr02:9518400-9518600
+OsMH_06G0322000
+Chr06:21070000-21070150
+OsMH_06G0112400
+Chr06:6537100-6537250
+mCG
+mCHG
+OsMH_09G0103900
+Chr09:6781250-6781700
+OsMH_08G0251900
+Chr08:17448700-17449050
+OsMH_10G0292500
+Chr10:19591150-19591500
+OsMH_11G0444200
+Chr11:33332650-33336000
+OsMH_07G0176500
+Chr07:10018850-10019100
+mCG
+mCHG
+OsMH_04G0499200
+Chr04:33530750-33531250
+ZS-E
+MH-S
+ZM-Z
+mat
+pat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+mat
+pat
+ZM-Z
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+b
+c
+a
+e
+MH-E
+ZS-S
+MZ-Z
+mat
+pat
+MZ-Z
+MH-E
+ZS-S
+MZ-Z
+mat
+pat
+MZ-Z
+OsMH_01G0524900
+Chr01:33465950-33466150
+OsMH_12G0245900
+Chr12:17082550-17082700
+OsMH_03G0247400
+Chr03:15655250-15655350
+OsMH_03G0609400
+Chr03:38768550-38768650
+OsMH_06G0008300
+Chr06:462550-462650
+mCG
+mCHG
+OsMH_09G0330200
+Chr09:21278600-21278700
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+OsMH_10G0203700
+Chr10:13565600-13566150
+OsMH_06G0340900
+Chr06:22181800-22182300
+OsMH_11G0222100
+Chr11:17127850-17128250
+OsMH_07G0159100
+Chr07:9095300-9095950
+OsMH_11G0439500
+Chr11:32977850-32978550
+mCG
+mCHG
+OsMH_01G0103800
+Chr01:6397150-6397700
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+MH-E
+ZS-S
+MZ-Z
+mat
+pat
+MZ-Z
+MH-E
+ZS-S
+MZ-Z
+mat
+pat
+MZ-Z
+mCHH
+mCHG
+mCG
+Methylation ratio
+1.0
+0.5
+0
+n = 5,487 
+1.0
+0.5
+0
+n = 3,319
+1.0
+0.5
+0
+n = 47,516 
+1.0
+0.5
+0
+n = 8,850
+1.0
+0.5
+0
+n = 19,101 
+1.0
+0.5
+0
+n = 6,063 
+mCHG
+Methylation ratio
+H
+H
+C
+m
+G
+C
+m
+1.0
+0.5
+0
+n = 10,236 
+1.0
+0.5
+0
+n = 41,761 
+1.0
+0.5
+0
+n = 16,246 
+1.0
+0.5
+0
+n = 7,019 
+1.0
+0.5
+0
+1.0
+0.5
+0
+n = 13,898 
+n = 98,271 
+Methylation ratio
+mCG
+1.0
+0.5
+0
+n = 16,789
+mCHG
+mCHH
+1.0
+0.5
+0
+n = 26,350 
+1.0
+0.5
+0
+n = 44,867 
+mCG
+mCHG
+mCHH
+1.0
+0.5
+0
+n = 28,425 
+1.0
+0.5
+0
+n = 12,549
+1.0
+0.5
+0
+n = 115,119
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+4
+
+tissues34. In the CG and CHG hyper DMRs, the active histone marks
+H3K27ac and H3K4me3 were absent from ZS97, but present at very
+high levels in MH63 alleles. By contrast, the H3K9me2 (a repressive
+mark that tightly associates with mCG and mCHG in plants) levels of
+the DMRs were high in ZS97, but absent from MH63 alleles (Fig. 4a, b;
+Supplementary Fig. 9a, b). In the hypo DMRs, opposite histone mod-
+iﬁcation proﬁles were observed (Fig. 4a, b; Supplementary Fig. 9a, b).
+Similar observations were made for the E (MH63) – S (ZS97) DMRs
+(Supplementary Fig. 10a, b). Thus, methylation differences between
+the male and female gametes appeared to associate with distinct his-
+tone marks in vegetative tissues of the respective parental lines. To
+study whether the association could be detected in the hybrid cells, we
+performed H3K4me3 ChIP-seq of the hybrid ZM seedling tissues, and
+analyzed the parental allele-speciﬁc H3K4me3 by using SNPs between
+MH63 and ZS97. The analysis revealed that, in E (ZS97) – S (MH63)
+hyper DMRs, H3K4me3 was depleted from the maternal (ZS97), but
+present at very high levels in the paternal (MH63) alleles. In the hypo
+DMRs, a reverse situation was observed (Fig. 4c; Supplementary
+Fig. 9c; Supplementary Fig. 10c, d). Analysis of chromatin modiﬁcation
+data of the reciprocal hybrids between NIP and 9311 varieties35,
+revealed a similar result (Supplementary Fig. 11a–c). Together, these
+data indicated that parental allelic-speciﬁc methylation associates with
+parental allelic-speciﬁc histone marks, which may be underlying the
+reestablishment of parental allelic-speciﬁc DNA methylations during
+early embryogenesis and maintenance during development.
+Parental DNA methylation remodeling mirrors parental con-
+tribution to zygotic gene expression
+To study whether the parental methylation remodeling pattern was
+associated with gene expression in the zygote, using RNA-seq we
+analyzed transcriptomes of sperm, egg, zygote (6.5 HAP) and GE (72
+HAP) of the reciprocal crosses between MH63 and ZS97 (Supple-
+mentary Table 2), with 3 biological replicates (r = 0.94 ~ 1.0) (Sup-
+plementary Fig. 12a). Principal component analysis indicated that the
+sperm transcriptomes were distal from those of egg, zygote, and GEs
+(Supplementary Fig. 12b). Comparison of the hybrid zygotes with the
+respective egg cells revealed more than 2000 up- and downregulated
+genes ( | log2 (Fold Change) | > 1, Q-value < 0.01) in the reciprocal
+hybrid zygotes, among which 601 genes were commonly up-
+regulated (Supplementary Fig. 12c, d). These genes are enriched in
+DNA replication, ethylene signaling, mitotic cell cycle, and calcium
+signaling (Supplementary Fig. 12d), and showed overlaps with pre-
+viously reported zygotic transcriptomes of different rice varieties
+(Supplementary Fig. 13a)9,20,36. These genes displayed higher tran-
+scription levels in zygote than egg in the different rice varieties and
+could be clustered based on their expression in egg or sperm cells
+(Supplementary Fig. 13b). Many were previously reported to associ-
+ate with ZGA, including WUSCHEL-related homeobox 5 (WOX5),
+MINICHROMOSOME MAINTENANCE 6 (MCM6), MCM7/10, CYCB2;2,
+Kip-related proteins 1 (KRP1), Rapid alkalinization factor 3 (RALF3),
+and Anaphase-Promoting Complex 10 (APC10)9,36–39. In addition, DNA
+replication such as POLA4, POLD1/4, OsRPA1/3 (Replication protein A)
+and 17 histone encoding genes were found in the rice hybrid zygotes
+(Supplementary Fig. 13b; Supplementary Data 2).
+To study the parental contribution to the zygotic gene expression,
+we analyzed parental SNP reads (2.66 to 6 × 106) from the reciprocal
+hybrid zygote transcriptomes and found that most of the reads were of
+maternal origin and about 1.5–4.1% of the reads were of paternal origin
+(Supplementary Fig. 14a). This was consistent with previous results
+that in rice ZGA occurs in the zygote, with unequal parental con-
+tribution where most genes are expressed primarily from the maternal
+genome9. However, egg-produced mRNAs might persist in the early
+zygote, as observed in Arabidopsis6,15. From the SNP reads, we identi-
+ﬁed 6245 expressed SNP genes (2221 maternal biased, 219 paternal
+biased) in the MZ zygote and 7116 expressed SNP genes (1666 maternal
+biased, 262 paternal biased) in the ZM zygote (Supplementary
+Fig. 14a). Among the SNP genes, 3765 overlapped in the reciprocal
+hybrids (Supplementary Fig. 14a), of which 1063 were maternal, 28
+genes were paternal (Fig. 5a). A number of genes were parental
+sequence-speciﬁc genes. The other genes are mostly enriched in
+maternal reads in either ZM or MZ zygote, as shown by the density
+plots (Fig. 5a). The analysis indicated that gene imprinting occurred in
+the rice zygote. Among the 28 paternal speciﬁcally expressed genes
+(PEGs) in the zygote, only one was found as endosperm-expressed
+PEGs in rice40, indicating a different gene imprinting program between
+zygote and endosperm in rice. Most of the 28 zygotic PEGs were
+already highly expressed in the sperm (Fig. 5b). Several genes such as
+GAMETE EXPRESSED PROTEIN1 (GEX1), RALF-like secreted peptide
+RALF3, and Arabinogalactan protein 7 (AGP7) were shown to function
+in
+male
+gametophyte
+development
+and
+during
+early
+embryogenesis13,41–43. Recent results showed that gex1 mutants condi-
+tion both maternal and paternal effects in early embryogenesis13,
+providing genetic evidence that paternal GEX1 transcripts have a
+function in early embryos. Nearly all (26/28) of the PEGs showed a low
+expression in the egg cells (Fig. 5b), nine of which showed hypo DNA
+methylation in the sperm cells or at the paternal alleles in the zygotes
+(Fig. 5c), suggesting that PEG might have escaped the zygotic remo-
+deling, as observed in mammals44. The maternal alleles of the PEGs
+could be repressed by other chromatin signatures, such as PRC2-
+H3K27me3 in Arabidopsis45. Most of the 1063 maternal-speciﬁcally
+expressed genes (MEGs) showed expression in the egg cells (Supple-
+mentary Fig. 14b), and displayed lower mCHH in egg than in sperm in
+the upstream region (Supplementary Fig. 14c, d). In the zygotes, the
+paternal alleles of the MEGs also showed higher mCHH than the
+maternal alleles (Supplementary Fig. 14e), suggesting that mCHH may
+be involved in the repression of paternal alleles that likely had also
+escaped the remodeling process in the zygote.
+Analysis of parental allelic-speciﬁc reads from the hybrid GE
+transcriptomes revealed similar numbers of genes with maternal and
+paternal allelic-speciﬁc expression in GE (Supplementary Fig. 15a, b),
+indicating an increased paternal contribution to gene expression in GE,
+as observation in Arabidopsis12,13,15, which was consistent with the
+reestablishment of the parental allelic-speciﬁc DNA methylome in GE.
+It is shown that increased paternal allele contributions from embryo
+genes by the globular stage have functional signiﬁcance in Arabidopsis
+embryogenesis13,15. Analysis of monoallelic gene expression in the
+reciprocal hybrid GEs identiﬁed 102 PEGs and 350 MEGs (Supple-
+mentary Fig. 15c), suggesting that gene imprinting persisted till the
+Fig. 2 | Parental allele-speciﬁc methylation in the hybrid zygotes. Boxplots
+showing maternal (mat) and paternal (pat) allelic DNA methylation levels of the E –
+S DMRs in the hybrid zygote of ZM (a) and MZ (b) compared with the methylation
+levels of the DMRs in the zygotes (ZM-Z, or MZ-Z) and the respective parental egg
+(E) and sperm (S) cells from MH63 (MH) or ZS97 (ZS). Upper panel, hyper E – S
+DMRs; lower panel, E – S hypo DMRs. N denotes the numbers of E – S DMRs. n = 2
+biologically independent samples for each cell type examined.c Maternal (mat) and
+paternal (pat) allele methylation levels of the E – S DMRs between ZH11 egg (ZH-E)
+and MH63 sperm (MH-S) in 2-cell embryos of the ZH11 × MH63 hybrid, compared
+with the levels of the DMRs in sperm (MH-S), egg (ZH-E) and the 2-cell embryos (2-
+cell emb). Left panel, hyper E – S DMRs; right panel, E – S hypo DMRs. n = 2
+biologically independent samples for each cell type examined. Genome browser
+screenshots of parental allelic CG and CHG methylation levels in ZM (d) and MZ (e)
+zygotes compared with the levels in egg, sperm and zygote. CG and CHG methy-
+lation are denoted by blue and red, respectively. Upper panel, egg <sperm
+methylation, lower panel, egg > sperm. Gray bars under the track represent the
+presence of covered (≥3 reads) cytosine sites in each methylation context. The
+horizontal line within the box represents the median, box limits represent the
+interquartile range (IQR), and whiskers represent 1.5 × IQR. Source data are pro-
+vided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+5
+
+a
+b
+5437
+5487
+5487
+2009
+1207
+4790
+1374
+920
+3237
+3319
+3319
+995
+587
+2624
+559
+415
+46998
+47516
+47516
+14332
+10864
+39454
+11155
+10092
+mCHG
+mCHH
+mCG
+Egg  (MH) < Sperm  (ZS) 
+MZ-GE
+ZS-Sperm
+MH-Egg
+mat
+pat
+MZ-Pa
+mat
+pat
+MZ-Pa
+MZ-GE
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+8704
+8850
+8850
+2801
+2742
+7864
+1939
+1936
+5803
+6063
+6063
+1706
+1415
+4726
+1003
+899
+18880
+19101
+19101
+4435
+3333
+14590
+3628
+3233
+Egg  (MH) > Sperm  (ZS) 
+MZ-GE
+ZS-Sperm
+MH-Egg
+mat
+pat
+MZ-Pa
+mat
+pat
+MZ-Pa
+MZ-GE
+mCHG
+mCHH
+mCG
+11456
+3928
+4878
+2259
+2336
+11368
+2993
+2407
+13450
+13898
+13898
+4544
+1749
+2149
+742
+730
+4901
+1040
+992
+6508
+7019
+7019
+80515
+21116
+23007
+16397
+18363
+79055
+15713
+17509
+97128
+98271
+98271
+Egg  (ZS) < Sperm  (MH) 
+ZM-GE
+MH-Sperm
+ZS-Egg
+ZM-Pa
+ZM-Se
+mat
+pat
+ZM-Pa
+mat
+pat
+ZM-Se
+mat
+pat
+ZM-GE
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+1.0
+0.8
+0.6
+0.4
+0.2
+9004
+3856
+3278
+1558
+2358
+9149
+1740
+2984
+10138
+10236
+10236
+11635
+3959
+3770
+1300
+1867
+12423
+1927
+2442
+15766
+16246
+16246
+34390
+12352
+12856
+10012
+11820
+32740
+9392
+10677
+40780
+41761
+41761
+Egg  (ZS) > Sperm  (MH) 
+ZM-GE
+MH-Sperm
+ZS-Egg
+ZM-Pa
+ZM-Se
+mat
+pat
+ZM-GE
+mat
+pat
+ZM-Se
+mat
+pat
+ZM-Pa
+CG methylation level
+CHG methylation level
+CHH methylation level
+CG methylation level
+CHG methylation level
+CHH methylation level
+Fig. 3 | Parental allele-speciﬁc methylation levels in hybrid globular embryo,
+seedling and panicle. Violin-plots showing the paternal (pat) and maternal (mat)
+methylation levels of the DMRs in ZM (a) and/or MZ (b) globular embryos (GE),
+panicle (Pa) or seedling (Se) in comparison with the respective egg or sperm levels
+of the parental lines ZS97 (ZS) and MH63 (MH). Figures are the DMR numbers used
+for the analysis. The horizontal line within the box represents the median, box
+limits represent the interquartile range (IQR), and whiskers represent 1.5 × IQR.
+Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+6
+
+globular embryo stage, which was, however, not detected in the rice
+mature embryos46. The GE imprinted genes were different from those
+detected in the zygote, except 10% of the zygotic MEGs were remained
+in GE. Interesting, 36 zygotic MEGs became PEG in GE (Supplementary
+Fig. 15d).
+Discussion
+Epigenetic reprograming is essential for gametogenesis and zygotic
+development. Sperm cell chromatin is highly condensed but becomes
+loose after fusion with the egg nucleus allowing transcription of the
+paternal genome to initiate in the zygote. The predominant paternal
+DNA methylation remodeling in the zygote may be part of the process.
+The ﬁnding that DNA methylation at a speciﬁc set of loci was enhanced
+in both inbred and hybrid zygotes relative to the gametes, suggests
+that the parental methylation remodeling is non-stochastic. The ﬁnd-
+ing that maternal methylation-based remodeling of paternal alleles in
+the rice zygote and in 2-cell embryos corroborates the model that
+maternal epigenetic pathways control paternal contributions to early
+embryogenesis in Arabidopsis12, but contrasts with the ﬁndings in
+zebraﬁsh that after fertilization the maternal genome is repro-
+grammed to match the paternal methylation pattern that is inherited
+during early embryogenesis47,48.
+Although the mechanistic details are unclear, maternal epigenetic
+information and/or regulators inherited from the egg cell may be
+involved in the process. This is supported by the observations in Ara-
+bidopsis that paternal alleles are initially downregulated by the
+maternal histone H3K9me2 methyltransferase KYP and DNA methyl-
+transferases CMT3 and DRM212. Genes of these enzymes as well as
+other methylation regulators were found to be expressed at high levels
+in the rice egg and zygote49 (Supplementary Fig. 15e, f). The remo-
+deling of paternal allelic DNA methylation to match the maternal allele
+levels shown in this work likely associates with the zygotic transition to
+which parental genomes unequally contribute, with most genes
+expressed primarily from the maternal genome9,15 (Supplementary
+Fig. 14a; Fig. 5a). The observations that DNA methylation of the
+paternal genome was reprogrammed to reach levels similar to the
+maternal genome, and yet most genes showed predominant maternal
+expression, suggest that the mechanism by which this maternal-allele
+preferential expression occurs at an earlier time when the zygote still
+maintains parental asymmetry in DNA methylation and that the
+paternal methylation remodeling may contribute to paternal alleles
+expression in later stages of zygote development.
+The reestablishment of paternal allelic-speciﬁc methylation
+observed in rice globular embryos is reminiscent of the re-methylation
+a
+c
+b
+Egg (ZS) > Sperm (MH)
+Egg (ZS) < Sperm (MH)
+175
+25
+60
+20
+100
+20
+Centre
+–2Kb
+2Kb
+55
+40
+Centre
+–2Kb
+2Kb
+H3K27ac
+H3K4me3
+H3K9me2
+MH 
+ZS
+CG-DMRs (n = 13,898) 
+CG-DMRs (n = 10,236)
+Relative enrichment
+500
+200
+300
+100
+150
+125
+Centre
+–2Kb
+2Kb
+500
+200
+Centre
+–2Kb
+2Kb
+140
+110
+400
+100
+Centre
+–2Kb
+2Kb
+CG-DMRs
+CHG-DMRs
+CHH-DMRs
+Egg (ZS) > Sperm (MH)
+Egg (ZS) < Sperm (MH)
+ZM (mh-allele) 
+ZM (zs-allele)
+H3K4me3 relative enrichment
+80
+20
+80
+20
+80
+20
+Centre
+–2Kb
+2Kb
+Centre
+–2Kb
+2Kb
+80
+20
+Egg (ZS) > Sperm (MH)
+Egg (ZS) < Sperm (MH)
+MH 
+ZS
+CHG-DMRs (n = 16,246) 
+CHG-DMRs (n = 7,019) 
+Relative enrichment
+H3K27ac
+H3K4me3
+H3K9me2
+Fig. 4 | Histone modiﬁcations of the egg-sperm DMRs in the parental lines.
+H3K27ac, H3K4me3 and H3K9me2 levels of the CG (a) and CHG (b) DMRs between
+ZS97 egg and MH63 sperm in MH63 and ZS97 seedlings. Upper panel, hyper-DMRs
+(ZS97 egg > MH63 sperm); lower panel, hypo-DMRs (ZS97 egg <MH63 sperm).
+c allelic-speciﬁc H3K4me3 of the CG, CHG, and CHH DMRs between ZS97 egg and
+MH63 sperm in ZM seedling. Upper panel, hyper-DMRs (ZS97 egg > MH63 sperm);
+lower panel, hypo-DMRs (ZS97 egg <MH63 sperm).
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+7
+
+log2(MZzs97/MZmh63)
+log2(ZMzs97/ZMmh6
+3)
+20
+-20
+10
+-10
+0
+20
+-20
+10
+-10
+0
+41
+1063
+64
+28
+2569
+MEG
+PEG
+MH or ZS enriched
+Other
+b
+a
+–1
+1
+0
+Z-score
+Nip
+MZ
+ZM
+Kitaake
+IWS1a
+GEX1
+DGK2
+SCL25
+SMCP1
+AGP7
+PLL6
+RHA1
+PEAMT2
+OsDDP4
+RDCP4
+YSL7
+MH01g0221000
+CIPK5
+RALF3
+MH11g0289800
+MH08g0263500
+C2DP4
+MH03g0148000
+MH03g0416600
+MH07g0303500
+MH07g0057400
+MH06g0463800
+MH03g0475200
+ATPase-B
+ATPase-C
+rbcL
+MH12g0164100
+ZS-S
+MH-E
+MZ (pat)
+MZ (mat)
+MH-S
+ZS-E
+SY (pat)
+SY (mat)
+Nip-S
+Nip-E
+Nip-Z
+Kita-S
+Kita-E
+Kita-Z
+c
+PEGs
+IWS1a (OsMH_11G0423400)
+CIPK5 (OsMH_01G0095600)
+OsDDP4 (OsMH_03G0506100)
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+[0-1]
+[0-0.5]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-0.5]
+[0-0.5]
+mCG
+mCHG
+mCHH
+GEX1 (OsMH_09G0271800)
+RALF3 (OsMH_01G0091000)
+OsMH_03G0475200
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+ZS-E
+MH-S
+ZM-Z
+pat
+mat
+ZM-Z
+DGK2 (OsMH_08G0068500)
+RHA1 (OsMH_06G0017700)
+mCG
+mCHG
+mCHH
+OsMH_07G0303500
+[0-1]
+[0-0.5]
+[0-1]
+[0-1]
+[0-1]
+[0-1]
+[0-0.5]
+[0-0.5]
+Fig. 5 | DNA methylation of paternal speciﬁcally expressed genes (PEGs) in the
+hybrid zygotes. a Identiﬁcation of paternal speciﬁcally expressed genes (PEGs) and
+maternal speciﬁcally expressed genes (MEGs) from the reciprocal hybrid (ZM and
+MZ) zygotes. Genes in green are parental sequence-speciﬁc genes. The other genes
+are labeled in gray, most of which are enriched in maternal reads shown by the
+density plots along the x- and y-axis. b Expression levels of the PEGs identiﬁed from
+the reciprocal hybrid zygotes in sperm, egg and zygote (with maternal and paternal
+alleles separated).Genes with functional annotation are in black. c Genome browser
+screenshots of DNA methylation of 9 PEGs in ZM zygote (ZM-Z), ZS97 egg (ZS-E),
+MH63 sperm (MH-S), paternal-allele in ZM zygote (pat), and maternal-allele in ZM
+zygote (mat). Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+8
+
+process in post-implantation embryos in mammals50, and suggests
+existence of a memory for parental allelic-speciﬁc methylation. Possi-
+bly, interplay between parental allelic-speciﬁc DNA methylation and
+histone modiﬁcations, which may depend on the associated DNA
+sequences (in cis), may elicit a chromatin memory that facilitates the
+reestablishment and/or maintenance of parental allelic or sequence-
+speciﬁc epigenetic signatures in the next generation. This, together
+with the partial DNA methylation remodeling in the gametes and
+zygote which may spare not only imprinted genes but also other loci,
+would facilitate transgenerational inheritance of inherent and acquired
+epigenetic information in plants. Elucidation of mechanisms under-
+lying the setup of parental allelic or sequence-speciﬁc methylation
+memory during plant embryogenesis and its maintenance during
+development would lead to new strategies for crop improvement.
+Methods
+Rice sperm, egg cell, zygote and GEs isolation
+Rice (Oryza sativa spp.) varieties Zhenshan 97 (ZS97, indica/xian), Min-
+ghui 63 (MH63, indica/xian), and Zhonghua 11 (ZH11, japonica/geng)
+were used in this study. The three inbred lines were grown in paddy ﬁeld
+under normal agricultural conditions in Wuhan, China. To collect hybrid
+and/or isogenic zygotes, the female lines were hand emasculated and
+pollinated with the indicated male lines’ pollen, and the hybrid zygotes
+were isolated at 6.5 HAP (for unicellular zygote) and 12 HAP (for two-cell
+stage zygote), the GEs were isolated at 72 HAP. Egg cell and zygote were
+isolated from ovaries of rice as previously reported20,23. Brieﬂy, ovaries of
+unpollinated and pollinated ﬂorets were manually dissected under dis-
+section microscope. Then the dissociated ovule was transferred into
+0.53 M mannitol solution (Sigma) and broken to release egg cell or
+zygote. The isolated cells were stained with ﬂuorescein diacetate (Invi-
+trogen, Cat. # F1303) and collected by a micromanipulator system
+(Eppendorf, TransferMan 4r). Twenty-ﬁve egg or zygote cells were
+pooled for each replicate for BS-seq or RNA-seq libraries, each cell-type
+or each genotype with three biological replicates. Sperm cells were
+collected as previously reported method51,52 with minor modiﬁcations.
+Brieﬂy, about 30 anthers were collected from mature ﬂorets before
+anthesis in a plastic dishes with 3 mL of 12% sucrose, then broken with
+forceps torelease pollen. Sperm cells were released by gentle shaking for
+30 min and ﬁltered through 20 μm and then 10 μm nylon bolting
+clothes. Subsequent steps were performed as described51,52.
+RNA-seq and BS-seq library construction and sequencing
+For RNA-seq library construction, mRNAs were extracted from the
+collected rice gamete and zygote cells, then reverse transcribed and
+ampliﬁed by using a Single Cell Full Length mRNA Ampliﬁcation Kit
+(Vazyme, Cat.# N712) according to manufacturer’s instruction. cDNAs
+were puriﬁed with VAHTS DNA Clean Beads (Vazyme, Cat.# N411) and
+fragmented into 200 ~ 500 bp lengths, then used for PCR ampliﬁca-
+tion, adapter/index ligation, and DNA puriﬁcation with a TruePrep®
+DNA Library Prep Kit V2 for Illumina (Vazyme, Cat.# TD502). BS-seq
+libraries were constructed using a previously reported protocol24 with
+modiﬁed primer adapter 2 oligos and iPCRtag primers20. RNA-seq and
+BS-seq libraries were sequenced by an Illumina NovaSeq 6000 plat-
+form (Annoroad Gene Technology, China) with the PE150 (paired-end
+150 nucleotides) method.
+RNA-seq data analysis
+RNA-seq raw reads were ﬁltered by fastp53 (v.0.20.1) to remove low-
+quality reads and adapter. Clean reads were aligned to the MH63 refer-
+ence genome (MH63RS3, Rice Information GateWay [RIGW], http://rice.
+hzau.edu.cn/rice_rs3/) by HISAT254 (v.2.2.1). To improve alignment of
+ZS97 RNA-seq data, a pseudogenome was constructed by using the
+MH63 genome as backbone and replacing the SNPs (between MH63 and
+ZS97) with ZS97 genotype to map ZS97 sequencing reads. The unique
+mapping reads were retained for further analysis. StringTie55 (v.2.1.4) was
+used for transcripts assembly and gene quantitation. DESeq256 package
+was used for gene differential expression analysis. Genes with TPM
+(transcripts per million) ≥1 (at least in one sample in the comparisons)
+and with |log2 (fold change)| ≥2 and adjusted P < 0.01 were considered
+as differentially expressed genes (DEGs).
+For allele-speciﬁc expression (ASE) analysis of the hybrids, the
+SNPs between MH63 and ZS97 were masked with N by using SNPsplit57
+(v.0.3.4). Clean reads were aligned on the N-masked MH63 genome by
+HISAT2 (v.2.2.1) and the unique mapping reads were retained. The
+parental allele-speciﬁc reads were separated from the hybrids data by
+using SNPsplit program. The separated reads were normalized for
+allelic-speciﬁc expression level calculation. Allele-speciﬁc expression
+genes were identiﬁed with the cut-offs |log2 (fold change)| > 1 and
+adjusted P < 0.01 between two parental alleles by DESeq2 package.
+BS-seq data analysis
+BS-seq low-quality reads were ﬁltered out from the raw data by Trim_-
+Galore
+(v.0.6.6;
+http://www.bioinformatics.babraham.ac.uk/projects/
+trim_galore/). Clean reads were aligned on the MH63 genome by Bis-
+mark (v.0.23.1)58 using default parameters. ZS97 BS-seq reads were
+aligned on the SNP-N-masked MH63 genome. Unique mapping reads
+were retained for further analysis. PCR duplications were removed by
+command of deduplicate_bismark and DNA methylation sites were
+extracted by command of bismark_methylation_extractor from Bismark
+software (v.0.23.1). Individual cytosines with more than three reads were
+retained for DNA methylation level calculation.
+For allele-speciﬁc methylation analysis, the SNPs between MH63
+and ZS97 were masked with N by SNPsplit (v.0.3.4). The cleaned high-
+quality reads were mapped to the N-masked MH63 genome by Bis-
+mark. After removing duplications, the allele-speciﬁc reads were
+separated from the hybrids by the SNPsplit. Individual cytosines that
+were covered by at least three allele-speciﬁc reads were considered for
+allele-speciﬁc methylation level calculation.
+To identify differential methylated regions (DMRs), the whole
+genome was divided into 50-bp bins. Bins that contained at least ﬁve
+cytosines each and every cytosine with at least a three-fold coverage
+were retained. Bins with methylation differences greater than 0.5, 0.3,
+and 0.1 respectively at CG, CHG, and CHH contexts with false discovery
+rate (FDR) < 0.05 between comparisons were considered as DMRs. The
+FDR was generated from an adjusted P-value (Fisher’s exact test) using
+the Benjamini-Hochberg method.
+Density plots were generated by comparing the average cytosine
+methylation levels within 50 bp bins between two samples. Only the
+bins contained at least 20 informative sequenced cytosines (i. e., the
+sum of the sequence depth of each cytosine multiplied by the number
+of cytosines within 50 bp bins in the CG, CHG, or CHH context) in both
+samples and 0.5 CG, 0.3 CHG, or 0.1 CHH methylation ratios in either
+sample were retained as previously described20,21. The frequency dis-
+tribution of fractional methylation differences between comparisons
+was shown by density plots. Genomic distribution of the CHH DMRs
+between hybrid zygotes and gametes were visualized by circos plots
+using TBtools59.
+Chromatin immunoprecipitation-sequencing (ChIP-seq) and
+data analysis
+Chromatin immunoprecipitated experiments were conducted as pre-
+viously described60. Brieﬂy, about 2 g of rice seedling leaves were
+crosslinked by 1% (v/v) formaldehyde for 30 min and used for chromatin
+extraction. Chromatin was fragmented to around 200 bp by sonication
+using a Bioruptor Plus System (Diagenode), and then incubated with
+antibody-conjugated beads (anti-H3K4me3, Abcam Cat.# ab8580)
+overnight. After washing three times, immunoprecipitated chromatin
+was de-crosslinked and DNA was puriﬁed, non-precipitated chromatin
+was used as input. DNA isolated from chromatin immunoprecipitation
+was used forsequencing libraries construction according tothe protocol
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+9
+
+of Illumina TruSeq ChIP Sample Prep Set A and sequenced on Illumina
+HiSeq2500 platform.
+Fastp (v.0.20.1) was used for remove low-quality reads and
+adapter from the ChIP-seq raw data. Clean reads were mapped to the
+MH63RS3 genome by Bowtie2 (v.2.2.8). ZS97 sequencing reads were
+mapped to the SNP-N-masked MH63 genome. Duplications were
+removed using Picard (v.2.1.1). The bigwig ﬁles were generated by
+using a command of bamCoverage from deepTools (v.3.3.0). The ChIP-
+seq data of the hybrids were aligned to the SNP-N-masked MH63
+genome by Bowtie2 (v.2.2.8). SNPsplit (v.0.3.4) software was used to
+separate the parental allele-speciﬁc modiﬁcation reads.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The BS-seq, RNA-seq, and ChIP-seq data generated in this study are
+deposited into the NCBI Sequence Read Archive (BioProject ID:
+PRJNA957147). BS-seq and ChIP-seq data of 93–11 and Nipponbare
+were downloaded from the NCBI (BioProject ID: PRJNA514100;
+PRJNA434178). BS-seq data of Nipponbare and Kitaake reproduction
+cells were respectively downloaded from the DNA Data Bank of Japan
+(ID: DRA007969) and NCBI (SRP119200). ChIP-seq data (H3K9me2,
+H3K4me3, H3K27ac) of MH63 and ZS97 leaf were downloaded from
+the NCBI GEO under accession number GSE142570. Source data are
+provided with this paper.
+References
+1.
+Tadros, W. & Lipshitz, H. D. The maternal-to-zygotic transition: a play
+in two acts. Development 136, 3033–3042 (2009).
+2.
+Baroux, C. & Grossniklaus, U. The maternal-to-zygotic transition in
+ﬂowering plants: Evidence, mechanisms, and plasticity. Curr. Top.
+Dev. Biol. 113, 351–371 (2015).
+3.
+Zhao, P. & Sun, M. X. The maternal-to-zygotic transition in higher
+plants: available approaches, critical limitations, and technical
+requirements. Curr. Top. Dev. Biol. 113, 373–398 (2015).
+4.
+Zhao, P., Begcy, K., Dresselhaus, T. & Sun, M. X. Does early embry-
+ogenesis in eudicots and monocots involve the same mechanism and
+molecular players? Plant Physiol. 173, 130–142 (2017).
+5.
+Dresselhaus, T. & Jurgens, G. Comparative embryogenesis in
+angiosperms: activation and patterning of embryonic cell lineages.
+Annu Rev. Plant Biol. 72, 641–676 (2021).
+6.
+Zhao, P. et al. Two-step maternal-to-zygotic transition with two-phase
+parental genome contributions. Dev. Cell 49, 882–893 e885 (2019).
+7.
+Zhao, P., Zhou, X., Zheng, Y., Ren, Y. & Sun, M. X. Equal parental
+contribution to the transcriptome is not equal control of embry-
+ogenesis. Nat. Plants 6, 1354–1364 (2020).
+8.
+Chen, J. et al. Zygotic genome activation occurs shortly after ferti-
+lization in maize. Plant Cell 29, 2106–2125 (2017).
+9.
+Anderson, S. N. et al. The zygotic transition is initiated in unicellular
+plant zygotes with asymmetric activation of parental genomes. Dev.
+Cell 43, 349–358 e344 (2017).
+10.
+Armenta-Medina, A. & Gillmor, C. S. Genetic, molecular and parent-
+of-origin regulation of early embryogenesis in ﬂowering plants.
+Curr. Top. Dev. Biol. 131, 497–543 (2019).
+11.
+Zhao, P., Shi, C., Wang, L. & Sun, M. X. The parental contributions to
+early plant embryogenesis and the concept of maternal-to-zygotic
+transition in plants. Curr. Opin. Plant Biol. 65, 102144 (2022).
+12.
+Autran, D. et al. Maternal epigenetic pathways control parental
+contributions to Arabidopsis early embryogenesis. Cell 145,
+707–719 (2011).
+13.
+Alaniz-Fabián, J., Orozco-Nieto, A., Abreu-Goodger, C. & Gillmor, C.
+S. Hybridization alters maternal and paternal genome contributions
+to early plant embryogenesis. Development 149, dev201025 (2022).
+14.
+Nodine, M. D. & Bartel, D. P. Maternal and paternal genomes con-
+tribute equally to the transcriptome of early plant embryos. Nature
+482, 94–97 (2012).
+15.
+Del Toro-De Leon, G., Garcia-Aguilar, M. & Gillmor, C. S. Non-
+equivalent contributions of maternal and paternal genomes to early
+plant embryogenesis. Nature 514, 624–627 (2014).
+16.
+Heard, E. & Martienssen, R. A. Transgenerational epigenetic inheri-
+tance: myths and mechanisms. Cell 157, 95–109 (2014).
+17.
+Calarco, J. P. et al. Reprogramming of DNA methylation in pollen
+guides epigenetic inheritance via small RNA. Cell 151, 194–205 (2012).
+18.
+Ibarra, C. A. et al. Active DNA demethylation in plant companion
+cells reinforces transposon methylation in gametes. Science 337,
+1360–1364 (2012).
+19.
+Park, K. et al. DNA demethylation is initiated in the central cells
+of Arabidopsis and rice. Proc. Natl. Acad. Sci. USA 113,
+15138–15143 (2016).
+20. Zhou, S. et al. DNA demethylases remodel DNA methylation in rice
+gametes and zygote and are required for reproduction. Mol. Plant
+14, 1569–1583 (2021).
+21.
+Kim, M. Y. et al. DNA demethylation by ROS1a in rice vegetative cells
+promotes methylation in sperm. Proc. Natl. Acad. Sci. USA 116,
+9652–9657 (2019).
+22. Liu, J. et al. Mutations in the DNA demethylase OsROS1 result in a
+thickened aleurone and improved nutritional value in rice grains.
+Proc. Natl. Acad. Sci. USA 115, 11327–11332 (2018).
+23. Zhou, S., Jiang, W., Zhao, Y. & Zhou, D. X. Single-cell three-dimen-
+sional genome structures of rice gametes and unicellular zygotes.
+Nat. Plants 5, 795–800 (2019).
+24. Clark, S. J. et al. Genome-wide base-resolution mapping of DNA
+methylation in single cells using single-cell bisulﬁte sequencing
+(scBS-seq). Nat. Protoc. 12, 534–547 (2017).
+25. Tan, F. et al. Analysis of chromatin regulators reveals speciﬁc fea-
+tures of rice DNA methylation pathways. Plant Physiol. 171,
+2041–2054 (2016).
+26. Zemach, A., McDaniel, I. E., Silva, P. & Zilberman, D. Genome-wide
+evolutionary analysis of eukaryotic DNA methylation. Science 328,
+916–919 (2010).
+27.
+Zhang, Q. et al. Methylation interactions in Arabidopsis hybrids
+require RNA-directed DNA methylation and are inﬂuenced by
+genetic variation. Proc. Natl Acad. Sci. USA 113, E4248–E4256
+(2016).
+28. Zhu, W. et al. Altered chromatin compaction and histone methyla-
+tion drive non-additive gene expression in an interspeciﬁc Arabi-
+dopsis hybrid. Genome Biol. 18, 157 (2017).
+29. Ma, X. et al. Parental variation in CHG methylation is associated with
+allelic-speciﬁc expression in elite hybrid rice. Plant Physiol. 186,
+1025–1041 (2021).
+30. Song, J. M. et al. Two gap-free reference genomes and a global
+view of the centromere architecture in rice. Mol. Plant 14,
+1757–1767 (2021).
+31.
+Feng, J. W. et al. Phasing analysis of the transcriptome and epi-
+genome in a rice hybrid reveals the inheritance and difference in
+DNA methylation and allelic transcription regulation. Plant Com-
+mun. 2, 100185 (2021).
+32. Qin, P. et al. Pan-genome analysis of 33 genetically diverse rice
+accessions reveals hidden genomic variations. Cell 184, 3542–3558
+e3516 (2021).
+33. Borges, F. et al. Loss of small-RNA-directed DNA methylation in the
+plant cell cycle promotes germline reprogramming and somaclo-
+nal variation. Curr. Biol. 31, 591–600 e594 (2021).
+34. Zhao, L. et al. Integrative analysis of reference epigenomes in 20
+rice varieties. Nat. Commun. 11, 2658 (2020).
+35. Lv, Z. et al. Extensive allele-level remodeling of histone methylation
+modiﬁcation in reciprocal F(1) hybrids of rice subspecies. Plant J. 97,
+571–586 (2019).
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+10
+
+36. Rahman, M. H. et al. Expression of Genes from Paternal Alleles in
+Rice Zygotes and Involvement of OsASGR-BBML1 in Initiation of
+Zygotic Development. Plant Cell Physiol. 60, 725–737 (2019).
+37. Barroco, R. M. et al. The cyclin-dependent kinase inhibitor Ory-
+sa;KRP1 plays an important role in seed development of rice. Plant
+Physiol. 142, 1053–1064 (2006).
+38. Herridge, R. P., Day, R. C. & Macknight, R. C. The role of the MCM2-7
+helicase complex during Arabidopsis seed development. Plant Mol.
+Biol. 86, 69–84 (2014).
+39. Saleme, M. L. S., Andrade, I. R. & Eloy, N. B. The role of anaphase-
+promoting complex/cyclosome (APC/C) in plant reproduction.
+Front Plant Sci. 12, 642934 (2021).
+40. Rodrigues, J. A. et al. Divergence among rice cultivars reveals roles
+for transposition and epimutation in ongoing evolution of genomic
+imprinting. Proc. Natl Acad. Sci. USA 118, e2104445118 (2021).
+41.
+Alandete-Saez, M., Ron, M., Leiboff, S. & McCormick, S. Arabidopsis
+thaliana GEX1 has dual functions in gametophyte development and
+early embryogenesis. Plant J. 68, 620–632 (2011).
+42. Chevalier, E., Loubert-Hudon, A. & Matton, D. P. ScRALF3, a secre-
+ted RALF-like peptide involved in cell-cell communication between
+the sporophyte and the female gametophyte in a solanaceous
+species. Plant J. 73, 1019–1033 (2013).
+43. Levitin, B., Richter, D., Markovich, I. & Zik, M. Arabinogalactan pro-
+teins 6 and 11 are required for stamen and pollen function in Ara-
+bidopsis. Plant J. 56, 351–363 (2008).
+44. Paro R., Grossniklaus U., SantoroR.,Wutz A. Genomic Imprinting. In:
+Introduction to Epigenetics 91–115 (Springer Cham, 2021).
+45. Batista, R. A. & Kohler, C. Genomic imprinting in plants-revisiting
+existing models. Genes Dev. 34, 24–36 (2020).
+46. Luo, M. et al. A genome-wide survey of imprinted genes in rice
+seeds reveals imprinting primarily occurs in the endosperm. PLoS
+Genet 7, e1002125 (2011).
+47. Potok, M. E., Nix, D. A., Parnell, T. J. & Cairns, B. R. Reprogramming
+the maternal zebraﬁsh genome after fertilization to match the
+paternal methylation pattern. Cell 153, 759–772 (2013).
+48. Jiang, L. et al. Sperm, but not oocyte, DNA methylome is inherited
+by zebraﬁsh early embryos. Cell 153, 773–784 (2013).
+49. Jullien, P. E., Susaki, D., Yelagandula, R., Higashiyama,T. & Berger, F.
+DNA methylation dynamics during sexual reproduction in Arabi-
+dopsis thaliana. Curr. Biol. 22, 1825–1830 (2012).
+50. Smith, Z. D. et al. A unique regulatory phase of DNA methylation in
+the early mammalian embryo. Nature 484, 339–344 (2012).
+51.
+Abiko, M. et al. Identiﬁcation of proteins enriched in rice egg or
+sperm cells by single-cell proteomics. PLoS One 8, e69578 (2013).
+52. Li, C., Xu, H., Russell, S. D. & Sundaresan, V. Step-by-step protocols
+for rice gamete isolation. Plant Reprod. 32, 5–13 (2019).
+53. Chen, S., Zhou, Y., Chen, Y. & Gu, J. fastp: an ultra-fast all-in-one
+FASTQ preprocessor. Bioinformatics 34, i884–i890 (2018).
+54. Kim, D., Paggi, J. M., Park, C., Bennett, C. & Salzberg, S. L. Graph-
+based genome alignment and genotyping with HISAT2 and HISAT-
+genotype. Nat. Biotechnol. 37, 907–915 (2019).
+55. Pertea, M. et al. StringTie enables improved reconstruction of a
+transcriptome from RNA-seq reads. Nat. Biotechnol. 33, 290–295
+(2015).
+56. Love, M. I., Huber, W. & Anders, S. Moderated estimation of fold
+change and dispersion for RNA-seq data with DESeq2. Genome Biol.
+15, 550 (2014).
+57. Krueger, F. & Andrews, S. R. SNPsplit: Allele-speciﬁc splitting of
+alignments between genomes with known SNP genotypes.
+F1000Res 5, 1479 (2016).
+58. Krueger, F. & Andrews, S. R. Bismark: a ﬂexible aligner and
+methylation caller for Bisulﬁte-Seq applications. Bioinformatics 27,
+1571–1572 (2011).
+59. Chen C., Wu Y., Xia R. A painless way to customize Circos plot: From
+data preparation to visualization using TBtools. iMeta 1, e35 (2022).
+60. Ma, X. et al. An enhanced network of energy metabolism, lysine
+acetylation, and growth-promoting protein accumulation is asso-
+ciated with heterosis in elite hybrid rice. Plant Commun. 4,
+100560 (2023).
+Acknowledgements
+We would like to thank Mr. Qinghua Zhang and Dr. Xianghua Li for
+assistance. We thank Tong Hu and Xin Ming for help with cell collect.
+Computation resources were provided by the high-throughput com-
+puting platform of the National Key Laboratory of Crop Genetic
+Improvement at Huazhong Agricultural University and supported by Hao
+Liu. The work was supported by the National Natural Science Foundation
+of China (31821005), the Fundamental Research Funds for the Central
+Universities (2662015PY228), and the French Agence Nationale de la
+Recherche (ANR-219CE20-0012-01).
+Author contributions
+X.M. collected cell samples and performed libraries construction; Q.L.
+participated in libraries construction, did bioinformatics analysis and
+data mining, X.L., X.Z. and S.Z. participated in experimental work; L.X.
+and Y.Z. participated in the project supervision and management; D.X.Z.
+conceived and supervised the project, wrote and revised the paper with
+inputs from Q.L. and X.M.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-023-42394-0.
+Correspondence and requests for materials should be addressed to Yu
+Zhao or Dao-Xiu Zhou.
+Peer review information Nature Communications thanks C. Stewart
+Gillmor and the other, anonymous, reviewer(s) for their contribution to
+the peer review of this work. A peer review ﬁle is available.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jur-
+isdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as
+long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate if
+changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit http://creativecommons.org/
+licenses/by/4.0/.
+© The Author(s) 2023
+Article
+https://doi.org/10.1038/s41467-023-42394-0
+Nature Communications|   (2023) 14:6571 
+11
+

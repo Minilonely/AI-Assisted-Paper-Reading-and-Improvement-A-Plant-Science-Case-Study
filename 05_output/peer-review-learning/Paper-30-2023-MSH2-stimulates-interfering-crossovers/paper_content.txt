@@ -1,0 +1,739 @@
+=== Page 1 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+MSH2 stimulates interfering and inhibits
+non-interfering crossovers in response to
+genetic polymorphism
+Received:17April2023 JuliaDluzewska 1,WojciechDziegielewski 1,MajaSzymanska-Lejman 1,
+MonikaGazecka 1,4,IanR.Henderson 2,JamesD.Higgins 3&
+Accepted:13October2023
+PiotrA.Ziolkowski 1
+Checkforupdates Meioticcrossoverscanbeformedthroughtheinterferingpathway,inwhich
+onecrossoverpreventsanotherfromformingnearby,orbyanindependent
+non-interferingpathway.InArabidopsis,localsequencepolymorphism
+betweenhomologscanstimulateinterferingcrossoversinaMSH2-dependent
+manner.TounderstandhowMSH2regulatescrossoversformedbythetwo
+pathways,wecombinedArabidopsismutantsthatelevatenon-interfering
+crossoverswithmsh2mutants.WedemonstratethatMSH2blocksnon-
+interferingcrossoversatpolymorphicloci,whichistheoppositeeffectto
+interferingcrossovers.WealsoobserveMSH2-independentcrossoverinhibi-
+tionathighlypolymorphicsites.Wemeasurerecombinationalongthechro-
+mosomearmsinlinesdifferinginpatternsofheterozygosityandobservea
+MSH2-dependentcrossoverincreaseattheboundariesbetweenheterozygous
+andhomozygousregions.Here,weshowthatMSH2isamasterregulatorof
+meioticDSBrepairinArabidopsis,withantagonisticeffectsoninterferingand
+non-interferingcrossovers,whichshapesthecrossoverlandscapeinrelation
+tointerhomologpolymorphism.
+Sexualreproductioninvolvesthefusionofgametesformedbyaspe- ontheformationofasynaptonemalcomplex,whichisaproteinaceous
+cificcelldivisioncalledmeiosis1,2.Duringmeiosis,homologouschro- structurethatassemblesbetweenhomologouschromosomes13–15.The
+mosomespairandexchangegeneticinformationthroughcrossover2,3. numberofClassIcrossoversislimitedbythelevelofHEI10expression,
+Crossovers are initiated by programmed DNA double-strand breaks which is a ZMM protein with a function of E3 ubiquitin/SUMO
+(DSBs),mostofwhicharerepaired as non-crossovers1–3.Crossovers ligase16–18. Incontrast,non-interfering ClassII crossovers are depen-
+create new allelic combinations, which are crucial for adaptation, dentonstructure-specificnucleasesincludingMUS81andarestrongly
+diversity and evolution4–6. Moreover, they are necessary for proper inhibitedbyDNAhelicases,mainlyFANCMandRECQ4A/RECQ4Bin
+chromosome segregation in meiosis, meaning non-recombining plants19–27.Therefore,thenumberofcrossoversinbothpathwaysis
+mutants are sterile2,3,7,8. In most eukaryotes, two crossover classes keptrelativelylow,e.g.,~8ClassIand~1ClassIIcrossoverspermeiosis
+exist,thatareproducedbydifferentpathways9,10.ClassIcrossovers inArabidopsisthaliana28–30.
+ariseviatheZMMpathway,whichisnamedaftertherecombination The distribution of crossovers along the chromosomes is not
+proteinsZIP1-4,MSH4/5andMER3.ClassIcrossoversareinterfering, uniform and is largely determined by the chromatin state31–41. DNA
+sothatonecrossoverinhibitstheformationofanotherinadistance- polymorphisms between homologous chromosomes can alsoaffect
+dependentmanner11,12.InArabidopsis,crossoverinterferencedepends crossover placement42–47. For example, the juxtaposition of
+1LaboratoryofGenomeBiology,InstituteofMolecularBiologyandBiotechnology,AdamMickiewiczUniversity,Poznań,Poland.2DepartmentofPlant
+Sciences,UniversityofCambridge,Cambridge,UK.3DepartmentofGeneticsandGenomeBiology,UniversityofLeicester,Leicester,UK.4Presentaddress:
+DepartmentofMolecularVirology,InstituteofBioorganicChemistry,PolishAcademyofSciences,Poznań,Poland. e-mail:pzio@amu.edu.pl
+NatureCommunications|( 2023)1 4:6716 1
+;,:)(0987654321 ;,:)(0987654321
+
+=== Page 2 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+heterozygous and homozygous regions stimulates crossover in the mismatch detection are assumed to contain the MSH2
+heterozygousregion48.ThiseffectisspecifictotheZMMpathwayand protein49,50,54,58–60.Therefore,weinvestigatedwhetherinactivationof
+alsodependsonMSH249,50.MSH2isakeysubunitofcomplexesthat MSH2wouldincreasethefertilityoffancmzip4Col/Lerhybrids.We
+detectbasemismatchesoccurringinsomaticcells,asaconsequence obtainedtriplemutantsbybackcrossingmsh2tofancmzip4double
+of replication errors51–53. In meiosis, MSH2 complexes detect mis- mutantsinbothColandLerbackgrounds.Weobservedthatthetriple
+matchesinheteroduplexes,whichareformedduringstrandinvasion msh2 fancm zip4 hybrid produced more seeds than the fancmzip4
+initiated in heterozygous regions54–56. Interestingly, genome-wide hybrid (Fig. 1a–d). While msh2 fancm zip4 plants showed a lower
+comparisonofcrossoverdistributionsbetweenhybrids,obtainedby numberofseedspersilique(mean20.1)thanwildtype(mean56.7),it
+crossingtwogeneticallydivergedA.thalianaaccessions,andquasi- was significantly higher than fancm zip4 (mean 7.5, Welch’s t test
+inbreds,obtainedbycrossinghomozygousinbredlinesinwhichafew P=4.2×10−5)(Fig.1c).Basedonthesefindings,weconcludedthatthe
+hundred genetic markers were introduced through mutagenesis, fertilityoffancmzip4hybridscanbepartiallyrescuedbyinactivation
+showednosignificantdifferences40. oftheMSH2gene.
+Inthiswork,wefurtherexploretherelationship betweenpoly-
+morphism and meiotic recombination to investigate the apparent ClassIIcrossoversarerepressedbyMSH2inthefancmhybrids
+contradictionbetweencrossovermeasurementsmadeforindividual Theabsenceofatleastonecrossoverperchromosomepairprevents
+chromosome regions versus genome-wide data along entire thedissociationofbivalentsintounivalentsafterthedisassemblyof
+chromosomes40,48,49.Tothisend,weexaminecrossoverformationin thesynaptonemalcomplex.Consequently,inmetaphaseI,apartfrom
+knock-out msh2 mutants depending on the activity of interfering bivalentsintheshapeofrings(indicatingatleasttwochiasmata)and
+versusnon-interferingcrossoverpathways.Weappliedbothapproa- rods(indicatingonechiasma),univalentsareobserved61.Toexamine
+chesbasedongenome-widecrossovermaps,aswellasrecombination whether the increased fertility of the msh2 fancm zip4 hybrid was
+analysisusingfluorescentreporterlines(FTLs)thatmeasureindividual associatedwithanincreaseincrossovernumbers,weanalysedchro-
+chromosomeregions.WeshowthatinactivationofMSH2infancmor mosomecytologicalconfigurationsinmeioticmetaphaseI(Fig.1e,f).
+recq4backgroundsleadstoasignificantincreaseinClassIIcrossovers In msh2 fancmzip4,1.40pairs of univalents per cell were observed
+in A. thaliana hybrids. Furthermore, we demonstrate that poly- comparedto3.47infancmzip4(Mann–WhitneytestP=4.42×10−10).
+morphisminhibitsClassIIcrossoversviabothMSH2-dependentand Thenumberofringbivalentspercellincreasedfrom0.12infancmzip4
+independent mechanisms. By analysing crossovers using FTLs that to0.87inmsh2fancmzip4(Mann–WhitneytestP=4.12×10−9).These
+covertheentireleftarmofchromosome3,weshowedthatcrossover changescoincidedwitha2.8-foldincreaseinchiasmatapercell,from
+distributionsareverysimilarbetweeninbredandhybridbackgrounds. 1.40infancmzip4,to3.88in msh2fancmzip4(Mann–Whitneytest
+However, a change in the localpattern of heterozygosity along the P=2.87×10−14; Supplementary Fig. 3). This result shows that msh2
+chromosomeinducesadramaticClassIcrossoverredistribution,with increaseschiasmaformationinfancmzip4hybrids.
+crossoverincreasingacrosstheheterozygous/homozygousboundary. Segregation of linked T-DNAs that express different colours of
+ItseemsthatwhileinplantsClassIcrossoversfunctiontosecurehigh fluorescent protein (fluorescent-tagged lines, FTLs) can be used to
+geneticvariationthroughtherecombinationbetweengeneticallynon- measure crossover frequencywithindefined chromosomal intervals
+identicalhomologouschromosomes,themainroleofClassIIcross- (Fig. 1h)62,63. The Col-420 line (Col background) is an FTL, in which
+oversistosafelyeliminateanyunrepairedDSBsthatmaybedangerous seed-expressed T-DNAs encoding eGFP and dsRED define the 420
+forgenomeintegrity6.Therefore,weproposethatdifferencesinthe intervalspanning5.1Mbclosetothetelomereofchromosome348,62.
+effectofMSH2ontheClassIandIIcrossoversinresponsetointer- Therefore, we backcrossed combinations of msh2, fancm and zip4
+homolog polymorphism are a consequence of distinct biological mutantstotheCol-420reporterline,andthenobtainedF plantsvia
+1
+functionsofthetwopathways. crossestothecorrespondingmutantsinLer.Sincefertilityinzip4is
+drastically reduced by low crossovers, the seed produced in these
+Results mutants usuallyresults from gametesthatexperienced more cross-
+MSH2limitsfertilityoffancmzip4hybrids oversthanthemutantaverage29.Thus,crossovermeasurementswill
+Inactivation of the ZIP4 gene in Arabidopsis leads to a complete beoverestimated,especiallyinthefancmzip4mutant.Comparing420
+blockageoftheZMMpathwayresponsibleforClassIcrossoversand, crossoverfrequencybetweenfancmzip4andmsh2fancmzip4showed
+consequently, a strong reduction of plant fertility due to crossover astatisticallysignificantincrease(Welch’sttestP=8.6×10−9;Fig.1g).
+scarcity29.Earlierstudieshaveshownthataknock-outmutationinthe Basedontheseobservations,weconcludedthatMSH2inhibitsClassII
+FANCMgenerestoresthefertilityofzip4mutantsbyelevatingnon- crossoversinfancmzip4hybrids.
+interferingClassIIcrossoversinhomozygousbackgroundsoftheA. Althoughchiasmanumbersinmsh2fancmzip4aremuchlower
+thalianaaccession,Columbia(hereafterCol)20.However,restoration thanwildtype,crossovermeasurementsinthe420intervalshowthe
+ofzip4fertilitybyfancmislargelyinhibitedinhybridsbetweendif- opposite effect. One of the reasons is likely the above-mentioned
+ferentaccessions,forexample,Coland Landsberg erecta(hereafter overestimationofthecrossoverfrequencymeasuredinseedsinlines
+Ler),whichdifferbyanaverageof6.7SNPsperkb24,48,57.Toconfirm carryingthezip4mutation.However,itisalsopossiblethatthedis-
+differences in fertility between fancm zip4 Col or Ler inbreds, and crepancybetweenchiasmanumberand420crossovermeasurements
+fancm zip4 Col/Ler hybrids, we first generated a knock-out zip4 isduetounevencrossoverdistributionalongthechromosomes,witha
+mutation in the fancm Ler background using CRISPR-Cas9 (Supple- higherfrequencyofcrossoversinthesub-telomericregions(like420),
+mentaryFig.1).TheLerfancmzip4plantswerefullyfertile,similarlyto and lower frequency in interstitial and pericentromeric regions.
+theirColcounterparts(SupplementaryFigs.1and2).BycrossingCol Therefore,wenextinvestigatedcrossoverdistributionsonagenome-
+fancm zip4 with Ler fancm zip4, we obtained hybrid plants which widescale.WegeneratedF populationsfromCol×Lercrossesinthe
+2
+showedreducedfertility(Fig.1a–d).Therefore,wehypothesisedthat geneticbackgroundoffancmzip4,msh2fancm,andmsh2fancmzip4
+the low fertility of the fancm zip4 Col/Ler hybrid is due to limited mutants.WesequencedgenomicDNAfrombetween175and211F
+2
+crossoverrecombination,whichinturnisaconsequenceoftheDNA individuals from each population and identified crossovers in each
+polymorphismbetweenhomologues. individual (Fig. 2a, b and Supplementary Table 3). Crossovers were
+In eukaryotes, heterodimers of bacterial MutS homologues identified as genotype switches along the chromosomes and were
+(MSHs) that bind mismatched bases are responsible for detecting assignedtothemidpointbetweenpairsofSNPs64.Onthisbasis,we
+interhomolog polymorphism54,58,59. All MSH dimers involved in obtaineddataonthenumberandlocationofcrossoversinthetested
+NatureCommunications|( 2023)1 4:6716 2
+
+=== Page 3 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+mutants,whichwecomparedwiththeanalogousdataforwild-type based on chiasma counts (P=2.2×10−16; Figs. 1f and 2b). We also
+andpreviouslypublishedmsh2Col×Lercrosses49(Fig.2).Bothfancm observed elevated crossovers in msh2 fancm when compared to
+zip4 and msh2 fancm zip4 showed lower crossover numbers than wild type (11.0 versus 8.0 crossovers per F , P=1.1×10−11). Previous
+2
+wildtype(Welch’sttestP=4.2×10−14andP=4.6×10−4,respectively; reportsindicatedthatcrossoverfrequencyinfancmCol/Colinbredsis
+Fig. 2b). Moreover, msh2 fancm zip4 showed significantly higher twotothreetimeshigherthaninwildtype,duetoincreasedClassI
+crossovers than fancm zip4, confirming our previous observations crossovernumbers,whileCol/Lerhybridsarenotsignificantlyhigher
+NatureCommunications|( 2023)1 4:6716 3
+
+=== Page 4 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+Fig.1|InactivationofMSH2partiallyrestoresfertilityinfancmzip4Col×Ler g420crossoverfrequency(cM)inCol×Lerhybridsoffancm,msh2,msh2fancm,
+hybrids.aRepresentativeimagesofwild-type,fancmzip4andmsh2fancmzip4 fancmzip4andmsh2fancmzip4.Thetwo-sidedPvalueswereestimatedbyWelch’s
+Col×Lerhybrids.Scalebar,2cm.bRepresentativeclearedsiliquesofwild-type, ttest.Thecentrelineofaboxplotindicatesthemean;theupperandlowerbounds
+fancmzip4andmsh2fancmzip4Col×Lerhybrids.Scalebar,1cm.c,dFertility indicatethe75thand25thpercentiles,respectively.Eachdotrepresentsamea-
+assaysinCol×Lerfancmzip4andmsh2fancmzip4asassessedviaseedset(c)and surementfromoneindividual.Thenumbersofindividualsareindicatedabovethe
+siliquelength(d).Thecentrelineofaboxplotindicatesthemean;theupperand boxplots.hGeneticdiagramillustratingtheseedscoringapproachwithasingle
+lowerboundsindicatethe75thand25thpercentiles,respectively.Eachdot chromosomepairshownforsimplicity.FluorescentreportersinFTLareindicated
+representsameasurementfromfivesiliquesofoneplant.Thenumbersofindivi- asgreenandredtriangles.FTLintheColbackground(grey)iscrossedtoLer(blue)
+dualsareindicatedabovetheboxplots.Thetwo-sidedPvalueswereestimatedby togenerateF hybrids.Followingmeiosistheproportionofparental:crossover
+1
+Welch’sttest.eDAPI-stainedmetaphaseIchromosomespreadsfromCol×Lermale gametesfromF isanalysedtomeasuregeneticdistance(cM)betweenthefluor-
+1
+meiocytesinwildtype,fancmzip4andmsh2fancmzip4.Scalebars,5μm.fPro- escentprotein-encodingtransgenes.Toppanelshowstherepresentativephoto-
+portionsofrings,rodsandunivalentsperCol×Lermalemeiocyteinwildtype, graphsofseedfluorescencesegregationin420interval.Scalebars,3mm.Source
+fancmzip4andmsh2fancmzip4.Threeindividualplantspergenotypewerescored. dataareprovidedasaSourceDatafile.
+Thetotalnumberofcellssampledforeachgenotypeisindicatedabovethebars.
+thaninwildtype20,24.Therefore,itcanbeassumedthattheinactivation MSH2hastheoppositeeffectontheClassIandClassIIcross-
+of MSH2 in fancm also leads to an increase in Class II crossovers oversinresponsetointerhomologpolymorphism
+(Fig.2b),althougheffectsofFANCMinactivationonClassIcrossover ToinvestigatetheextentthatSNPsaffectcrossoveractivityinindivi-
+distributions cannot be excluded25,65. Together, our results indicate dual mutants, we divided the genome into 100kb non-overlapping
+that MSH2inactivation increasesClass IIcrossoverfrequencyinthe windows for which we determined SNP density and crossover fre-
+rangeblockedbytheFANCMhelicaseinCol/Lerhybrids. quency using genome-wide data generated in this work as well as
+We then compared crossover distributions along the chromo- published previously41,49,66. This resulted in 1191 windows, which we
+somes (Fig. 2c–e). The crossover profiles for fancm zip4 and msh2 sortedaccordingtotheSNPdensityanddividedtheminto99groups
+fancm zip4 showed a reduced frequency of recombination in peri- ofSNPdensitywindows(SupplementaryFig.5).Weplottedtherela-
+centromeric regions compared to wild type (Fig. 2c–e and Supple- tionshipbetweenSNPdensityandcrossoverfrequencyforwildtype
+mentary Fig. 4). Moreover, the fancm zip4 and msh2 fancm zip4 (Fig.3a).Thisrevealedaparabolicrelationship,whichwedescribed
+crossover distributions were strongly correlated (Spearman Rho= previousely49.Wethenplottedthesamerelationshipforthemutants,
+0.701,P<2.2×10−16;Fig.2c).Inturn,thecrossoverdistributionalong butafternormalisingtowildtype.Specifically,bysubtractingcross-
+chromosomes for the msh2 fancmdouble mutantwas intermediate over frequency for wild type from the given mutant, for each SNP
+betweenthepatternobservedinthemsh2fancmzip4triplemutant densitygroup.
+(Spearman Rho=0.752, P<2.2×10−16; Fig. 2c) and wild type (Rho= In‘msh2—wildtype’,weobservedamodestdecreaseincrossover
+0.434,P<2.2×10−16;Fig.2c).Inbothmsh2fancmzip4andmsh2fancm, frequencyinalmostallSNPdensitygroups(Fig.3b).Strongerreduc-
+we observed an increased proportion of crossovers close to the tionsincrossoverswereobservedin‘fancmzip4—wildtype’and‘msh2
+chromosomeendscomparedtowildtype(Fig.2d,eandSupplemen- fancmzip4—wildtype’,butonlyforSNPdensitygroupswithahigh
+taryFig.4).TheseresultsshowthatClassIIcrossoversarerepressedby density of SNPs: below 2.5 (‘fancm zip4—wild type’) and 5 SNPs/kb
+FANCMprimarilyinthesub-telomericregions. (‘msh2fancmzip4—wildtype’)thereisanoticeableincreaseincross-
+overfrequency(Fig.3c,d).DespitetheinactiveZMMpathwayinboth
+ClassIIcrossoversarerepressedbyMSH2inrecq4arecq4b mutantscausedbyzip4,wedidnotobserveadecreaseincrossover
+hybrids frequencyinSNPdensitygroupswithahighdensityofSNPs(>18SNPs/
+Incontrasttothefancmmutation,inwhichanincreaseinrecombi- kb), as these regions are close to being recombinantly inactive in
+nation frequency is observed only in inbreds, the recq4a recq4b wildtype(Fig.3a).Theanalysisof‘msh2fancm—wildtype’showsan
+mutants(hereafterrecq4)showdramaticallyelevatednon-interfering increaseincrossoverfrequencythatisnegativelyproportionaltoSNP
+ClassIIcrossoverlevelinbothinbredsandhybrids20,23,24.However,the density in groups below ~8 SNPs/kb, and a decrease in crossovers
+increaseobservedinrecq4hybridsisalwayslowerthanthatobserved abovethislimitofSNPdensity(Fig.3e).Altogether,thesedatashow
+in a fully homozygous background24,66. Therefore, we investigated thatClassIIcrossoversgeneratedinthefancmmutantarestrongly
+whether MSH2limits crossover in recq4 hybrid plants. For this pur- inhibitedevenatrelativelylowSNPdensities,andmsh2inactivation
+pose,weobtainedmsh2recq4mutantsintheCol/Col,Ler/LerandCol/ increasestheirtolerancetoSNPstosomeextent.
+Lerbackgrounds.Then,wesequenced279F individualsderivedfrom Inboth‘recq4—wildtype’and‘msh2recq4—wildtype’,therela-
+2
+msh2recq4Col/Lerhybridsandidentifiedcrossoversites.Themsh2 tionshipbetweenSNPdensityandcrossoverfrequencyshowamore
+recq4plantsshowedanaverageof30crossoversperindividual,which complex trend with an apparent peak at ~3–4 SNPs/kb (Fig. 3f, g).
+issignificantlygreaterthanthe23crossoversobservedinthe recq4 This mayindicatethat Class II crossovers formed in recq4 areless
+doublemutantalone(Welch’sttestP<2.2×10−16)(Fig.2b).Thissug- sensitive to interhomolog polymorphism and most often occur in
+geststhatMSH2repressesClassIIcrossoverformationinresponseto regionscontaining3–4SNPs/kb.Below4SNPs/kbinbothmutantswe
+interhomolog polymorphism in the pathway inhibited by RECQ4 observea decreaseinthefrequencyof crossovers proportional to
+helicase. SNPdensity,whichreachedthewild-typelevelatapproximately>15
+However, the crossover distribution along chromosomes was SNP/kb (Fig.3f,g).Although theplotsoftherelationshipbetween
+strongly correlated between msh2 recq4 and recq4 genotypes SNPdensityandcrossoverfrequencyfor‘recq4—wildtype’and‘msh2
+(SpearmanRho=0.958,P<2.2×10−16,Fig.2b–d).Whileanincreasein recq4—wildtype’looksimilar,thelattermutantshowsoverallgreater
+crossoverfrequencywasobservedprimarilyalongthechromosome increases in crossover frequencycompared to wild type. This sug-
+arms and in proximity to the chromosome ends, the difference gests that MSH2 inactivation increases crossover activity in recq4
+between the two genotypes was small in the centromere-proximal (Fig.3f,g).
+regions (Fig. 2d, e). Therefore, we conclude that MSH2-dependent ToexplorethedifferenceinClassIIcrossoversmadebythemsh2
+polymorphism detection has a limited effect on Class II crossover mutation,wesubtractedrecq4crossoverfrequencyfrommsh2recq4
+formation in the pericentromeres, at least in recq4 hybrid frequencyforeachSNPdensitygroup(‘msh2recq4–recq4’;Fig.3i).We
+background. observedthattheincreaseincrossoverfrequencyintheabsenceof
+NatureCommunications|( 2023)1 4:6716 4
+
+=== Page 5 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+MSH2occursinregionswithalargespectrumofSNPdensities(from suggestthatMSH2effectivelyinhibitsClassIIcrossoversintherange
+>0to<20SNPs/kb)butisgreatestat~4SNPs/kb.TheeffectofMSH2 of2–6SNPs/kb,whileoutsidethisrangeitseffectismuchsmaller.
+inactivation is especially strong in regions with relatively low SNP A comparison of the analyses for ‘msh2–wild type’ (Fig. 3b),
+density (~2–6 SNPs/kb), where it leads to an increase in crossover versus‘msh2fancmzip4–fancmzip4’,and‘msh2recq4–recq4’(Fig.3h,
+frequencybyupto2cM/100kb(Fig.3i).Thesameanalysisfor‘msh2 i) suggests that MSH2 affects crossovers differently in Class I and
+fancmzip4–fancmzip4’showedasimilar,thoughweakerrelationship ClassIIpathways.IntheClassIpathway,MSH2stimulatesrecombi-
+betweenSNPdensityandcrossoverfrequencychange(Rho=−0.314, nation,whileinpathwaysleadingtotheformationofClassIIcross-
+P=0.0016; Fig. 3h). Together, our data for recq4 and fancm zip4 overs, MSH2 inhibits recombination. The MSH2 inhibition effect,
+NatureCommunications|( 2023)1 4:6716 5
+
+=== Page 6 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+Fig.2|TheeffectonMSH2inactivationoncrossoverfrequencyanddistribu- sufficientcrossovernumberscanformthesequencedF2generation).Thenumbers
+tionindifferentmutantbackgrounds.aDiagramillustratingcrossovermapping ofindividualsareindicatedbelowtheboxplots.cThecorrelationcoefficient
+inF plantsbasedonF individuals.bThenumberofcrossoversperF individualin matricesamonggenome-widecrossoverdistributionsascalculatedin0.3Mb
+1 2 2
+theindicatedpopulations.Forwildtype,200randomlyselectedindividualswere adjacentwindows.dCrossoversper300kbperF2plottedalongtheArabidopsis
+plotted.SignificancewasassessedbyKruskal–WallisHtestfollowedby chromosome1.Meanvaluesareshownbyhorizontaldashedlines.SNPsper300kb
+Mann–WhitneyUtestwithBonferronicorrection.Thecentrelineofaboxplot areplottedandshadedingrey.Thepositionofcentromereisindicatedasvertical
+indicatesthemean;theupperandlowerboundsindicatethe75thand25thper- dashedline.eDataasfor(d),butanalysingcrossoversalongproportionallyscaled
+centiles,respectively;thewhiskersindicatetheminimumandmaximum.Themean chromosomearms,orientatedfromtelomere(TEL)tocentromere(CEN).b–eData
+isindicatedalsoonthetop.Asterisksbymeansdenotegenotypeswherecrossover forwildtype,msh2andrecq4fromrefs.41,49,66,respectively.Sourcedataare
+numbersarelikelytobeinflatedduetoreducedfertility(onlygameteswith providedasaSourceDatafile.
+however,ismuchstrongerinregionsofrelativelylowpolymorphism observedinwildtypeandfancmzip4(Fig.4d).Similarly,thevalues
+densities. measured for msh2 fancm appear to be the intermediate of the
+crossover frequencies measured for msh2 and msh2 fancm zip4
+LocaleffectsofDNApolymorphismonClassIIcrossovers (Fig.4d).ThisresultconfirmsthatMSH2hasoppositeeffectsonClassI
+Inourpreviousstudies,weobservedthatheterozygousregionsshow andClassIIcrossoversinresponsetointerhomologpolymorphism.
+elevatedcrossovernumberswhentheyareadjacenttohomozygous Previously, we showed that overexpression of HEI10 preserved
+regionsonthesamechromosome48.Asinferredfromgeneticanalysis, the hetero-/homozygosity juxtaposition effect (Fig. 4e)49. When we
+this effect depends on MSH2 detecting interhomolog combined HEI10 overexpression with MSH2 inactivation, this effect
+polymorphisms49. Interestingly,the hetero-/homozygosityjuxtaposi- disappeared. Instead, msh2 HEI10-OE showed 420 crossover fre-
+tioneffectappliesonlytoClassIcrossovers,asinfancmzip4double quenciesforparticularCol/Ctheterozygositycombinationssimilarto
+mutants,astrongdecreaseincrossoverfrequencyintheheterozygous the ones observed in the single msh2 mutant, though all the lines
+regionwasobserved48.Toinvestigatethegeneticbasisofthisdistinct showedincreasesincrossovers(compareFig.4bande).Inaddition,
+crossover response to interhomolog polymorphism, we measured HEI10 overexpression was not able to increase crossover frequency
+crossover frequency in plants with different patterns of hetero- abovethelevelobservedinmsh2fancmzip4triplemutants(Fig.4c).
+zygosity.Forthispurpose,weusedCol/Ctrecombinantlines(whereCt AltogethertheseresultsconfirmthatHEI10hasnoroleincrossover
+standsfortheA.thalianaaccession,Catania),whichdifferinthehet- formationoutsidetheClassIpathway.
+erozygosity pattern along chromosome 3. We measured crossover
+frequency in the 420 interval, which is also located on chromo- Thepericentromereofchromosome3showsMSH2-
+some348. independentcrossoverinhibitionwhenheterozygous
+Four Col/Ct heterozygosity combinations were analysed: (i) Wedecidedtotestifmsh2isabletoincreasefancmzip4crossover
+“HOM420-HOM”thatareCol/Colhomozygousthroughoutthegenome, frequencyinthepolymorphicpericentromericregions.Tothisend,we
+(ii) “HET420-HET” that are Col/Ct heterozygous throughout the gen- backcrossedmsh2,fancmzip4andmsh2fancmzip4mutationstothe
+ome,(iii)“HET420-HOM”wherethe420regionisCol/Ctheterozygous CTL-3.9FTL67(hereafter3.9),inwhichthemarkedintervalspansthe
+andtheremainderofchromosome3isCol/Colhomozygousand(iv) centromereandpericentromereofchromosome3.WeobtainedHOM-
+“HOM420-HET”where420isCol/Colhomozygousandtheremainderof HOM3.9(Colhomozygousthroughoutthegenome),HET-HET3.9(Col/Ct
+chromosome3isCol/Ctheterozygous(Fig.4a).The420indexusedin heterozygousthroughoutthegenome)andHET-HOM3.9(Col/Cthet-
+thelinenameindicatesthelocationofthe420intervalinthehomo- erozygousinthefirst5Mbofthechromosome3,butColhomozygous
+zygous(HOM)orheterozygous(HET)region. throughout the remainder of the chromosome, including the 3.9
+Weobservedaveryhighrecombinationfrequency(~30–40cM)in interval),linesinmutantandwild-typebackgrounds.The3.9indexin
+thefancmzip4mutantwheneverthe420regionwashomozygous,and thelinenameindicatesthelocationofthe3.9intervalintheHOMor
+low(~11–18cM)whenever420washeterozygous(Fig.4b,c),whichis HETregions.Thelocationofthe3.9intervalwithrespecttothepattern
+consistentwithpreviousobservations48.Whenweadditionallyinacti- ofheterozygosityintheselinesisshownonFig.4a.
+vatedtheMSH2geneintheselines,obtainingthetriplemutantsmsh2 Inwild-type3.9lines,crossoverswerehigherinHET-HET3.9thanin
+fancmzip4,420crossoverfrequencyforHET420-HOM(24.0cM)and HOM-HOM3.9 (20.24 and 17.44cM, respectively; Welch’s t test
+HET420-HET(27.8cM)significantlyincreasescomparedtotheircoun- P=1.5×10−3;Fig.4f),whichisconsistentwithpreviousobservations
+terpartsinthefancmzip4background(Welch’sttestP=1.1×10−13and thatCol/Colinbredshavearelativelylowcrossoverfrequencyinthe
+P<2.2×10−16,respectively),whilecrossoverfrequencywasunchanged pericentromericregions40.HET-HOM3.9lines,wherethe3.9intervalis
+fortheHOM420-HETandHOM420-HOMlines.Thisobservationshows in the homozygous region, while the 420 interval is heterozygous,
+thatClassIIcrossoversarerepressedbyMSH2intheheterozygous showed a decrease of 3.9 crossover frequency compared to HOM-
+(polymorphic)regionsbothinfullhybrids(HET420-HET)andinlines HOM3.9(15.74cM,P=9.6×10−3;Fig.4f).Thisdecreaseisduetocross-
+withanalternatingpatternofpolymorphism(HET420-HOM)(Fig.4c). overredistributionfromthehomozygousregionspanning3.9interval,
+The increase in 420 crossover frequency in msh2 fancm zip4 totheheterozygoussub-telomericregion,whichisconsistentwiththe
+HET420-HET is also significant compared to its wild-type HET420-HET hetero-/homozygosityjuxtapositioneffect48.
+counterpart(Welch’sttestP<2.2×10−16)(Fig.4b,c).However,both In the msh2 background, we observed that 3.9 crossover fre-
+theHET420-HETandHET420-HOMlinesinmsh2fancmzip4remainlower quencyissignificantlylowerinHET-HET3.9thaninHOM-HOM3.9back-
+recombiningin420thanHOM420-HOMandHOM420-HETinmsh2fancm grounds(14.30and18.47cM,P=2.8×10−4),whereasHOM-HOM3.9was
+zip4,indicatingthatgeneticorepigeneticfactorsremainsthatlimitthe notdifferentfromHET-HOM3.9(Fig.4f).ThisshowsthatwhenMSH2is
+formation of crossovers in the heterozygous state (Fig. 4c). This is inactive, crossover recombination is inhibited within the pericen-
+consistentwithaMSH2-independenteffectofDNApolymorphismon tromereswhentheyareheterozygous.Onepossibilityisthatthisis
+ClassIIcrossoverformation. triggered by a high number of mismatches formed during inter-
+We created combinations carrying only fancm or msh2 fancm homolog strand invasion, because the pericentromeres are sub-
+mutations, thus having both active Class I and increased Class II stantially more polymorphic than distal regions68. Alternatively,
+crossovers (Fig. 4d). As expected, 420 crossover frequency for the differencesinchromatinstatesbetweenColandCtaccessionswithin
+juxtaposition lines in fancm is the intermediate of frequencies pericentromeresmayberesponsible69.
+NatureCommunications|( 2023)1 4:6716 6
+
+=== Page 7 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+Fig.3|RelationshipbetweenSNPdensityandcrossoverfrequencyindifferent crossoverfrequencyinamultiplemutantcarryingmsh2mutationanditscoun-
+mutantbackgrounds.aCrossoverfrequencyasafunctionofSNPdensity(SNPs/ terpartwithfunctionalMSH2(ΔcM)wasplottedinrelationshiptoSNPdensity
+kb)inwild-typeCol/Lerplants.CrossoversnormalisedbythenumberofF2indi- (SNPs/kb).Trendlineswerefittedinggplot2usingLocalPolynomialRegression
+vidualsandSNPdensityin100kilobase(kb)adjacentwindowswerecalculatedfor Fitting(loess)withtheformulay~x.TheratiobetweenClassI(blue)andClassII
+eachpopulationandrankedintopercentilesaccordingtoSNPdensity.b–gThe (orange)crossovers,estimatedbasedongenome-widecrossovermappingforeach
+differencebetweencrossoverfrequencyinamutantandwildtype(ΔcM)was backgroundisprintedinset.Dataforwildtype,msh2andrecq4fromrefs.41,49,66,
+plottedinrelationshiptoSNPdensity(SNPs/kb).h–iThedifferencebetween respectively.SourcedataareprovidedasaSourceDatafile.
+NatureCommunications|( 2023)1 4:6716 7
+
+=== Page 8 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+For any of the heterozygosity combinations in the fancm zip4 confirmspreviousobservationsthatamutationintheFANCMgeneis
+doubleandmsh2fancmzip4triplemutantstested,wedidnotobserve unable to restore crossovers in the heterozygous pericentromeric
+asignificantincreasein3.9crossoversrelativetowildtype(Fig.4f,g). regionswhentheClassIpathwayismutated48.However,italsoreveals
+Inbothfancmzip4andmsh2fancmzip4,3.9crossoversinthelines thatthisinabilityofClassIIcrossoverstobeformedinpolymorphic
+differing in the pattern of heterozygosity is very similar to that regionsinfancmmutantsismainlyMSH2-independent.Theseresults
+observedinthemsh2mutant(comparewithFig.4f),butthedecrease are consistent with our genome-wide data for the Col/Ler hybrids,
+inHET-HET3.9relativetoHOM-HOM3.9andHET-HOM3.9isstronger.This whichalsoshowrelativelylowcrossoversinpericentromeres(Fig.2e).
+NatureCommunications|( 2023)1 4:6716 8
+
+=== Page 9 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+Fig.4|MSH2-dependentandindependentcrossoverredistributioninresponse fancm.eAsin(b),butforHEI10-OE,msh2HEI10-OEandmsh2fancmzip4HEI10-OE
+toheterozygositypattern.aIdeogramsofchromosome3inlinesdifferingin (onlyHET-HETandHET-HOMgenotypes).f3.9crossoverfrequency(cM)inthe
+heterozygositypattern.GreycorrespondstoColwhilebluecorrespondstoCt HOM-HOM,HET-HETandHET-HOMgenotypesshownina,ineitherwildtypeor
+genotype.Locationoffluorescentreportersdefiningthreedifferentintervals(420, msh2.Aboxplotisdefinedasin(b).gAsin(f),butforfancmzip4andmsh2fancm
+3.9andCEN3)areindicatedtogether,forsimplicity.b420crossoverfrequency(cM) zip4.Underlinedisthehomo-orheterozygositystateofthe3.9interval.hCEN3
+intheHOM-HOM,HET-HET,HET-HOM,HOM-HETgenotypesshownin(a),ineither crossoverfrequency(cM)intheHOM-HOM,HET-HET,HET-HOM,HOM-HETgen-
+wildtypeormsh2.Underlinedisthehomo-orheterozygositystateofthe420 otypesshownin(a),ineitherwildtypeormsh2.Aboxplotisdefinedasin(b).
+interval.Thecentrelineofaboxplotindicatesthemean;theupperandlower Underlinedisthehomo-orheterozygositystateoftheCEN3interval.Eachdot
+boundsindicatethe75thand25thpercentiles,respectively.Eachdotrepresentsa representsameasurementfromapoolof5–8individuals.Thenumbersofpoolsare
+measurementfromoneindividual.Thenumbersofindividualsarealsoindicated indicatedbelowtheboxplots.Datain(b)fromref.49Sourcedataareprovidedasa
+belowtheboxplots.Thetwo-sidedPvalueswereestimatedbyWelch’sttest.cAsin SourceDatafile.
+(b),butforfancmzip4andmsh2fancmzip4.dAsin(b),butforfancmandmsh2
+Weconfirmedtheseresultsformsh2usingtheCEN3FTLinterval, locally, close to the border between the homozygous and hetero-
+whichalsohasapericentromericlocationandpartiallyoverlapswith zygousregions.
+CTL-3.9(Fig.4a).InthecaseofCEN3,recombinationismeasuredby To investigate how MSH2 influences crossover distributions in
+segregationoffluorescentreportersexpressedinthepollen,therefore differentheterozygositycontexts,webackcrossedtheeightFTLsto
+it is specific for male meiosis63,70. These results are consistent with themsh2knock-outmutant.Comparisonsbetweenmsh2HOM-HOM
+thoseobservedfor3.9,exceptthatthedecreaseinmsh2HET-HETCEN3 (inbreds) and (HET-HET) hybrids revealed that only the pericen-
+recombination relativeto msh2 HOM-HOMCEN3 is stronger (compare tromericinterval‘H’showedsignificantdifferencesincrossoverfre-
+msh2 data on Fig. 4f and h; 4.3 and 11.06cM, respectively quency(P=9.5×10−5;Fig.5eandSupplementaryFig.6).Thismaybe
+P=4.6×10−10).Thismayberelatedtothemoredistalizedcrossover duetopotentialstructuralvariationsbetweenColandCtwithinthe
+frequencies observed in Arabidopsis male meiosis than in female pericentromeres.Crossoverdistributiondoesnotdifferbetweenmsh2
+meiosis(i.e.,crossoverfrequencyishigherinsub-telomericregionsin HET-HOM and HET-HET outside this region (Fig. 5f). However, we
+malemeiosiscomparedwithfemale)71,72. observed a significant increase in crossover frequencyin HET-HOM
+AltogethertheseresultsshowthatMSH2iseffectiveatstimulating versus HOM-HOM in the ‘F’ interval in msh2 (P=8.3×10−4; Fig. 5g),
+ClassIcrossoversinthepericentromericregionswhentheyarehet- whichisoppositetowildtype(P=1.7×10−5;Fig.5d).Overall,ourdata
+erozygous.Incontrast,non-interferingClassIIcrossoversthatformin show that the differences in crossover distributions between lines
+theabsenceofFANCMcannotbeformedinthepolymorphicregions differinginstatusandpatternofheterozygosityaremuchsmallerin
+nearthecentromere,whetherMSH2isactiveornot. msh2thaninwildtype.
+In conclusion, our analyses confirm that the chromosomal
+Crossoverredistributionalongthechromosomearmsin crossover distribution is similar in hybrids and inbreds, as recently
+responsetothepatternsofheterozygosity suggestedbygenome-wideanalysis40.Onlytheintroductionofahet-
+One of the advantages of using reporter systems for measuring erozygous chromosomal segment into an otherwise homozygous
+crossoverfrequencyisthattheyallowustostudyrecombinationin chromosome causes a drastic local redistribution of crossover
+bothhybridandotherwiseinbredcontexts.WedecidedtouseFTLsto recombination,andthiseffectisMSH2-dependent.Thisdemonstrates
+investigate whether interhomolog polymorphism-dependent cross- thatMSH2hasastimulatingeffectonClassIcrossoversinresponseto
+overredistribution(i.e.,theheterozygosity/homozygosityjuxtaposi- interhomolog polymorphism, primarily in the immediate boundary
+tioneffect48)isuniformalongheterozygousregions.Forthispurpose, betweenheterozygousandhomozygousregions.However,inthecase
+weusedasetofeightadditionalFTLsthatcoverthelong(left)armof of a gradual decrease in polymorphism density, which exists in
+chromosome3(Fig.5aandSupplementaryTable2)67.Wepreviously hybrids,theeffectisweak.
+generatedlineswithHET-HET,HOM-HOMandHET-HOMhomo-/het-
+erozygositycombinations along thischromosome armusing Col/Ct Crossoverinterferenceismaintainedbothinmsh2hybridsand
+accessions(Fig.5a)48,49. inbreds
+Wefirstcomparedthedistributionofcrossoversalongthearmin Linkedfluorescentreportersexpressedinpollencanbeusedtolocally
+hybrids (HET-HET)versusinbreds (HOM-HOM) (Fig. 5b and Supple- measure crossover interferencein adjacent intervalsrepresented as
+mentaryFig.6).Weobservedaslightthoughsignificantincreasein coefficientofcoexistence(1–CoC)63,73.Thisprovidesanopportunity
+HET-HET crossover frequency in the centromere-proximal regions tocomparethestrengthofinterferencebothinhybridsandinbreds,
+withaconcomitantreductioninthearm(Fig.5b).Thischangecorre- either in wild-type or msh2 backgrounds (Supplementary Fig. 7).
+spondstotheeffectsrecentlydescribedinagenome-widecomparison Consistentwithpreviousreports48,weobservedthatinterferenceis
+of Col/Col quasi-homozygous lines (with a low number of markers strongerinhybridsthanininbreds(SupplementaryFig.7c).Incon-
+introducedbymutagenesis)withCol/Lerhybrids40.IntheHET-HOM trast, interference remained unchanged in both msh2 inbreds and
+line,wherethedistalregionsofthechromosomewasheterozygous, hybridsrelativetothevaluesmeasuredforwildtype(Supplementary
+whiletherestofthechromosomewashomozygous,therewasastrong Fig. 7c). This shows that although the presence of interhomolog
+increaseinthecrossoverfrequencyintheHETregioncomparedto polymorphismincreasesthestrengthofcrossoverinterference,this
+both HOM-HOM and HET-HET, but only at the HET-HOM border effect is not dependent on the detection of mismatches
+(intervalsDandpartlyE,whichis~2MbfromtheHOM/HETborder; involvingMSH2.
+Fig. 5c, d and Supplementary Fig. 6). As expected, this crossover
+increasewasattheexpenseofadecreaseintheneighbouringHOM Discussion
+region(intervalsFtoHonFig.5c,d).Interestingly,astatisticallysig- Inwild-typeA.thaliana,theZMMpathwaythatcreatesClassIcross-
+nificantdecreasewasobservednotonlyintheimmediatevicinityof over is dominant, while Class II crossovers are rare and therefore
+theHET/HOMborder,butoveralongerregionofthechromosome, insufficient to secure balanced segregation of chromosomes in
+includingthe“H’pericentromericinterval,whichstarts3.47Mbfrom meiosis74,75. To investigate the differences between the effect of
+theHET-HOMbreakpoint(Fig.5c,d).Theseresultsindicatethatthe interhomolog polymorphism on both crossover classes, we used
+increaseincrossoverfrequencyinthejuxtapositioneffectoccursonly mutants in which Class II is increased (fancm and recq4), and in
+NatureCommunications|( 2023)1 4:6716 9
+
+=== Page 10 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+conjunctionwiththezip4mutationthatblocksClassIcrossovers20,23,24. explanationforthisisthatinterhomologpolymorphismblocksClassII
+Itshouldbenoted,however,thatitisnotentirelycertainwhetherClass crossovers6,24. Indeed, the combination of the fancm zip4 mutation
+IIcrossoversformed inthefancmand recq4mutantsbehave inthe withthemsh2mutationresultedinanincreaseinfertility,butnotto
+samewayaswild-typeClassIIcrossovers. the level observed in wild type (Fig. 1). Therefore, we performed
+Previousstudieshaveshownthatwhilecombinationoffancmand genome-wide crossover analysis for fancm zip4, msh2 fancm zip4,
+zip4 mutations leads to normal fertility in inbred backgrounds, recq4andmsh2recq4Col/Lerhybrids.Thisrevealedthatmsh2muta-
+repeating this experiment in hybrids results in sterile plants24. An tionsinvariablyleadtoincreasesinClassIIcrossovernumbers(Fig.2),
+NatureCommunications|( 2023)1 4:6716 10
+
+=== Page 11 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+Fig.5|Crossoverdistributionacrossthechromosomearminresponseto b–dComparisonofmeancrossoverfrequency(cM/Mb)ineightintervalsalongthe
+polymorphism.a(upperpanel)LocationofeightFTLintervalsacrosstheArabi- chromosomearmininbred(HOM-HOM)vs.hybrid(HET-HET)(b),hybridvs.
+dopsischromosome3showninadditionto420andCEN3intervals.Fluorescent recombinantline(HET-HOM)(c)andinbredvs.recombinantline(d).Rectangles
+reportersareindicatedbytickmarksandarrowheadswithcolourscorresponding representthelengthoftheintervals,intervalnamesasin(a).Thenumbersof
+toeGFP(green),dsRed(red)andeYFP(yellow).Capitalletters‘A’–‘H’wereused individualsusedtocalculatethemeansareindicatedatthetopandhighlightedin
+insteadoftheoriginalFTLnames(indicatedonthetop),forsimplicity.Theviolet thecolourcorrespondingtothegivengenotype.One-wayANOVAwithTukeyHSD
+andlightblueshadingrepresents‘HET’and‘HOM’regionsinHET-HOMline, wasusedtocalculatestatisticalsignificance.Notsignificantvalueswerenotshown.
+respectively.Geneticallydefinedcentromere95isindicatedasgreycircle.(lower TherelativepercentageincreaseintheintervalDcrossoverfrequencyisindicated
+panel)Ideogramsofchromosome3showingheterozygositypatterninlinesusedin inred.e–gAsin(b–d),butforthemsh2mutant.Sourcedataareprovidedasa
+(b–g).GreycorrespondstoColwhilebluecorrespondstoCtgenotype. SourceDatafile.
+Fig.6|ModelsshowingtheimpactofDNApolymorphismoncrossoverfor- Alternatively,MSH2candirectlystimulateMUS81-dependentcrossoverformation
+mationduringArabidopsismeiosis.aTworecombininghomologousDNA (notshown).bTworecombininghomologuesaredepictedwithgreyandblue
+moleculesaredepictedingreyandblue,overaregionofseveralkilobases.Fol- coloursrepresentingsequencedivergence.MSH2complexesscanDNAtodetect
+lowingDSBformationonthegreymolecule,resectionoccurstoform3’-single- mismatchesinheteroduplexes.Ininbreds,whentherearenomismatches,the
+strandedDNA.ThisssDNAundergoesstrandinvasionintothehomologousmole- positionofcrossoversisdeterminedmainlybythechromatinstructure.Inhybrids,
+cule,formingadisplacementloop.MSH2heterodimersdetectmismatchesatthe themismatchesalongtheentirechromosomelengthtriggerafairlyevendis-
+invasionsite.Twoscenariosareproposedforthesituationwhenmismatchesare tributionofmismatch-boundMSH2complexes,which,combinedwithinter-
+detected:(i)MSH2promotesZMMpathwayleadingtoClassIcrossover,or(ii) ference,alsoresultsinClassIcrossoverplacementdeterminedmainlyby
+MSH2recruitsorstimulatesDNAhelicases,includingFANCMandRECQ4,resulting chromatin.However,thepresenceofasingleheterozygousregiononanotherwise
+inD-loopdisplacementandnon-crossoverrepair.Intheabsenceofmismatchesor homozygouschromosomeresultsinalocalconcentrationofmismatch-bound
+MSH2,MUS81endonucleaserepairstheDSBviaClassIIcrossoverornon-crossover. MSH2complexesthatstimulateClassIcrossoverintheheterozygousregion.
+indicating that MSH2, presumably via binding mismatches during AlthoughwedonothavemutantsinwhichonlytheZMMpathway
+interhomolog strand invasion, blocks Class II crossover either by isactive,theClassIcrossoverspredominatebothinwildtypeandin
+recruitingFANCMandRECQ4,orbylimitingMUS81activity(Fig.6a). msh22,3,8,28. Our genome-wide analyses showed a limited effect of
+In budding yeast, MSH2 complexes recruitSGS1, the RECQ4 homo- polymorphismonClassIcrossoverdistributions(Figs.2and3,ref.49),
+logue,toheteroduplexes,thuspreventscrossoverrepairinsomatic whichisconsistentwithpreviousobservations40.Usingreporterlines
+cells76,77.Interestingly,inbothfancmandrecq4,themsh2mutationis covering the entire left arm of chromosome 3 we showed that the
+unabletoforceClassIIcrossoversinregionswithhighpolymorphism differencesbetweeninbredsandhybridsaresmall(Fig.5).However,
+density (Fig. 3).This suggests thatDNA polymorphismalso inhibits thejuxtapositionoftheheterozygousandhomozygousregionscauses
+ClassIIcrossoversinanMSH2-independentmanner,possiblylimiting aMSH2-dependentredistributionoftheClassIcrossovertowardsthe
+thestabilityofD-loopsduringstrandinvasion. former, regardless of the chromosomal location48,49 (Figs. 4b, f, h
+In addition, we investigated how MSH2 inactivation affects the and5).Recently,weshowedthatthisappliesnotonlytolargechro-
+distributionofClassIIcrossoverswhenthesamechromosomefrag- mosomalregions,butalsotoindividualrecombinationhotspots(i.e.,
+mentiseitherhomozygousorheterozygous.Thisallowstheelimina- regions of a few kilobases in size showing elevated crossover
+tion of other effects besides polymorphism, including DNA frequency)50.ThisisconsistentwithapositiveroleofMSH2onClassI
+methylation and chromatin state. We confirmed that FANCM- crossoverinresponsetointerhomologpolymorphismprimarilyinthe
+associatedClassIIcrossoversarestronglyrepressedwhentheregion situationofalocalchangeofpolymorphismdensityalongthechro-
+isheterozygousandmsh2mutationonlypartiallyrestoresrecombi- mosome.Inlinewiththis,invitroassaysshowthatyeastMSH2com-
+nationactivity (Fig. 4).At the centromere-proximalregion in a het- plexes stimulate MLH1-MLH3, the major endonuclease in the ZMM
+erozygous state, msh2 is unable to increase Class II crossover pathway78.
+frequency,remainingtwofoldlowerthanwhenthisregionishomo- However, Arabidopsis hybrids naturally have regions of higher
+zygous (Fig. 4f–h). Again, this confirms our observation that poly- andlowerinterhomologpolymorphismdensity(Fig.2dandSupple-
+morphisminhibitsClassIIcrossoversinaMSH2-independentmanner. mentary Fig. 4). This raises the question of why we don’t observe
+NatureCommunications|( 2023)1 4:6716 11
+
+=== Page 12 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+significant crossover redistribution between inbreds and hybrids?A usedforgenotypingofmutantlinesaredescribedinSupplementary
+possibleexplanationmaybethelimitedavailabilityofMSH2hetero- Table1.
+dimers.Inhybrids,theSNPdensitymaybehighenoughthatnotall
+mismatches can be bound simultaneously by MSH2 complexes. As Genotyping-by-sequencinglibrarypreparation
+crossoverinterferenceremainsatasimilarlevelinwildtypeandmsh2, DNAwasextractedfromleavesofF plantsobtainedfromCol×Ler
+2
+tightcrossovercontrolismaintained(SupplementaryFig.7,ref.49).As cross.DNAextractionwasperformedasdescribed64andthequalityof
+a consequence, other factors, such as chromatin structure or DNA theDNAwascheckedin1%agarosegel.Tagmentationwasperformed
+methylation,maybecomedominant,whilepolymorphism-dependent bymixing1µLof5ng/µLoftheDNAwith1µLofTagmentationBuffer
+changesincrossoverdistributionarerelativelysmall(Fig.5b,ref.40). (40mM Tris-HCl pH=7.5, 40mM MgCl2), 0.5µL of DMF (Sigma),
+Onthecontrary,whenonlya single chromosomalregion is hetero- 2.35µLofNuclease-freewater(ThermoFisher)and0.05µLofloaded,
+zygousandtherestofthegenomeishomozygous,MSH2saturation in-houseproducedTn5.LoadingTn5withtheannealedlinkeroligo-
+occursinthisheterozygousregiontriggeringastronglocalcrossover nucleotides was previously described85. The tagmentation step was
+stimulation(Fig.6b).Similarly,inahomozygousregiononanother- carriedoutat55°Cfor2minandthenstoppedbyadding1µL0.1%SDS
+wise heterozygous chromosome, the absence of MSH2 results in a and incubating at 65°C for 10min. Amplification of the tagmented
+decreaseincrossovers.Thishypothesisisconfirmedbythefactthat DNAwasperformedusingtheKAPA2GRobustPCRkit(Sigma)and
+wedonotobservemanydifferencesincrossoverdistributionbetween customP5andP7indexingprimers.Eachsamplewasamplifiedwith
+the tested lines differing in patterns of heterozygosity in msh2 the unique set of P5 and P7 primers as described41. The successful
+(Fig.5e–g). librarieswerepooledandsizeselectedin2%agarosegel,afterwhich
+Our results show that the two crossover pathways exhibit dra- DNAfragmentsinarangeof400–700bpwereexcisedandextracted
+matic differences in response to interhomolog polymorphisms and usingGelExtractionKit(A&ABiotechnology)Thequalityandquantity
+that the effect of MSH2 complexes on these pathways is opposite of the libraries were verified with TapeStation system (Agilent) and
+(Fig.6a).Theobserveddifferencesarelikelyrelatedtodifferentbio- Qubit 2.0 fluorometer. Paired-end sequencing of libraries was per-
+logicalfunctionsofthetwopathways.TheZMMpathwayleadstothe formedonHiSeqX-10instrument(Illumina).
+formationofClassIcrossoverandisdedicatedexclusivelytomeiotic
+recombination during gamete formation. As sexual reproduction Genotyping-by-sequencing(GBS)bioinformaticsanalysis
+involves mixing genetic material from non-identical parental indivi- ToidentifySNPswithinfancmzip4,msh2fancm,msh2fancmzip4and
+duals,thedetectionofpolymorphismsinthispathwaycannotblock msh2recq4Col×LerF populations,demultiplexedpaired-endforward
+2
+crossovers. Moreover, biasing crossovers to regions that differ and reverse reads have been pooled and aligned to Col-0 genome
+betweenindividualsallowsfortheformationofnewalleliccombina- referencesequencewithuseofBowTie286.ResultingBAMfileshave
+tions. Thisis different for ClassII crossovers, whichare formed via beensortedandindexedwithuseofSAMtoolsv1.287.SNPswerecalled
+pathways that are shared with DNA repair in somatic cells, where usingSAMtoolsandBCFtools88.Subsequently,individualsequencing
+recombination between non-identical sequences threatens genome librarieshavebeenalignedtoCol-0genomereferencesequencewith
+stability79,80. Therefore, the detection of mismatches blocks Class II defaultparametersinBowTie2andcomparedtothepreviouslygen-
+crossoverrepair,leadingtoheteroduplexrejectionandnon-crossover eratedSNPlistwithSAMtoolsandBCFtools.Later,theresultingtables
+repair. ofSNPshavebeenfilteredtokeeponlySNPswithhighmappingquality
+Alackofmeioticrecombinationisoneofthecausesofinfertility (>100) and high coverage (>2.5×) in R. Individual libraries with less
+indivergenthybrids81,82.Ourresultsindicatethattheinactivationofthe than100,000readswerediscardedfromtheanalysis.Tocallcross-
+mismatchdetectionsystem,incombinationwiththeinactivationof oversTIGERpipelinehasbeenusedonfilteredfiles64.Asummaryof
+anti-recombination factors, enables an increase in the frequency of GBS results is presented in Supplementary Table 3. To investigate
+ClassIIcrossoverinpolymorphicregions.Asimilareffectwasrecently crossoverdistribution,crossoverfrequencieshavebeenbinnedinto
+reportedinhybridsbetweendivergedSaccharomycesspecies83.The scaledwindowsandsummedacrosschromosomearms.
+useofsuchanapproachmayallowbreakageofreproductiveisolation Foranalysisoftherelationshipbetweencrossoverrecombination
+betweenplantspecies,wherethelimitationisDNAdivergence,which andSNPdensity,thegenomewasdividedinto100kbnon-overlapping
+preventstheexchangeofgeneticmaterial. windowsandforeachofthemSNPdensitywasdeterminedbasedon
+publishedCol/Lerpolymorphismdata89.Thecrossoverfrequencyper
+Methods eachwindowwasnormalisedtothenumberofanalysedindividuals.
+Growthconditionsandplantmaterial Thisresultedin1191windows,whichweresortedaccordingtotheSNP
+Plantsweregrownincontrolledenvironmentchambersat21°Cwith densityandgroupedinto99groups,sothateachgroupconsistedof12
+longday16/8hlight/darkphotoperiodswith70%humidityand150- windowswithasimilarpolymorphismlevel(SupplementaryFig.5).For
+μmollightintensity.Priortogerminationseedswerekeptfor48hin eachSNPdensitygroupcrossovernumberwerecalculatedbasedon
+thedarkat4°Ctostratifygermination. GBSdataandnormalisedtothesamplesize.Thecrossovernumber,or
+The msh2-1 T-DNA insertion line (SALK_002708) and Arabi- a difference between crossover number for different backgrounds
+dopsisaccessionsCol,LerandCtwereobtainedfromtheNotting- wereplottedforeachSNPdensitygroupagainstSNPdensity.Trend
+hamArabidopsisStockCentre(NASC).Themsh2-2,msh2-3,msh2-4, lineswerefittedinggplot2usingLocalPolynomialRegressionFitting
+msh2-5(inCol/Ctrecombinantlines)andmsh2-6(inLer−0)deletion (loess)withtheformulay~x.
+mutants were previously generated in our laboratory via CRISPR/
+Cas9mutagenesis49,50,aswellasLerzip4-3mutantgeneratedinthis CrossoverfrequencymeasurementusingFTLseed-based
+study.The HEI10-OE line correspondsto transgenic line “C2”, pre- system
+viouslydescribedinref.16.Formeasuringrecombinationfrequency Crossover rate measurements using seed-based system were per-
+fluorescence-taggedlineswereused:420(kindlyprovidedbyAvra- formed as described previously48,90. Briefly, pictures of seeds were
+ham Levy62), Cen3 and I3bc (kindly provided by Gregory acquired using epifluorescent microscope in bright field, ultraviolet
+Copenhaver63),CTLs3.9,3.13,2309-1,3090,3092,2696,2697,2698 (UV) + dsRed filter, and UV+GFP filter. The images were later pro-
+(kindlyprovidedbyScottPoethig67).TheColmutantsfancm-1,zip4-2, cessed by CellProfiler software91 to identify seed boundaries and to
+recq4a-4, recq4b-2 and the Ler mutants recq4a and fancm-10 were assign a dsRed and eGFP fluorescence intensity value to each seed
+kindly provided by Raphael Mercier20,23,57,84. All primer sequences object.Thresholdsbetweenfluorescentandnon-fluorescentseedwere
+NatureCommunications|( 2023)1 4:6716 12
+
+=== Page 13 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+set manually using fluorescence histograms for each colour. The frequency measurements in FTLs, with the exception of interval A
+crossover frequency is calculated as cM = 100 × (1–(1−2(NG+NR)/ (2309-1)inthemsh2backgroundinHET-HET,whereonlythreeindi-
+NT)/2),whereNGisthenumberofgreenaloneseeds,NRisthenumber vidualswereused,andintervalE(2697)inthemsh2background,where
+ofredaloneseeds,andNTisthetotalnumberofseeds. four individuals were used (Supplementary Fig. 6). The number of
+replicateswasdictatedsolelybytheavailabilityofmaterial.Nodata
+CrossoverfrequencyandinterferencemeasurementsusingFTL were excluded from the analyses. For each biological replicate, the
+pollen-basedsystem crossoverfrequencywasmeasuredbasedonthesegregationof~1500
+Samples for flow cytometry analysis were prepared as described to~2500seeds(seed-basedsystem)andfrom~8000to~40,000pollen
+previously73.Inflorescencesfrom5-8individualplantswerepooledfor grains(pollen-basedsystem).Thesamplesizeresultedfromthenum-
+eachexperimentalvariant,withatleastthreebiologicalreplicates.The berofseedsproducedbyanindividualplantortheamountofpollen
+flow cytometry was performed on Guava easyCyte 8HT Cytometer extracted,andissimilartoanalogousanalysespublishedpreviously.
+(Millipore). The samples were analysed using GuavaSoft 3.3 pro- For genome-wide crossover distribution, the analysis was per-
+gramme(Millipore).Obtainedeventswereseparatedbasedonforward formedbasedononerandomlyselectedF individualpereachgeno-
+1
+and side scatter and hydrated pollen was gated to exclude deador type,forwhich175to279F individualsweresequenced.Thissample
+2
+damaged material. For crossover frequency measurements in CEN3 size was estimated based on previously published studies were the
+intervaltheeventsweregatedintofourclassesbasedontheirfluor- effectofF populationsizeonthefidelityofreproducingthecrossover
+2
+escenceemissionsignals:red(R),yellow(Y),double-colour(RY)and distributionwasevaluated41,49,64.UptotenF samplespergenotype
+2
+non-colour(N).Crossoverfrequency(cM)wascalculatedas100×(Y/ were eliminated from the final analyses due to the low number of
+(Y+RY)). For I3bc interval crossover interference measurements sequencingreads(lessthan100,000reads).
+eventsweredividedintoeightclasses.I3bandI3cgeneticdistances
+werecalculatedbydividingthesumofrecombinantgametesinpar- Reportingsummary
+ticularintervalbythetotalnumberofpollengrains.Crossoverinter- Further information on research design is available in the Nature
+ference was calculated by counting the coefficient of coincidence PortfolioReportingSummarylinkedtothisarticle.
+(CoC), which is the ratio between the expected and the observed
+double crossover (DCO) number. The expected DCO frequency is Dataavailability
+obtainedbydividingbyhundredthsthegeneticdistancesinI3bandI3c Alldatageneratedforthisstudyareincludedinthepublishedversion
+intervalsandfurthermultiplyingthembythetotalnumberofpollen ofthearticle,oritssupplementarydatafiles.TheGBSsequencedata
+grains. The observed DCO is the sum of pollen grains that have generated in this study (for msh2 fancm, msh2 fancm zip4, msh2
+experiencedadoublecrossover(B-Rand-Y-classes).Interferenceis recq4abandfancmzip4)havebeendepositedintheNCBISequence
+thencalculatedasfollows:1−CoC. Read Archive (SRA) under the BioProject accession codes
+PRJNA952840.RawGBSdataforthewild-typeCol×LerF population
+2
+CRISPR/Cas9mutagenesisofZIP4inLer−0 weredownloadedfromArrayExpressE-MTAB-816541.RawGBSdatafor
+CRISPR/Cas9 mutagenesis on Arabidopsis plants was performed recq4Col×LerF weredownloadedfromArrayExpressE-MTAB-594966.
+2
+according to the protocol92,93. To obtain zip4 mutant line in Ler−0 RawGBSdataformsh2Col×LerF weredownloadedfromArrayEx-
+2
+background, a pair of gRNAs targeted within exon 1 of ZIP4 were press E-MTAB-825249. The Col-0 TAIR10 reference genomeisdown-
+designed.AvectorcontainingtheZIP4gRNApairundertheU3andU6 loadedfromtheTAIRdatabase.Thesequencepolymorphismdatafor
+promoters, and a ICU2::Cas9 transgene was used for Agrobacterium the Col/Ler cross used in this study was downloaded from https://
+transformation.TransformantsweregenotypedbyPCRamplification 1001genomes.org/projects/MPIPZJiao2020/index.html. Seed scoring
+with primers flanking the ZIP4 gRNA target sites (Supplementary andpollenscoringrawdatageneratedinthisstudyareprovidedinthe
+Fig. 1a, b). Sanger sequencing was performed to detect deletions— Sourcedatafile.Sourcedataareprovidedwiththispaper.
+mutantswithheritabledeletionscausingaframeshiftinZIP4,andnot
+carrying the CRISPR-Cas9 construct, were identified for further References
+experiments. 1. Villeneuve,A.M.&Hillers,K.J.Whencemeiosis?Cell106,
+647–650(2001).
+Fertilityassays 2. Mercier,R.,Mézard,C.,Jenczewski,E.,Macaisne,N.&Grelon,M.
+Seedsetandsiliquelengthwereassessedfromfivefruits,locatedat Themolecularbiologyofmeiosisinplants.Annu.Rev.PlantBiol.66,
+positions6through10ofthemainstem,ineightplantspergenotype. 297–327(2015).
+Collected siliques were incubated in 70% EtOH for 72h and later 3. Wang,Y.&Copenhaver,G.P.Meioticrecombination:mixingitupin
+photographedinthebrightfieldusingbottomlightsource,enabling plants.Annu.Rev.PlantBiol.69,13.1–13.33(2018).
+seedsetcalculations,whichwereperformedmanually.Siliquelength 4. Barton,N.H.&Charlesworth,B.Whysexandrecombination?Sci-
+wascalculatedusingImageJsoftware94. ence281,1986–1990(1998).
+5. Henderson,I.R.&Bomblies,K.Evolutionandplasticityofgenome-
+Chiasmatacounting widemeioticrecombinationrates.Annu.Rev.Genet.55,
+Genotypes were grown together, and primary inflorescences were 23–43(2021).
+collectedatthesametimefromthreeindividualplantsforeachgen- 6. Ziolkowski,P.A.WhydoplantsneedtheZMMcrossoverpathway?A
+otype.MetaphaseIchromosomespreadpreparationswereprepared snapshotofmeioticrecombinationfromtheperspectiveofinter-
+fromethanol:aceticacid(3:1)fixedmaterial.20cellswereimagedand homologpolymorphism.PlantReprod.36,43–54(2022).
+analysedpereachindividual.Chiasmacountswerebasedontheshape 7. Zelkowski,M.,Olson,M.A.,Wang,M.&Pawlowski,W.Diversityand
+ofbivalents. determinantsofmeioticrecombinationlandscapes.TrendsGenet
+35,359–370(2019).
+Statisticsandreproducibility 8. Lloyd,A.Crossoverpatterninginplants.PlantReprod.36,
+Allexperimentswereconductedunderthesamestandardconditions 55–72(2022).
+(seeGrowthconditions).Threeindividualspergenotypewereusedto 9. Mercier,R.etal.TwomeioticcrossoverclassescohabitinArabi-
+count chiasmata, eight plants per genotype were used for fertility dopsis:oneisdependentonMER3,whereastheotheroneisnot.
+assays,andatleastsixbiologicalreplicateswereusedforcrossover Curr.Biol.15,692–701(2005).
+NatureCommunications|( 2023)1 4:6716 13
+
+=== Page 14 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+10. Holloway,J.K.,Booth,J.,Edelmann,W.,McGowan,C.H.&Cohen, 32. Choi,K.etal.Arabidopsismeioticcrossoverhotspotsoverlapwith
+P.E.MUS81generatesasubsetofMLH1-MLH3-independent H2A.Znucleosomesatgenepromoters.Nat.Genet.45,
+crossoversinmammalianmeiosis.PLoSGenet.4,e1000186(2008). 1327–1336(2013).
+11. Morgan,C.etal.Diffusion-mediatedHEI10coarseningcanexplain 33. Kianian,P.M.A.etal.High-resolutioncrossovermappingreveals
+meioticcrossoverpositioninginArabidopsis.Nat.Commun.12, similaritiesanddifferencesofmaleandfemalerecombinationin
+4674(2021). maize.Nat.Commun.9,2370(2018).
+12. vonDiezmann,L.&Rog,O.Let’sgetphysical—mechanismsof 34. Wijnker,E.etal.Thegenomiclandscapeofmeioticcrossoversand
+crossoverinterference.J.CellSci.134,jcs255745(2021). geneconversionsinArabidopsisthaliana.eLife2,e01426(2013).
+13. Wang,M.etal.ThecentralelementproteinZEP1ofthesynapto- 35. Yelina,N.E.etal.DNAmethylationepigeneticallysilencescross-
+nemalcomplexregulatesthenumberofcrossoversduringmeiosis overhotspotsandcontrolschromosomaldomainsofmeiotic
+inrice.PlantCell22,417–430(2010). recombinationinArabidopsis.GenesDev.29,2183–2202(2015).
+14. Capilla-Pérez,L.etal.Thesynaptonemalcompleximposescross- 36. Shilo,S.,Melamed-Bessudo,C.,Dorone,Y.,Barkai,N.&Levy,A.A.DNA
+overinterferenceandheterochiasmyinArabidopsis.Proc.Natl. crossovermotifsassociatedwithepigeneticmodificationsdelineate
+Acad.Sci.USA118,e2023613118(2021). openchromatinregionsinArabidopsis.PlantCell27,tpc.15.00391
+15. France,M.G.etal.ZYP1isrequiredforobligatecross-overforma- (2015).
+tionandcross-overinterferenceinArabidopsis.Proc.Natl.Acad. 37. Choi,K.etal.NucleosomesandDNAmethylationshapemeiotic
+Sci.USA118,e2021671118(2021). DSBfrequencyinArabidopsistransposonsandgeneregulatory
+16. Ziolkowski,P.A.etal.NaturalvariationanddosageoftheHEI10 regions.GenomeRes.28,532–546(2018).
+meioticE3ligasecontrolArabidopsiscrossoverrecombination. 38. Underwood,C.J.etal.Epigeneticactivationofmeioticrecombi-
+GenesDev.31,306–317(2017). nationnearArabidopsisthalianacentromeresvialossofH3K9me2
+17. Lian,Q.,Jing,J.,Ernst,M.,Grelon,M.&Mercier,R.Jointcontrolof andnon-CGDNAmethylation.GenomeRes.28,519–531(2018).
+meioticcrossoverpatterningbythesynaptonemalcomplexand 39. Fernandes,J.B.,Wlodzimierz,P.&Henderson,I.R.Meiotic
+HEI10dosage.Nat.Commun.13,5999(2022). recombinationwithinplantcentromeres.Curr.Opin.PlantBiol.48,
+18. Kim,J.etal.ArabidopsisHEATSHOCKFACTORBINDINGPROTEIN 26–35(2019).
+isrequiredtolimitmeioticcrossoversandHEI10transcription. 40. Lian,Q.etal.Themegabase-scalecrossoverlandscapeislargely
+EMBOJ.41,e109958(2022). independentofsequencedivergence.Nat.Commun.13,3828(2022).
+19. Oh,S.D.etal.BLMortholog,Sgs1,preventsaberrantcrossing-over 41. Rowan,B.A.etal.Anultrahigh-densityArabidopsisthaliana
+bysuppressingformationofmultichromatidjointmolecules.Cell crossover.Genetics213,771–787(2019).
+130,259–272(2007). 42. Borts,R.H.&Haber,J.E.Meioticrecombinationinyeast:alteration
+20. Crismani,W.etal.FANCMlimitsmeioticcrossovers.Science336, bymultipleheterozygosities.Science237,1459–1465(1987).
+1588–1590(2012). 43. Dooner,H.K.GeneticfinestructureoftheBRONZElocusinmaize.
+21. Knoll,A.etal.TheFanconianemiaorthologFANCMensures Genetics113,1021–1036(1986).
+orderedhomologousrecombinationinbothsomaticandmeiotic 44. Baudat,F.&DeMassy,B.Regulatingdouble-strandedDNAbreak
+cellsinArabidopsis.PlantCell24,1448–1464(2012). repairtowardscrossoverornon-crossoverduringmammalian
+22. Séguéla-Arnaud,M.etal.RMI1andTOP3alphalimitmeioticCO meiosis.Chromosome.Res.15,565–577(2007).
+formationthroughtheirC-terminaldomains.NucleicAcidsRes.45, 45. Cole,F.,Keeney,S.&Jasin,M.Comprehensive,fine-scaledissec-
+1860–1871(2017). tionofhomologousrecombinationoutcomesatahotspotinmouse
+23. Séguéla-Arnaud,M.etal.Multiplemechanismslimitmeiotic meiosis.Mol.Cell39,700–710(2010).
+crossovers:TOP3αandtwoBLMhomologsantagonizecrossoversin 46. Serra,H.etal.Interhomologpolymorphismshapesmeioticcross-
+paralleltoFANCM.Proc.Natl.Acad.Sci.USA112,4713–4718(2015). overwithintheArabidopsisRAC1andRPP13diseaseresistance
+24. Fernandes,J.B.,Seguéla-Arnaud,M.,Larchevêque,C.,Lloyd,A.H. genes.PLoSGenet.14,1–28(2018).
+&Mercier,R.Unleashingmeioticcrossoversinhybridplants.Proc. 47. Dluzewska,J.,Szymanska,M.&Ziolkowski,P.A.Wheretocross
+Natl.Acad.Sci.USA115,2431–2436(2017). over?Definingcrossoversitesinplants.Front.Genet.9,609(2018).
+25. Desjardins,S.D.etal.FANCMpromotesclassIinterferingcross- 48. Ziolkowski,P.A.etal.Juxtapositionofheterozygousandhomo-
+oversandsuppressesclassIInon-interferingcrossoversinwheat zygousregionscausesreciprocalcrossoverremodellingviainter-
+meiosis.Nat.Commun.3,3644(2022). ferenceduringArabidopsismeiosis.eLife4,e03708(2015).
+26. Blary,A.etal.FANCMlimitsmeioticcrossoversinBrassicacrops. 49. Blackwell,A.R.etal.MSH2shapesthemeioticcrossoverlandscape
+Front.PlantSci.368,9(2018). inrelationtointerhomologpolymorphisminArabidopsis.EMBOJ.
+27. deMaagd,R.A.etal.CRISPR/CasinactivationofRECQ4increases 39,e104858(2020).
+homeologouscrossoversinaninterspecifictomatohybrid.Plant 50. Szymanska-Lejman,M.etal.TheeffectofDNApolymorphismsand
+Biotechnol.J.18,805–813(2020). naturalvariationoncrossoverhotspotactivityinArabidopsis
+28. Higgins,J.D.,Armstrong,S.J.,Franklin,F.C.H.&Jones,G.H.The hybrids.Nat.Commun.14,33(2023).
+ArabidopsisMutShomologAtMSH4functionsatanearlystepin 51. Datta,A.,Hendrix,M.,Lipsitch,M.&Jinks-Robertson,S.Dualroles
+recombination:evidencefortwoclassesofrecombinationinAra- forDNAsequenceidentityandthemismatchrepairsysteminthe
+bidopsis.GenesDev.18,2557–2570(2004). regulationofmitoticcrossing-overinyeast.Proc.Natl.Acad.Sci.
+29. Chelysheva,L.etal.Zip4/Spo22isrequiredforclassICOformation USA94,9757–9762(1997).
+butnotforsynapsiscompletioninArabidopsisthaliana.PLoSGenet. 52. Wu,S.Y.,Culligan,K.,Lamers,M.&Hays,J.Dissimilarmispair-
+3,e83(2007). recognitionspectraofArabidopsisDNA-mismatch-repairproteins
+30. Osman,K.,Higgins,J.D.,Sanchez-Moran,E.,Armstrong,S.J.& MSH2·MSH6(MutSα)andMSH2·MSH7(MutSγ).NucleicAcidsRes.
+Franklin,F.C.H.PathwaystomeioticrecombinationinArabidopsis 31,6027–6034(2003).
+thaliana.N.Phytol.190,523–544(2011). 53. Chakraborty,U.&Alani,E.Understandinghowmismatchrepair
+31. Spencer,C.C.A.etal.Theinfluenceofrecombinationonhuman proteinsparticipateintherepair/anti-recombinationdecision.
+geneticdiversity.PLoSGenet.2,e148(2006). FEMSYeastRes.16,1–12(2016).
+NatureCommunications|( 2023)1 4:6716 14
+
+=== Page 15 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+54. Emmanuel,E.,Yehuda,E.,Melamed-Bessudo,C.,Avivi-Ragolsky,N. 76. Myung,K.,Datta,A.,Chen,C.&Kolodner,R.D.SGS1,theSac-
+&Levy,A.A.TheroleofAtMSH2inhomologousrecombinationin charomycescerevisiaehomologueofBLMandWRN,suppresses
+Arabidopsisthaliana.EMBORep.7,100–105(2006). genomeinstabilityandhomeologousrecombination.Nat.Genet.
+55. Tam,S.M.,Hays,J.B.&Chetelat,R.T.Effectsofsuppressingthe 27,113–116(2001).
+DNAmismatchrepairsystemonhomeologousrecombinationin 77. Sugawara,N.,Goldfarb,T.,Studamire,B.,Alani,E.&Haber,J.E.
+tomato.Theor.Appl.Genet.123,1445–1458(2011). Heteroduplexrejectionduringsingle-strandannealingrequires
+56. Manhart,C.M.&Alani,E.Rolesformismatchrepairfamilypro- Sgs1helicaseandmismatchrepairproteinsMsh2andMsh6butnot
+teinsinpromotingmeioticcrossingover.DNARepair.38, Pms1.Proc.Natl.Acad.Sci.USA101,9315–9320(2004).
+84–93(2016). 78. Rogacheva,M.V.etal.Mlh1-Mlh3,ameioticcrossoverandDNA
+57. Girard,C.etal.AAA-ATPaseFIDGETIN-LIKE1andhelicaseFANCM mismatchrepairfactor,isaMsh2-Msh3-stimulatedendonuclease.
+antagonizemeioticcrossoversbydistinctmechanisms.PLoS J.Biol.Chem.289,5664–5673(2014).
+Genet.11,e1005369(2015). 79. Puchta,H.Therepairofdouble-strandbreaksinplants:mechan-
+58. Chen,W.&Jinks-Robertson,S.Theroleofthemismatchrepair ismsandconsequencesforgenomeevolution.J.Exp.Bot.56,
+machineryinregulatingmitoticandmeioticrecombinationbetween 1–14(2005).
+divergedsequencesinyeast.Genetics151,1299–1313(1999). 80. Dorn,A.&Puchta,H.DNAhelicasesassafekeepersofgenome
+59. Elliott,B.&Jasin,M.Repairofdouble-strandbreaksbyhomologous stabilityinplants.Genes10,1028(2019).
+recombinationinmismatchrepair-defectivemammaliancells.Mol. 81. Gerton,J.L.&Hawley,R.S.Homologouschromosomeinteractions
+Cell.Biol.21,2671–2682(2001). inmeiosis:diversityamidstconservation.Nat.Rev.Genet.6,
+60. Cooper,T.J.etal.MismatchrepairdisturbsmeioticclassIcrossover 477–487(2005).
+control.PreprintatbioRxivhttps://doi.org/10.1101/480418(2021). 82. DeStorme,N.&Mason,A.Plantspeciationthroughchromosome
+61. Moran,E.S.,Armstrong,S.J.,Santos,J.L.,Franklin,F.C.H.&Jones, instabilityandploidychange:cellularmechanisms,molecular
+G.H.ChiasmaformationinArabidopsisthalianaaccessionWassi- factorsandevolutionaryrelevance.Curr.PlantBiol.1,10–33(2014).
+leskijaandintwomeioticmutants.Chromosome.Res.9, 83. Bozdag,G.O.etal.Breakingaspeciesbarrierbyenablinghybrid
+121–128(2001). recombination.Curr.Biol.31,R180–R181(2020).
+62. Melamed-Bessudo,C.,Yehuda,E.,Stuitje,A.R.&Levy,A.A.Anew 84. Hartung,F.,Suer,S.&Puchta,H.TwocloselyrelatedRecQheli-
+seed-basedassayformeioticrecombinationinArabidopsisthaliana. caseshaveantagonisticrolesinhomologousrecombinationand
+PlantJ.43,458–466(2005). DNArepairinArabidopsisthaliana.Proc.Natl.Acad.Sci.USA104,
+63. Francis,K.E.etal.Pollentetrad-basedvisualassayformeiotic 18836–18841(2007).
+recombinationinArabidopsis.Proc.Natl.Acad.Sci.USA104, 85. Zhu,L.etal.NaturalvariationidentifiesSNI1,theSMC5/6compo-
+3913–3918(2007). nent,asamodifierofmeioticcrossoverinArabidopsis.Proc.Natl.
+64. Rowan,B.A.,Patel,V.,Weigel,D.&Schneeberger,K.Rapidand Acad.Sci.USA118,e2021970118(2021).
+inexpensivewhole-genomegenotyping-by-sequencingforcross- 86. Langmea,B.&Salzberg,S.L.Fastgapped-readalignmentwith
+overlocalizationandfine-scalegeneticmapping.G3Genes|Gen- Bowtie2.Nat.Methods9,357–359(2013).
+omes|Genet.5,385–398(2015). 87. Li,H.&Durbin,R.Fastandaccurateshortreadalignmentwith
+65. Li,X.etal.FanconianemiaorthologFANCMregulatesmeiotic Burrows-Wheelertransform.Bioinformatics25,1754–1760
+crossoverdistributioninplants.PlantPhysiol.186,344–360(2021). (2009).
+66. Serra,H.etal.MassivecrossoverelevationviacombinationofHEI10 88. Li,H.AstatisticalframeworkforSNPcalling,mutationdiscovery,
+andrecq4arecq4bduringArabidopsismeiosis.Proc.Natl.Acad. associationmappingandpopulationgeneticalparameteresti-
+Sci.USA115,2437–2442(2018). mationfromsequencingdata.Bioinformatics27,2987–2993
+67. Wu,G.,Rossidivito,G.,Hu,T.,Berlyand,Y.&Poethig,R.S.Traffic (2011).
+lines:newtoolsforgeneticanalysisinArabidopsisthaliana. 89. Zapata,L.etal.Chromosome-levelassemblyofArabidopsisthali-
+Genetics200,35–45(2015). anaLerrevealstheextentoftranslocationandinversionpoly-
+68. Naish,M.etal.ThegeneticandepigeneticlandscapeoftheAra- morphisms.Proc.Natl.Acad.Sci.USA113,E4052–E4060(2016).
+bidopsiscentromeres.Science374,eabi7489(2021). 90. Kbiri,N.,Dluzewska,J.,Henderson,I.R.&Ziolkowski,P.A.Quanti-
+69. Kawakatsu,T.etal.Epigenomicdiversityinaglobalcollectionof fyingmeioticcrossoverrecombinationinArabidopsislines
+Arabidopsisthalianaaccessions.Cell166,492–505(2016). expressingfluorescentreportersinseedsusingSeedScoring
+70. Berchowitz,L.E.&Copenhaver,G.P.FluorescentArabidopsistet- PipelineforCellProfiler.MethodsMol.Biol.2484,121–134(2022).
+rads:avisualassayforquicklydevelopinglargecrossoverand 91. Carpenter,A.E.etal.CellProfiler:imageanalysissoftwarefor
+crossoverinterferencedatasets.Nat.Protoc.3,41–50(2008). identifyingandquantifyingcellphenotypes.GenomeBiol.7,
+71. Giraut,L.etal.Genome-widecrossoverdistributioninArabidopsis R100(2006).
+thalianameiosisrevealssex-specificpatternsalongchromosomes. 92. Bieluszewski,T.,Szymanska-Lejman,M.,Dziegielewski,W.,Zhu,L.&
+PLoSGenet.7,e1002354(2011). Ziolkowski,P.A.EfficientgenerationofCRISPR/Cas9-based
+72. Drouaud,J.etal.Sex-specificcrossoverdistributionsandvariations mutantssupportedbyfluorescentseedselectionindifferentAra-
+ininterferencelevelalongArabidopsisthalianachromosome4. bidopsisaccessions.MethodsMol.Biol.2484,161–182(2022).
+PLoSGenet.3,e106(2007). 93. Bieluszewski,T.etal.NuA4andH2A.Zcontrolenvironmental
+73. Yelina,N.E.etal.High-throughputanalysisofmeioticcrossover responsesandautotrophicgrowthinArabidopsis.Nat.Commun.
+frequencyandinterferenceviaflowcytometryoffluorescentpollen 13,277(2022).
+inArabidopsisthaliana.Nat.Protoc.8,2119–2134(2013). 94. Rueden,C.T.etal.ImageJ2:ImageJforthenextgenerationof
+74. Berchowitz,L.E.,Francis,K.E.,Bey,A.L.&Copenhaver,G.P.The scientificimagedata.BMCBioinforma.18,529(2017).
+roleofAtMUS81ininterference-insensitivecrossoversinA.thaliana. 95. Copenhaver,G.P.etal.Geneticdefinitionandsequenceanalysisof
+PLoSGenet.3,e132(2007). Arabidopsiscentromeres.Science286,2468–2474(1999).
+75. Higgins,J.D.,Buckling,E.F.,Franklin,F.C.H.&Jones,G.H.
+ExpressionandfunctionalanalysisofAtMUS81inArabidopsis Acknowledgements
+meiosisrevealsaroleinthesecondpathwayofcrossing-over.Plant WethankRaphaelMercier(MaxPlanckInstituteforPlantBreeding
+J.54,152–162(2008). Research,Cologne)forsharingfancmzip4,recq4arecq4bmutantsin
+NatureCommunications|( 2023)1 4:6716 15
+
+=== Page 16 ===
+Article https://doi.org/10.1038/s41467-023-42511-z
+ColandLerbackgrounds.WethankMichalR.Gdula(AdamMickiewicz PeerreviewinformationNatureCommunicationsthanksRuthEpstein
+University,Poznan)forthecriticalreadingofthemanuscript.Thecom- andtheotheranonymousreviewer(s)fortheircontributiontothepeer
+putationswereperformedatthePoznanSupercomputingandNet- reviewofthiswork.Apeerreviewfileisavailable.
+workingCenter(grant312).ThisworkwassupportedbytheNational
+ScienceCenter,Poland(NCN)grants2016/22/E/NZ2/00455and2020/ Reprintsandpermissionsinformationisavailableat
+39/I/NZ2/02464toP.A.Z.,2021/41/N/NZ2/01226toJ.D.,theFoundation http://www.nature.com/reprints
+forPolishSciencegrant(POIR.04.04.00-00-5C0F/17-00)toP.A.Z.
+Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+Authorcontributions isdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+J.D.andP.A.Z.designedresearch;J.D.,M.Sz.-L.,M.G.andJ.H.performed
+research;I.R.H.contributedcomputationalpipelinesandmaterials;W.D. OpenAccessThisarticleislicensedunderaCreativeCommons
+performedthecomputationalanalyses;J.D.,W.D.,M.Sz.-L.,J.H.and Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+P.A.Z.analysedthedata;andJ.D.andP.A.Z.wrotethepaperwiththeaid adaptation,distributionandreproductioninanymediumorformat,as
+ofallauthors. longasyougiveappropriatecredittotheoriginalauthor(s)andthe
+source,providealinktotheCreativeCommonslicence,andindicateif
+Competinginterests changesweremade.Theimagesorotherthirdpartymaterialinthis
+Theauthorsdeclarenocompetinginterests. articleareincludedinthearticle’sCreativeCommonslicence,unless
+indicatedotherwiseinacreditlinetothematerial.Ifmaterialisnot
+Additionalinformation includedinthearticle’sCreativeCommonslicenceandyourintended
+SupplementaryinformationTheonlineversioncontains useisnotpermittedbystatutoryregulationorexceedsthepermitted
+supplementarymaterialavailableat use,youwillneedtoobtainpermissiondirectlyfromthecopyright
+https://doi.org/10.1038/s41467-023-42511-z. holder.Toviewacopyofthislicence,visithttp://creativecommons.org/
+licenses/by/4.0/.
+Correspondenceandrequestsformaterialsshouldbeaddressedto
+PiotrA.Ziolkowski. ©TheAuthor(s)2023
+NatureCommunications|( 2023)1 4:6716 16

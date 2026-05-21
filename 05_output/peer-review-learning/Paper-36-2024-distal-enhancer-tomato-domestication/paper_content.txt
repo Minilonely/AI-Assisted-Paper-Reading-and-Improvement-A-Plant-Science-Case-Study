@@ -1,0 +1,593 @@
+
+--- Page 1 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+A distal enhancer guides the negative
+selection of toxic glycoalkaloids during
+tomato domestication
+Received:25August2023 FengBai1,7,PengShu1,2,7,HengDeng1,YiWu1,YaoChen 1,MengboWu1,
+TaoMa 1,YangZhang 1,JulienPirrello3,ZhengguoLi 4,YiguoHong 5,6,
+Accepted:26March2024
+MondherBouzayen1,3 &MingchunLiu 1
+Checkforupdates Steroidalglycoalkaloids(SGAs)aremajorplantdefensemetabolitesagainst
+pests,whiletheyareconsideredpoisonousinfood.Thegeneticbasisthat
+guidesnegativeselectionofSGAsproductionduringtomatodomestication
+remainspoorlyunderstood.Here,weidentifyadistalenhancer,GAME
+Enhancer1(GE1),asthekeyregulatorofSGAsmetabolismintomato.GE1
+recruitsMYC2-GAME9transcriptionalcomplextoregulatetheexpressionof
+GAMEclustergenesviatheformationofchromatinloopslocatedinthe
+neighboringDNAregion.AnaturallyoccurringGE176allelicvariantisfoundto
+bemoreactiveinstimulatingGAMEexpression.WeshowthattheweakerGE1
+allelehasbeenthemaindriverforselectingreducedSGAslevelsduring
+tomatodomestication.Unravellingthe“TFs-Enhancer-Promoter”regulatory
+mechanismoperatinginSGAsmetabolismopensunprecedentedprospects
+forSGAsmanipulationinSolanaceaeviaprecisionbreedingstrategies.
+Solanaceaecropshavetakenapreponderantpartinthehumandiet METABOLISM (GAME) genes which are physically clustered in the
+overthepastcenturiesandoneneedsonlythinkofthegreatfamine genomes2,3,5–7.
+causedbythepotatodiseasethatledtomorethanamilliondeathsin GAME9,anAP2/ERFtranscriptionfactor(TF),actsaskeyregulator
+the19thcentury.DomesticationofmanySolanaceaeforhumanfoods ofSGAsbiosynthesisintomatothroughitsbindingtopromotersof
+andvegetableshasfacedthepriorchallengeofriddingthemoftheir core GAME genes8,9. Notably, the variant allele GAME9135V, selected
+toxic steroidal glycoalkaloids (SGAs) compounds1. SGAs are specia- duringtomatodomesticationandpresentinbig-fruitedmodernvari-
+lized secondarymetabolites produced inSolanaceae crops,suchas eties,displaysweakDNAbindingcapacityandcooperateswithother
+tomato (Solanum lycopersicum), potato (Solanum tuberosum), and intermediateTFs,suchasMYC2,toregulatetheexpressionofGAME
+eggplant(Solanummelongena)1–3.Theyareimportantcompoundsfor genes8–10.Strikingly,neitherGAME9norMYC2isabletodirectlybind
+plant defense against a variety of pathogens and herbivores but thepromotersofGAME1andGAME18genes,yetdescribedasbeing
+undesirable in food and feed due to their anti-nutritionaland toxic regulatedbyGAME9-MYC2complexgenes9,11.Thisraisesthehypoth-
+activities3,4.Intomatoandpotato,SGAsbiosynthesispathwaystarts esisthatthetwoTFsmodulatethetranscriptionallevelofGAMEgenes
+fromcholesterolandundergoesaseriesofhydroxylation,acetylation, throughayetunknownregulatorymechanism.Giventhatthismeta-
+and glycosylation steps mediated by a set of GLYCOALKALOID bolic gene clusters are confined within a topologically associating
+1KeyLaboratoryofBio-ResourceandEco-EnvironmentofMinistryofEducation,CollegeofLifeSciences,SichuanUniversity,Chengdu610065Sichuan,
+China.2ClinicalMedicalResearchCenter,XinqiaoHospital,ArmyMedicalUniversity,Chongqing400037,China.3LaboratoiredeRechercheenSciences
+Végétales-GénomiqueetBiotechnologiedesFruits-UMR5546,UniversitédeToulouse,CNRS,UPS,Toulouse-INP,Toulouse,France.4KeyLaboratoryofPlant
+HormonesandDevelopmentRegulationofChongqing,SchoolofLifeSciences,ChongqingUniversity,Chongqing,China.5SchoolofLifeSciences,University
+ofWarwick,WarwickCV47AL,UK.6StateKeyLaboratoryofNorthChinaCropImprovementandRegulationandCollegeofHorticulture,HebeiAgricultural
+University,Baoding071000,China.7Theseauthorscontributedequally:FengBai,PengShu. e-mail:mondher.bouzayen@toulouse-inp.fr;
+mcliu@scu.edu.cn
+NatureCommunications|( 2024)1 5:2894 1
+;,:)(0987654321 ;,:)(0987654321
+--- Page 2 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+domain(TAD)12,13,wepostulatedthatenhancersmightbeinvolvedin metabolismgeneswhichmayhad ledtoabnormalaccumulationof
+theirregulation. specific metabolites resulting in altered development of epidermal
+Enhancersaredistalcis-regulatoryDNAsequencesknownascore cellsandwrinkledsurfaceofwsfruits(SupplementaryFig.2a,band
+regulatorsgoverningspatiotemporallyandquantitativelytheexpres- SupplementaryData3,4).Closeexaminationofthetranscriptlevelsof
+sion of target genes in an orientation-, position- and distance- SGAsmetabolicgenesrevealedasignificantincreaseintheexpression
+independentmanner14–16.Withincreasingchromatinaccessibilityand of genes acting upstream of γ-tomatine, whilst those acting down-
+dynamic histone modifications, enhancers can be activated and streamofγ-tomatineexhibitedreducedexpressionlevelsinwscom-
+brought into the proximity of their target gene promoters to form paredtoWTfruits(SupplementaryFig.2c).Transcriptaccumulation
+enhancer-promoterchromatinloops12,17,18.ThroughrecruitingTFsand assessedbyRT-qPCRwasconsistentwiththeRNA-seqdataforthesix
+co-factors,theycanphysicallyinteractwithtargetgenepromotersand GAMEgenes(SupplementaryFig.2d),suggestingthattheSGAsbio-
+then trigger their expression18–22. Although GAME genes represent a synthesispathwaywasaffectedinawaythatledtoγ-tomatineaccu-
+well-knownmetabolicgenecluster,sofar,anyputativeinvolvementof mulationinthewsmutant.
+enhancersincontrollingtheirexpressionremainedunexplored. To investigate whether the wrinkled surface phenotype of ws
+We report here on the characterization of a tomato T-DNA fruitsiscausedbytheaccumulationofphytotoxicSGAscompounds,
+insertionalmutantdisplayingwrinkledfruitsurface(ws)thatguided we assessed SGAs content in fruit extracts by UPLC-MS revealing
+theidentificationofGAMEenhancer1(GE1)topologicallyassociating highlysignificantchangesinγ-tomatinecomparedtoothermetabo-
+withGAMEclustergenesregioninchromosome7.Wedemonstrate lites(Fig.1e,SupplementaryFig.3a–f;SupplementaryData5).Com-
+thatGE1recruitsMYC2-GAME9transcriptionalcomplextophysically paredtoWT,γ-tomatinecontentincreasedinwsmutantsatdifferent
+bind the promoter of GAME genes through an enhancer-promoter fruit developmental stages reaching 16.1-fold and 20.4-fold higher
+chromatinloopleadingtotheupregulationoftheGAMEclustergenes. levels at 7- and 17-DPA, respectively (Supplementary Fig. 3d). The
+The T-DNA insertion disrupted the “TFs-enhancer-promoter” reg- dramaticincreaseinγ-tomatinewasconsistentwiththeupregulation
+ulatorymoduleresultinginthewrinkledsurfacephenotypeoftomato of GAME1 and GAME17, and the down-regulation of GAME18 in ws
+fruits due to excessive accumulation of γ-tomatine. Intriguingly, we mutantfruits.ThesefindingssuggestthattheT-DNAinsertionaffects
+also identified a naturally occurring GE176 allelic variant in domes- the GAME cluster genes involved inSGAs metabolism, and thatthe
+ticatedtomatoaccessions,showingthatGE1ratherthanGE176hasbeen wrinkledsurfacephenotypeismostlikelycausedbytheaccumulation
+selectedforreducedSGAscontentduringtomatodomestication. of phytotoxic γ-tomatine due to the aberrant expression of GAME
+genesinthewsmutant(Fig.1f).
+Results The data described above support the idea that the wrinkled
+Thewrinkledsurface(ws)mutantisinducedbyaT-DNAinser- surfaceinthewsmutantiscausedbythedownregulationofGAME18
+tioninafunctionallocus inducedbytheT-DNAinsertion.Tovalidatethishypothesis,wegen-
+In an attempt to overexpress a MADS-box gene (AGL66, eratedGAME18-knockouttomatolines(game18)byCRISPR/Cas9sys-
+Solyc07g052700) in the MicroTom tomato cultivar, we identified a tem. The game18 mutants generated produce a truncated GAME18
+singlemutationeventthatresultedinwrinkledsurfacefruitintrans- protein that is 43-amino acid long anticipated to be non-functional
+geniclineAGL66-OE8(wsmutant)(Fig.1aandSupplementaryFig.1a). (Fig. 1g). Interestingly, game18 mutants produce wrinkled fruit sur-
+The ws mutant displayed irregular and abnormal epidermal cells, faces similar to the phenotypes exhibited by ws mutants (Fig. 1h).
+unevenandconcavesurfaceandmorphologicallyalteredandchaoti- AssessingSGAscontentingame18fruitsbyUPLC-MSindicatedthatγ-
+callypositionedexocarpcells(Fig.1bandSupplementaryFig.1b,c). tomatinelevelswereincreased(Fig.1i),incontrasttothoseoftoma-
+Strikingly, such ws phenotypic changes were not correlated with tidenol, tomatidine, tomatidine galactoside, β1-tomatine and α-
+overexpression,orRNAi-mediateddownregulationoftheMADS-box tomatine that were all significantly decreased (Supplementary
+transgene, but were associated with the transgene presence in the Fig. 3g). While confirming the role of GAME18 in SGAs metabolism,
+transgenic plants (Supplementary Fig. 1a, d, e). Moreover, genetic thesedataareconsistentwiththeideathatthewrinkledsurfaceofws
+cross‘WT(♂)xws(♀)’showedasegregationratioof1:3betweenthe fruits is due to the downregulation of GAME18 which leads to high
+wrinkled vs smooth surface fruits in the F generation, and only accumulationofγ-tomatine.
+2
+homozygousmutantplantsproducedwrinkledsurfacefruits(Fig.1c
+andSupplementaryFig.1f,g).Weinterpretthesedatatomeanthatthe GE1actsasanactiveenhancer
+ws mutation might be due to a random T-DNA insertion in a locus IntheabsenceofanygeneintheclosevicinityoftheT-DNAinsertion
+responsibleforthedefectivephenotypes. site,weassumedthatthisintergenicregionmaycontainsequenceswith
+To investigate the T-DNA insertion site, we performed whole- potentialregulatoryfunction.MiningavailabledataforDNaseIhyper-
+genomesequencingofthewsmutantuncoveringasinglecopyT-DNA sensitivitysite(DHS)andhistonemodificationprofiles23,24,weidentified
+insertionlocatedintotheintergenicregion57,125,923to57,125,938of aregionof2.9-kbneartheT-DNAinsertionsitethatshiftsfromhighto
+chromosome7(chr07)(Fig.1dandSupplementaryData1).However, lowlevelsofchromatinaccessibilityandH3K27acandH3K4me3his-
+no protein-coding gene was found within approximately 10-kb tonemarksfrom7to17DPAfruits,whilebycontrast,H3K27me3his-
+sequences around the T-DNA insertion site. The closest genes are tonemarkshowedtheoppositetrend(Fig.2a).Interestingly,DHSand
+thoseencodingglycosyltransferase,namelyGAME17locatedat11,481- histonemodificationsinthepromoterregionsofGAME17,GAME1and
+bpupstream,andGAME1andGAME18locatedat33,292-bpand52,059- GAME18 surrounding the T-DNA insertion site did not display such
+bpdownstreamoftheT-DNAinsertionsite(Fig.1d),respectively. dynamic changes (Supplementary Fig. 4a–d). The DHS and histone
+modificationfeaturesraisethehypothesisthatthe2.9-kbregionmay
+SGAsmetabolismalteredinwsmutant function as an enhancer of GAMEgenes. Totest this hypothesis, we
+Becausewsfruitsphenocopythewoodyaspectwithsuberizedregions performed ChIP-qPCR to determine the RNA polymerase II (RNAPII)
+around the fruit apex of GAME1-RNAi lines due to tomatidine signals and H3K27ac level within the 2.9-kb region considering that
+accumulation2, and given that the presence of three GAME genes activeenhancersareusuallyenrichedinH3K27achistonemarksand
+localizingclosetotheT-DNAsite(Fig.1d),weinvestigatedtheimpact recruitRNAPII.ThedatashowthatRNAPIIsignalsandhistoneH3K27ac
+of the ws mutation on the expression of these genes by RNA-seq marksarehighlyenrichedwithinthefivefragmentsP1-P5ofthe2.9-kb
+profilingofpericarptissueinWTandwsfruitsat7DPA(Supplemen- region in fruit tissues at 7- and 17-DPA (Fig. 2b–e). Moreover, both
+taryData2).KEGGandGOanalysespointedtoadysregulationofSGAs RNAPIIsignalsandH3K27acmodificationlevelssignificantlydecreased
+NatureCommunications|( 2024)1 5:2894 2
+--- Page 3 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+withinP3-P5fragmentsinwsvsWTfruitsat7-DPA(Fig.2b,d).Basedon fragments,emphasizingtheneedforallthreesub-fragmentstohavea
+the typical enhancer features exhibited by this 2.9-kb region, we fullyfunctionalGE1(Fig.2f).GiventhatenhancerRNAs(eRNAs)are
+thereforedesignateditasGAMEEnhancer1(GE1). knowntobetranscribedfromactiveenhancersandareassociatedto
+To test which part of GE1 functions as the key fragment of enhancer-promoter loops in regulating transcription25, we then per-
+enhancer,wesegmentedthe2.9-kbfragmentintothreesub-fragments formedPCRassaysonWTandwsfruittissuesshowingthatGE1RNA
+(EI,EII and EIII) based on the presence of typicalenhancerfeatures transcriptsweresuccessfullydetectedinWTandwsfruitsat7DPA
+(Fig. 2a). Thethree sub-fragments were subsequentlyused in trans- (Supplementary Fig. 4f).Moreover, RT-qPCR assays ofrelative tran-
+activationassaysfollowingcloninginthepGL3vectorharboringthe scriptlevelsshowedhigheraccumulationofthetruncatedEI,EIIand
+fireflyluciferase(LUC)reportergenefusedtoaminimal35Spromoter EIIItranscriptsinwsthaninWT(Fig.2g).Takentogether,thesedata
+(SupplementaryFig.4e).ThedataindicatedthattheentireGE1frag- indicatethatthe2.9-kbGE1displaysthenecessaryfeaturestoworkas
+mentpromoteshighertranscriptionalactivitythanEI,EII,orEIIIsub- anactiveenhancer.
+Fig.1|ThewstomatomutantshowsalterationinSGAsmetabolism.aDifferent ofWTandws.fExpressionofstructuralgenesintheSGAsbiosynthesispathway.
+ripeningstagesinWTandwsmutant.DPA,Dayspostanthesis;Br+5,Breakerplus TheGAMEgenesclusteredonchr07areshowninblue.Thedirectionofthearrows
+5days.Thescalebarrepresents5mm(7DPA)and10mm(17DPAandBr+5). indicatesup-(highlightedinbrown)ordown-regulation(highlightedingreen)of
+bMicroscopiccross-sectionsof17DPAfruitsstainedwithsafranin-fixedgreen. geneexpressioninwscomparedtoWT.Thedirectionofthearrowsindicatesup-
+Photographedweretakenunderastereoscopicmicroscope.Bar=2.5mm(left), (highlightedinbrown)ordown-regulation(highlightedingreen)ofgeneexpres-
+and100μm(right).Thepictureisrepresentativeofatleast5independentfruitsof sioninwscomparedtoWT.gGenerationofGAME18knockoutlines(game18)in
+mutantallshowingsimilarresults.cGeneticcrosses.Thewsmutantwascrossedto MicroTombyCRISPR/Cas9.ThegRNAishighlightedred,andPAMsequenceis
+theWTresultinginsmoothsurfaceF1hybrid.F1progenywasself-fertilizedto underlined.MutationswithinGAME18codingsequencesareshowninblue.AA,
+generateF progeny.dSchematicrepresentationoftheT-DNAinsertioninthe aminoacids.hThephenotypesofWTandgame18mutantfruitsat17DPA.Bar=
+2
+intergenicregionbetweensixclusteredGAMEgenesontomatochr07.Thesix 1cm.iConcentrationofγ-tomatineinWTandgame18fruitat17DPA.Thevalueis
+GAMEgenesareindicatedinblue.GstandforGAME.eSGAsprofileof7DPAfruits presentedasthemean±SD(n=3).*P<0.05intwo-sidedttest.
+NatureCommunications|( 2024)1 5:2894 3
+--- Page 4 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.2|GE1actsasanactiveenhancer.aDHSandhistonemodificationsprofilesin P1-P5ofGE1regioninWTandwsfruitsat7DPAand17DPA.Dataarepresentedas
+theregionaroundtheT-DNAinsertionsite.Fiveregions(P1-P5)werefivesitesused mean±SD(n=3).*P<0.05intwo-sidedttest.fTransientassaysshowingthe
+forChIP-qPCRassay,whichwereselectedbasedontheirhighlevelsofDHSand enhanceractivityofEI,EII,EIIIandGE1ongeneexpression.Differentlettersabove
+H3K27acsignals.DHS,DNaseIhypersensitivitysite.H3K27ac,HistoneH3acety- thebarsrepresentsignificantdifferences.Dataarepresentedasmean±SD(n=3).
+latedlysine27.H3K4me3,HistoneH3Lysine4trimethylation.H3K27me3,Histone P<0.05inone-wayANOVA.CK,theemptypGL3vector.gRT-qPCRassaysof
+H3Lysine27trimethylation.EI,EIIandEIIIarethreesub-fragmentsofGE1.EI,EIIand relativetranscriptlevelsofthreefragmentsfromGE1inWTandwsfruits.Dataare
+EIIIarelocatedwithintheGE1region(2922bp)atthefollowingcoordinates:2032- presentedasmean±SD(n=3).*P<0.05inmultipleunpairedtestsusing
+2922,943-1871,and1-769(5‘−3’):2032-2922,943-1871and1-769(5‘−3’),respec- Benjamini–Hochbergmethods.
+tively.b–eChIP-qPCRanalysisofRNApolymeraseII(RNAPII)andH3K27aclevelsat
+GE1modulatesGAMEgeneclusterbyformingchromatinloops TofurtheraddresstheGE1enhancerfunction,weimplemented
+ToaddresswhethertheT-DNAinsertionaltersthechromatinlooping a genetic approach consisting of generating three GE1-knockout
+usually associated with functional enhancers, we performed high- tomato lines (ge1-1, ge1-2, and ge1-3) by CRISPR/Cas9 system. PCR
+throughput chromosome conformation capture (Hi-C) sequencing analysisshowedthatallthreege1lineshadalargedeletion(>1.6kb)
+(SupplementaryData6).Thisapproachprovidedapanoramaviewof thatwasconfirmedbysequencing(Fig.4a).Importantly,allthreege1
+chromatinarchitecturesat7-DPAtomatofruitsallowingtoanalyzethe lines displayed wrinkled surfaces that phenocopy the ws mutants
+genome organization atthe chromosomelevel with combined Hi-C (Fig.4b).Moreover,transcriptlevelsofGAME1,GAME17andGAME18,
+maps at different resolutions (Fig. 3a–f). The data revealed the co- showntobedirectlyregulatedbyGE1,weresignificantlylowerinall
+regulation of the GAME genes cluster, including GAME2, GAME11, threege1linesthaninWT(Fig.4c).Consistentwiththeexpression
+GAME6,GAME17,GAME1,andGAME18,locatedwithinatopologically levels of GAME genes, the content of tomatidenol and tomatidine,
+associatingdomain(TAD)spanning56.9–57.2Mbonchr07(Fig.3c,f). twotoxicSGAscompounds,weresignificantlyincreased,whilethat
+Notably,GE1andthethreeGAMEclustergenes(GAME1,GAME17,and of tomatidine galactoside, γ-tomatine, β1-tomatine and α-tomatine
+GAME18) which exhibit a similar expression pattern during fruit were decreased in the three ge1 compared to WT (Fig. 4d). Taken
+development(SupplementaryFig.5a),areassociatedinalargechro- together,thesedataprovidedirectgeneticevidencesupportingthe
+matinloopcomposedofthreeloopsspanningtheregion57.1–57.2Mb requirementofafunctionalGE1intheregulationoftheGAMEgene
+in WT (Fig. 3c, g). Interestingly, these chromatin loops are totally cluster.
+lackinginwsmutantfruit(Fig.3f,h).Thesefindingssuggestthatthe
+T-DNAinsertioninwsmutanthamperstheformationofthechromatin AnaturalGE1mutationhasbeenselectedduringtomato
+loops, thus impairing the GE1-mediated regulation of GAME genes breeding
+cluster. DuringtomatodomesticationgoingfromS.pimpinellifolium(PIM)to
+InvestigationoftheregulationofthethreeGAMEgenesbyGE1 S. lycopersicum var. cerasiforme (CER) and to S. lycopersicum (BIG),
+usingtransactivationassays(Fig.3i)revealedthattheactivityofLUC SGAshavebeennegativelyselectedwiththeaimtoreducetoxicityand
+driven by GE1-proG17, GE1-proG1 and GE1-proG18 increased 4.5-fold, fruitbitterness.Interestingly,analysisof46tomatogenomesincluding
+6.8-fold, and 17.9-fold, respectively, compared the control assay thePIM,CERandBIGtomatogroups(SupplementaryData7),uncov-
+(Fig. 3j). Interestingly,GE1 fragment,constructed tomimic GE1 eredanallelicvariantofGE1.Thisalleleshoweda76bpdeletionduring
+T-DNA
+withtheT-DNAinsertioninwsmutant,displayedsignificantlyreduced domestication,hencenamed it as GE176(Fig. 5a and Supplementary
+activationactivitycomparedtoGE1(Fig.3k).Collectively,ourdataare Data 8). Remarkably, the frequency of the GE176 variant allele
+consistentwiththenotionthatGE1spatiallyinteractswiththeGAME decreasedfrom54.5%inPIM,to18.1%inCER,andto8.3%inBIGtomato
+clustergenesviaformationofchromatinloops,whichplaysacritical (Fig.5b).Moreover,publiclyavailablemetabolicdata10showthatthe
+roleinmodulatingtheexpressionofGAMEclustergenes. contentoffivemainSGAsin22accessions(4GE176and18GE1)was
+NatureCommunications|( 2024)1 5:2894 4
+--- Page 5 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.3|Hi-Cbasedhigh-resolution3Dgenomemappingintomatofruits. GAME1,GAME2,GAME6,GAME11,GAME17andGAME18,respectively.iSchematic
+Chromatininteractionheatmapsofchromosome7inWTandwsfruitsatthe illustrationofthereporterandeffectorplasmidusedinthetransientassay.LBand
+100kb(a,d),10kb(b,e),or5kb(c,f)resolution.Thesolidblacklinerepresentsthe RB,theleftandrightboundaryofT-DNA.LUC,theORFofluciferase.REN,theORF
+topologicallyassociatingdomains(TADs),pointedoutwithwhitearrows.Thered ofRenillaluciferase.TER,nopalinesynthaseterminator.jTransientassaysshowing
+boxrepresentsthechromatininteractionsregion,pointedoutwithgreenarrows. theenhanceractivityofGE1onthepromoterofGAME1(proG1),GAME17(proG17),
+Thedifferenceofchromatininteractionsregionwasmarkedwithgreencircles.The andGAME18(proG18).Dataarepresentedasmean±SD(n=3).Therearesignificant
+interactionsbetweenGE1regionandthethreeGAMEclustergenes(GAME1, differencesbetweenthedifferentletters(i.e.,a,betc)abovethebars.P<0.05in
+GAME17,andGAME18)inWTarethetworedboxesinthetopofthegreencircles, one-wayANOVA.kTransientassaysshowingtheenhanceractivityofGE1and
+andtheseinteractionsdisappearedinwsmutantbecauseoftheT-DNAinsertion. GE1T-DNA.Dataarepresentedasmean±SD(n=3).Therearesignificantdifferences
+g,hChromatinloopsbetweenGE1andGAMEgenesinWTandwsfruitsareplotted betweenthedifferentletters(i.e.,a,betc)abovethebars.P<0.05inone-
+basedonHi-Cdatasetsof(c)and(f),respectively.Chromatininteractionsidenti- wayANOVA.
+fiedbyHi-Carerepresentedbybluelines.G1,G2,G6,G11,G17andG18standfor
+reduced in GE1-containing accessions compared to the accession and LA2093). The transcript levels corresponding to the clustered
+containingtheGE176allele(Fig.5candSupplementaryData9).Given GAMEgenesinchr07weresignificantlyhigherinGE176accessionsthan
+thelowfrequencyoftheGE176variantintheBIGmoderntomato,we inGE1accessions(Fig.5d).Inlinewiththehigherexpressionlevelsof
+assume that selection operated against this allele variant during GAMEgenes,thecontentofthemainSGAswasalsohigherinGE176than
+tomatodomesticationastoreducetoxicSGAscontent. in GE1 accessions (Fig. 5e). Consistently, GE176 displayed higher
+AsanadditionallineofevidencesupportingtheactiveroleofGE1 enhanceractivitythanGE1(Fig.5fandSupplementaryFig.5b).These
+inmodulatingSGAsprofiles,RT-qPCRanalysisandSGAsprofilingwere datasustaintheideathatGE1wasanimportantdriverintheprocessof
+performed in 19 tomato varieties including 13 GE1 accessions (TS2, reducing SGAs content during tomato domestication and that the
+TS3,TS9,TS15,TS60,TS96,TS118,TS166,TS171,TS185,TS204,TS256, weakeralleleGE1,ratherthanGE176,hasbeenpreferentiallyselectedin
+andTS439)and6GE176accessions(TS22,TS39,TS117,TS156,TS413, moderntomatocultivars.
+NatureCommunications|( 2024)1 5:2894 5
+--- Page 6 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.4|KnockoutofGE1resultsinawrinkledsurfaceoffruit.aGenerationofGE1 qPCRanalysisoftherelativeexpressionofsixGAMEgenesinWTandthreege1lines
+knockoutlinesinMicroTomtomatobyCRISPR/Cas9mediatedgenomeediting at17DPA.Dataarepresentedasmean±SD(n=3).*P<0.05intwo-sidedttest.
+technology.ge1-1,ge1-2,andge1-3arethreeGE1knockoutlines.Deletions(–)and dSGAsprofilesofWTandge1fruitsat17DPA.UPLC-MSwasusedforSGAsprofiling.
+insertions(+)indicatedbynumbers.DifferentgRNAsarepresentedbyblack Dataarepresentedasmean±SD(n=3).*P<0.05intwo-sidedttest.
+arrowheads.bThephenotypesofthreege1mutantfruitsat17DPA.Bar=1cm.cRT-
+GE1recruitsMYC2-GAME9TFcomplex are able to activate LUC expression driven by proG18 (Fig. 6a).
+Previousstudieshaveshowedthatenhancersregulateexpressionof Remarkably,GAME9wasabletoactivatetheLUCexpressiondrivenby
+target genes by recruiting specific TFs and their associated co- GE1-proG18whereasMYC2didnot.Moreover,MYC2/GAME9exhibited
+factors14,15. Inlight of the data presented above showing that GAME substantially higher activation ability compared to GAME9 alone
+clustergenesarethemaintargetofGE1,weminedourRNA-seqdatato (Fig. 6a). Taken together these data support the notion that the
+extracttheDEGsencodingTFknowntobeinvolvedintheregulation upregulationofGAME18byGAME9isdependentonGE1,andthatthe
+ofSGAsbiosynthesis.AmongtheSGAsregulatorgenesMYC1,MYC2, MYC2/GAME9 TF complex potentiates the GE1-mediated transcrip-
+GAME9 and MYB12 exhibited increased expression in ws mutant tionalactivity.
+(SupplementaryFig.6a;SupplementaryData10).Notably,MYC2and TonarrowdownthebindingdomainswithintheGE1enhancer,
+GAME9havebeenpreviouslyshowntoformatranscriptionalcomplex sub-fragmentsEI,EIIandEIIIwereusedtocarryouttransactivation
+thatregulatestheexpressionofSGAsbiosynthesisgenes8,9.Moreover, assays (Supplementary Fig. 6b). None of MYC2, GAME9 or MYC2/
+althoughneitherMYC2norGAME9candirectlybindtotheGAME18 GAME9showedanabilitytoactivatetheLUCexpressiondrivenbyEI
+promoter,GAME18transcript levels werealtered inboth MYC2 and or EII (Fig.6b). Moreover, GAME9, but not MYC2, was able to sig-
+GAME9transgeniclines9,11.GiventhatGE1displaysitshighestactiva- nificantlyactivatetheexpressionofLUCreporterdrivenbyEIIIorGE1
+tion capacity on the GAME18 promoter compared to other GAME (2.9-fold and 3.1-fold, respectively). Comparatively, MYC2/GAME9,
+clustergenes(Fig.3j),weinvestigatedthepossibilitythatMYC2and showedthehighestactivationofLUCreporterdrivenbyEIIIorGE1
+GAME9mayformaTFcomplexthatbindsGE1toregulateGAME18 (3.9-foldand4.3-fold,respectively)(Fig.6b).Thesedatasuggestthat
+expressionthroughenhancer-promoterchromatinlooping.Transac- EIIIisthecoreGE1domainrecruitingMYC2andGAME9.Thedirect
+tivation assays intobacco protoplasts (SupplementaryFig. 6b) indi- bindingofbothMYC2andGAME9toEIIIviatheG-boxandGC-rich
+catedthatneitherMYC2orGAME9alone,norMYC2/GAME9together elements was further validated by both Y1H and EMSA assays
+NatureCommunications|( 2024)1 5:2894 6
+--- Page 7 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.5|FrequencyofGE1andGE176,andthegeneticeffect.aPhylogenictreeof46 Nineteenvarietieswith13containGE1accessions(TS2,TS3,TS9,TS15,TS60,TS96,
+accessions,thatwasconstructedwithfull-lengthofGE1byusingRAxMLsoftware TS118,TS166,TS171,TS185,TS204,TS256,andTS439)andother6containGE176
+(100-timesbootstrap)andGTRGAMMAmodelparameters.Thegraylinesrepre- accessions(TS22,TS39,TS117,TS156,TS413,andLA2093).Dotsindicateindividual
+sentthesequencesthatweredeletedduringdomestication.bAllelefrequenciesof tomatoaccession(nGE1=13;nGE1 76=6).*P<0.05intwo-sidedttest.eSGAsprofiles
+GE1inthreegroups.DataarepresentedaspercentageofGE1ineachgroups.n, ofnineteentomatovarietiesofGE1-andGE176-containingaccessions.Dotsindicate
+tomatoaccessionnumbersingroup.PIM,S.pimpinellifolium.CER,S.lycopersicum individualtomatoaccession(n =13;n 76=6).*P<0.05intwo-sidedttest.For
+GE1 GE1
+var.cerasiforme.BIG,S.lycopersicum.cThefiveSGAsdetectedin22varietieswere allboxplots(d,e),boxedgesrepresentthe0.25and0.75quantiles,theboldlines
+extractedfromref.10.ThemetabolitecontentvaluesofGE176werescaledtothe indicatemedianvaluesandwhiskersindicate1.5×theinterquartilerange.
+GE1values.Dotsindicateindividualtomatoaccession,anddataarepresentedas fTransientassaysshowingGE176displayedahigherenhanceractivitythanGE1.Data
+mean±SEM(n =18;n 76=4).*P<0.05intwo-sidedttest.dRT-qPCRanalysis arepresentedasmean±SD(n=3).*P<0.05intwo-sidedttest.
+GE1 GE1
+showingtheexpressionlevelsofsixGAMEgenesclusteredonchr07in18varieties.
+(Fig.6c–e).Interestingly,EMSAshowedthatthebindingaffinityof MYC2actsasakeymediatorofGAME9-GE1interaction
+GAME9toEIIIwasrelativelyweak,incontrasttothestrongbinding AlthoughMYC2aloneisunabletoenhanceLUCexpressiondrivenby
+affinityofMYC2tothisGE1domain(Fig.6d,eandSupplementary GE1 or GE1-proG18, its co-expression with GAME9 results in higher
+Fig.6d).ThesedatarevealtheabilityofbothMYC2andGAME9to transcriptional activation than with GAME9 alone, indicating that
+bind GE1via the EIII domain and that MYC2 enhances the binding MYC2 and GAME9 may form a TF complex that regulates GAME18
+affinityofMYC2-GAME9toGE1whichpotentiatesthetranscriptional expressionthroughpromotingthebindingtoGE1.Insupportofthis
+activityofthecomplex. idea,Y2HassaysshowedthatMYC2physicallyinteractswithGAME9
+NatureCommunications|( 2024)1 5:2894 7
+--- Page 8 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.6|EnhancereffectsofGE1,andthebindingofMYC2andGAME9toGE1. independentassaysallshowingsimilarresults.fYeasttwo-hybrid(Y2H)assays
+aTransientassaysshowingthetranscriptionalabilityofMYC2andGAME9on betweenMYC2andGAME9.P53andSV40vectorswereco-transformedaspositive
+proG18andGE1-proG18fusionfragment.bTransientexpressionassaysshowingthe controls.gTransientassaysshowingMYC2wasakeymediatorforGAME9-GE1
+transcriptionalabilityofMYC2andGAME9ontheGE1andthreefragments(EI,EII interaction.hDNApull-downassayshowingGAME9bindtoGE1throughMYC2.
+andEIII).cYeastone-hybrid(Y1H)assaysrevealedthebindingofMYC2andGAME9 GE1-3,thetruncatedGE1fragmentcontainingtheMYC2bindingsitewaslabeled
+toGE1invivo.EMSAassaysshowingthedirectbindingofMYC2(d)andGAME9(e) withbiotin.iSchematicdiagramofGE1andproG18positionsusedinChIP-qPCR
+totheGE1viatheG-boxorGC-richelement.ThesequenceofGE1-1andGE1-2 assays.ChIP-qPCRofMYC2-FLAG(j)andGAME9-FLAG(k)levelsatfivesites(#1-#5)
+containingtheG-box,andtwoGCC-richelement(highlightedinred),respectively. inMYC2-OEorGAME9-OEfruitsat7DPA.Dataarepresentedasmean±SD(n=3).
+Biotin-P,theprobelabeledwithbiotin.Cold-P,unlabeledprobe.Mutant-P,mutated *P<0.05intwo-sidedt-test.Foralltransientassays(a,b,g),dataarepresentedas
+probe.Thesymbols-and+representabsenceandpresence,respectively,and++ mean±SD(n=3).Therearesignificantdifferencesbetweenthedifferentletters
+indicatesincreasingamounts.Thepictureisrepresentativeofatleast3 (i.e.,a,betc)abovethebars.P<0.05inone-wayANOVA.
+(Fig.6f).TofurtherexplorehowtheMYC2-GAME9complexinteracts requirementforafunctionalMYC2bindingmotifclearlysuggeststhat
+withGE1tomodulatetheGAME18expression,wegeneratedaseriesof MYC2isthekeymediatorwithintheMYC2-GAME9complex,probably
+GE1-proG18 constructs mutated in the binding sites of either MYC2 throughincreasingtheaffinityoftheTFcomplextotheGE1enhancer.
+(GE1ΔMYC2 -proG18),orGAME9(GE1ΔGAME9 -proG18)orofbothMYC2/ Tofurthervalidatethisconclusion,weperformedDNApull-down
+GAME9 (GE1ΔMYC2ΔGAME9 -proG18) within the GE1 fragment (Supple- assayswithabiotin-labeledtruncatedGE1fragment(GE1-3)havinga
+mentaryFig.6c).Remarkably,MYC2/GAME9hadasimilaractivating valid MYC2-binding site. The data indicates thatthetruncated frag-
+effect on LUC reporter expression driven by GE1-proG18 and mentpulleddownGAME9onlyinthepresenceofMYC2(Fig.6hand
+GE1ΔGAME9 -proG18,incontrasttoitsfailuretopromoteLUCexpression SupplementaryFig.6d),thusprovidingadditionalevidencethatthe
+drivenbyGE1ΔMYC2 -proG18orbyGE1ΔMYC2ΔGAME9 -proG18(Fig.6g).The bindingofMYC2-GAME9TFcomplextoGE1reliesprimarilyonMYC2.
+NatureCommunications|( 2024)1 5:2894 8
+--- Page 9 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+Fig.7|ThemodelofGE1-mediatedregulationofexpressionofGAMEcluster.In chromatinaccessibilityandhistonemodification(H3K27acandH3K4me3).Inthe
+theWTfruit(left),GE1canrecruitMYC2andGAME9alongwithRNAPIItoforma wsmutantfruit(right),T-DNAinsertiondisruptedthe“TFs-enhancer-promoter”
+transcriptionalcomplexthatphysicallyandfunctionallyinteractswiththeGAME regulatorymechanismandledtothedownregulationofGAME18,whichcausedthe
+clusterthoughchromatinlooptodynamicallyregulatetheexpressionofGAME excessiveaccumulationofγ-tomatine,andeventuallythewrinkledsurface.TAD,
+clusterduringfruitdevelopment.Thisprocessdependsonthehighlevelsof topologicallyassociatingdomain.ThefigurewascreatedwithBioRender.com.
+FurtherevidencefortheinvivobindingofMYC2andGAME9toGE1 lycopersicumvar.cerasiformeandtothemodernS.lycopersicumbig
+was provided by the ChIP-qPCR approach showing that more than cultivars.Concomitantly,thecontentofthemainSGAsisreducedin
+3-foldenrichmentsofMYC2onregion#1and#3,andmorethan4-fold GE1-containing accessions bearing the weak allele compared to the
+enrichmentsofGAME9onregions#1,#2,#3and#4wereobserved GE176-containingaccessions.
+(Fig.6i-k).Inaddition,miningtheChIP-seqdatapreviouslypublished DecipheringtheoperatingmechanismoftheGE1distalenhancer
+forMYC226identifiedastrongMYC2signalonGE1,furthervalidating revealedthatitrecruitsMYC2-GAME9transcriptionfactorscomplexto
+the binding of MYC2 to GE1 in vivo (Supplementary Fig. 6e). Alto- physically bind the promoter of GAME genes and to promote their
+gether,theoutcomeofthisstudyclearlydemonstratestheroleofGE1 expressionthroughanenhancer-promoterchromatinloopstructure
+inregulatingSGAsmetabolismgenesanduncoversitsmodeofaction engagingtheGAMEclustergenes.CombinedChIP-PCR,pull-downand
+showingthattheMYC2-GAME9TFcomplexphysicallyinteractswith transientexpressionapproachesindicatedthatthebindingofMYC2-
+targetgenesthroughchromatinenhancer-promoterloopsviadirect GAME9TFcomplextoGE1reliesprimarilyonMYC2,whichresolves
+bindingtoGE1. thequestionofwhynoneofMYC2orGAME9TFsisabletobindalone
+the promoters of GAME genes, although they have been clearly
+Discussion reported to regulate their expression. Interestingly, the sequences
+The present study describes the role of GE1, an unprecedentedly corresponding to the MYC2 and GAME9 binding motifs in the GE1
+reporteddistalenhancer,inregulatingtheGAMEgeneclusterunder- region are conserved among the 46 accessions (Supplementary
+lying SGAs metabolism. The “TFs-enhancer-promoter” regulatory Data8).Thisisinlinewiththestudiesinanimalsthatenhancersarenot
+mechanismallowstheaccumulationofα-tomatinetodefendagainst alwaysconserved,buttheirfunctionsareduringevolution27.
+pathogensandherbivoresatgreenstage(Fig.7),whichisgradually Metabolicgeneclustersinvolvedinthebiosynthesisofsecondary
+switchedoffduringripeningtoensurethattoxicα-tomatinecanbe metabolites are common in eukaryotes and prokaryotes24,27,28. We
+convertedintonon-toxicandnon-bitteresculeosides,makingthefruit showthattheGAMEgenesclusterlocatedintomatochr07isconfined
+palatable for dispersal and reproduction. In brief, chromatin con- within a TAD and wrapped in a chromatin loopinvolving the distal
+formation,epigeneticsandMYC2-GAME9TFcomplexcontributeto enhancerGE1.Ourfindingsareinaccordancewiththerecentstudy
+the shift in the SGAs profile. T-DNA insertion disrupted the “TFs- reportingthatthethalianolgeneclusterislocatedwithinaTADand
+enhancer-promoter” regulatory module resulting in excessive accu- canbemodulatedbyasuperenhancer(SE)inArabidopsis21.UnlikeSE
+mulationofγ-tomatineandinawrinkledsurfacephenotypeoftomato whichactsasasuperenhancerinregulatingthalianolgenecluster,GE1
+fruits(Fig.7).Weshowhowanaturallyoccurringweakalleleofthis alone can modulate the expression of GAME cluster, although we
+enhancerhasbeeninadvertentlyselectedduringtomatodomestica- cannot rule out that the expression of GAME genes might be also
+tionguidedbytheobjectiveofreducingtoxicSGAslevelsinmodern regulatedbyotherenhancerssinceGAMEgenesclusterwereinmul-
+cultivars.Indeed,althoughhighlevelsofthespecializedmetaboliteγ- tiplechromatinloops.Takentogether,ourstudyshowsthatbesides
+tomatine confer protection to plants from herbivory and pathogen theplantmodelArabidopsis,enhancersserveaskeyregulatorsofthe
+invasion, the toxicity of this compound and its bitter taste make it expression of metabolic gene clusters in crop species like
+unsuitableforhumanconsumption.Ourdataindicatethattheoccur- tomato16,21,29,30.Itisimportanttomentionthatintheparticularcaseof
+rence ofGE176,thestrong alleleofthedistalenhancer,dramatically tomato,theselectionofadvantageousallelicvariantsatthelevelof
+decreases from the wild species through the intermediate S. GE1enhancersequenceduringtomatodomesticationwasoneofthe
+NatureCommunications|( 2024)1 5:2894 9
+--- Page 10 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+meansofreducingthelevelsofanti-nutritionalandtoxiccompounds using a new multiplex CRISPR/Cas9 system31. The GE1 CRISPR/Cas9
+inthiswidelyconsumedfruitnowadays. constructswereclonedintothepEx-6XsgR-Cas9vector.GuideRNAs
+Strikingly,whileboththewsmutantcarryingaT-DNAinsertion (gRNA) were designed using the CRISPR-P v.2.0 online tool (http://
+and the GE1 knockout lines exhibit similar phenotypes with high crispr.hzau.edu.cn/cgi-bin/CRISPR2/CRISPR).
+accumulationoftoxicSGAs,theexpressionprofileofGAMEcluster The final constructs pBI121-GAME9-FLAG, pBI121-MYC2-FLAG,
+genesisdifferent.Inwsmutant,GAME1andGAME17areupregulated pFASTCas9/ccdB-GAME18, and pEx-6XsgR-Cas9-GE1 were trans-
+andGAME18isdownregulated,whereasinGE1knockoutlinesthethree formedintothetomatocultivarMicroTomviaAgrobacterium-medi-
+genes are downregulated. A possibleexplanationis thatthe lossof ated transformation. Stable inheritance of transgenic plants was
+spatialinteractionbetweenGE1andGAMEclusterinwsmutantmay followed untilthe T generation inoverexpression lines and homo-
+2
+leadtoincreasedlevelsofGE1eRNAwhichwouldpreferentiallytarget zygousmutantsforfurtheranalysis.Allprimersusedinthisstudyare
+the genes closest to the enhancers, i.e., GAME1 and GAME17 thus listedinSupplementaryData11andallthesequencesusedarelistedin
+resultingintheirupregulationaccordingtothe“Enhancerreleaseand SupplementaryData12.
+retargeting (ERR)” model described previously29. By contrast, in ge1
+mutants, there is no production of functional eRNA due to the Wholegenomeresequencingandanalysis
+knockoutofGE1whichleadstothelossofregulationofGAMEgenesby GenomicDNAwasextractedfrom7-DPAtomatofruitsusingaPlant
+theenhancer. Genomic DNA Kit (TIANGEN; #DP305) and sequenced on Illumina
+Overall, the identification and understanding of cis-regulatory HiSeq2000platformatNovogene(Beijing,China).Forobtainingclean,
+modules(CRMs)isinstrumentaltothedecipheringoftheregulation high-qualitydata,qualitycontrolofrawdatafromtheIlluminaHiSeq
+mechanisms underlying complex developmental and metabolic 2000 platform was checked using FastQC (www.bioinformatics.
+processes27.CRMsareemergingaskeycomponentscontributingto babraham.ac.uk/projects/fastqc). The reads were fed into fastp
+thehighordercomplexityandextremefinesseoftheregulatorypro- v0.22.032toadaptertrimming,low-qualityreadsremovalsandshort-
+cessesthatgovernlivingorganisms.Inthisregard,ourfindingspro- readsdeletion.Next,thecleandatawasalignedtothetomatorefer-
+videimportantcluestounderstandingthefunctionalsignificanceof encegenome(SL4.0,https://solgenomics.net/ftp/genomes/Solanum_
+enhancer-promoter communication in regulating a complex meta- lycopersicum/assembly/build_4.00/S_lycopersicum_chromosomes.4.
+bolicpathwaylikeSGAsclustergenes. 00.fa) and the pBI121-AGL66-FLAG vector sequence using BWA
+0.7.1733, respectively, to identify junction reads. Subsequently, the
+Methods locationinformationoftheT-DNAinsertionsitewasdeterminedbythe
+Plantmaterials junction reads that aligned simultaneously with both the reference
+Tomatoplants(S.lycopersicumcvMicroTom;GE1accessionsincluding genomesequenceandthevectorsequence.
+TS2,TS3,TS9,TS15,TS60,TS96,TS118,TS166,TS171,TS185,TS204,
+TS256,andTS439;GE176accessionsincludingTS22,TS39,TS117,TS156, RNAextractionandRT-qPCR
+TS413,andLA2093)weregrowninaclimate-controlledgreenhouse TotalRNAfromleavesandthepericarpoffruitatvariousstagesduring
+(Sichuan University, Chengdu, China) under the conditions of 14-h ripeningwasextractedusingPlantRNAPurificationReagent(Invitro-
+day/10-hnightphotoperiod,23°Cduringthedayand20°Cduringthe gen, Waltham, MA, USA; 12322-012). 1000ng of total RNA used for
+night,50%relativehumidityand250mol·m−2·s−1intensitylight. first-strandcDNAswithOmniscriptReverseTranscriptionkit(Takara,
+Seeds of all GE1 and GE176 varieties used in this study were Shiga, Japan; RR047). Gene-specific oligonucleotides were designed
+obtainedfromtheInstituteofVegetableandFlowerResearch,Chinese withPrimerExpresssoftware(PE-AppliedBiosystems,Waltham,MA,
+Academy of Agricultural Sciences (IVF-CAAS). The ws mutant was USA).RT-qPCRwasperformedasdescribedinref.34.,usingtheBio-
+obtainedbyanattempttooverexpresstheCaMV35S-drivenMADS- RadCFX384Real-TimePCRSystem(BIO-RAD,Hercules,CA,USA)with
+boxgene(AGL66,Solyc07g052700)intheMicroTomtomatocultivar. SYBR Green qPCR Mix (Vazyme, Nanjing, China; Q431-02). Three
+independentbiologicalreplicateswereusedforeachsample.Thedata
+Hybridizationandgenotyping was analyzed by comparative threshold cycle method (ΔΔCt). Actin
+For genetic analysis, WT (MicroTom) were crossed to ws lines to (Solyc11g005330)genewasusedasinternalcontrol.
+generateheterozygotelines(F generation),andF plantswereselfed
+1 1
+toobtainF plants.GenotypingofT-DNAinsertionwasperformedby RNA-seqanalysis
+2
+analyzing of cloned PCR products in F and F plants. To isolate Transcriptomeprofilingwasperformedasdescribedinref.32.Briefly,
+1 2
+homozygous plants, DNA was extracted from F and F plants and totalRNAwasextractfrom7-DPAfruitsfortheWTandwslineswith
+1 2
+genotypingwasperformedusingthreeprimers(LP,BP,andRP,listed three independent biological replicates and the libraries were con-
+in Supplementary Data 11) that amplified the T-DNA and flanking structedandsequencedatNovogene(Beijing,China)withanIllumina
+sequence.AllF plantsshowingtwoPCRproducts,indicatingthatwere NovaSeq 6000 instrument. For obtaining clean, high-quality data,
+1
+heterozygous.TheF generationplantswerealsogenotypedbyPCR,1/ quality control of raw data was checked using FastQC (www.
+2
+4F plantsshowedashortDNAfragment(homozygous),1/4plants bioinformatics.babraham.ac.uk/projects/fastqc). RNA-seq reads were
+2
+showedalongDNAfragment(WT),and2/4plantsshowedtwofrag- fed into fastp v0.22.032 to adapter trimming, low-quality reads
+ments(heterozygous),showingthetypicalMendeliansegregation1:2:1 removalsandshort-readsdeletion.Then,HISAT2v2.2.135wasusedto
+forasinglecopyofT-DNAinsertioninthetransgenictomatogenome. alignthecleanreadsagainstthetomatoreferencegenomewithdefault
+parameter.Next,uniquelymappedreadswithMAPQ>15wasobtained
+Constructionofplasmidsandplanttransformation by Samtools v1.1336 to further analysis. The mapped reads for each
+To construct plasmids 35S::GAME9, and 35S::MYC2, the coding genewerecountedbyfeatureCountsandtranscriptspermillion(TPM)
+sequencesofGAME9andMYC2witha3xFLAGwereclonedintothe werecalculatedsubsequently.
+pBI121 vector under the control of the CaMV 35S promoter. The
+GAME18 CRISPR/Cas9 constructs were cloned into the pFASTCas9/ Scanningelectronmicroscopy(SEM)
+ccdBbinaryvectorbyGoldenBraidcloningsystemunderthecontrol Sectionsof7DPAfruitpericarpwerefixedonaholderwithalayerof
+oftheArabidopsisU6-26consensuspromoter.FortheCRISPR/Cas9 carbon-richconductiveglueandcriticalpointdryingwasperformed
+constructcarryingsixgRNAstargetingtheregionofGE1,sixpotential using carbon dioxide37. The samples then transferred in the high
+20bpsiteswereselectedforgRNAdesignwithinaregionof2922bp vacuumcryo-unit,thinsputteredwithathinlayerofgold–palladium,
+NatureCommunications|( 2024)1 5:2894 10
+--- Page 11 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+andfurtherinsertedintotheobservationchamberwitharod.Micro- Seedingsoftobaccoweregrowninthecultureroomat28°Cfor
+scopic observations of the fruit pericarp using a scanning electron 20–30days,andtheleaveswereharvestedtoisolatemesophyllpro-
+microscope(JEOL;#JSM7500F;Sichuanuniversity)withanaccelera- toplasts.Transfectionwasperformedasdescribedinref.44,anddual-
+tionvoltageof15kV. luciferasedetection wasconducted according to the manualof the
+Dual-LuciferaseReporterAssaySystemE1960(Promega,Madison,WI,
+Sampleextractionandmetabolomicsanalysis USA;E1910)at~14–16haftertransfection.Foreachassay,threeinde-
+Preparation ofextracts and theprofiling ofSGAsintomato tissues, pendent biologicalreplicates and twotechnologicalreplicates were
+includingleavesandthepericarpoffruitswereperformedasdescri- performed.
+bedinrefs.3,7,38.Briefly,afterfreeze-dried,thesampleswereground
+intofinepowerusingautomaticsamplerapidgrinder(50Hz,1min, ElectrophoreticMobilityShiftAssays(EMSA)
+repeat3times).0.1gfreeze-driedtissueswereextractwith1mL80% ThefullcodingsequenceofGAME9andMYC2wereamplifiedfrom
+methanol containing 0.1% formic acid (1:10 weight/volume radio), MicroTom, and then inserted into pGEX-4T-1 vector to produce
+vigorouslyvortexed30sandsonicatedfor30minat4°C,followedby GAME9-GSTandMYC2-GSTfusionproteins.Therecombinantfusion
+vortexingagainfor30sand10minofcentrifugationat20,000g.The proteinwithaGST-tagwasexpressedinTransBL21cellsandRosetta
+supernatant was filtered through a 0.22μm polytetrafluoroethylene (DE3)E.colicells(Transgene,Beijing,China)with0.1mMisopropyl-1-
+membranefilterandanalyzedusingtheSCIEXTripleQuadTM5500LC- thio-D-galactopyranoside(IPTG)at18°Cfor14h,affinitypurifiedusing
+MS/MS System with the Ultra-High Performance Liquid Chromato- GlutathioneSepharose4B(GEHealthcare,Chicago,IL,USA)according
+graphy coupled with Mass Spectrometry (UPLC-MS) column con- tomanufacturer’sinstructions,thatpurifiedproteinsweredetectedby
+nectedonlinetoaphotodiodearraydetector(Shimadzu),separation 10% SDS-PAGE. The probes containing a G-box or GC-rich element
+ofmetabolitesanddetectionoftheelutedcompoundmasses,mobile derived from the GE1 were synthesized with a 3’-biotin label and
+phases A and B, column temperature, solvent flow and injection annealed to form double-stranded oligonucleotides. The unlabeled
+volumeswereasdescribed.Allsampleswereperformedinbiological DNAfragmentwasusedascompetitor,andthemutatedprobeshad
+triplicate. The relative quantification of SGAs metabolites was per- the variant G-box or GC-rich element that had been changed to
+formedusingα-tomatineasstandard. AAAAAAorAAAAAAA.Thepurifiedproteins(20–40ngfusionprotein
+perreaction)wereincubatedwithprobesinabindingbuffer(10mM
+High-throughchromosomeconformationcapture(Hi-C) Tris-HCl[pH7.2],50mMKCl,1mMDTT,2.5%glycerol,0.05%NP-40,
+sequencingandanalysis and50ng·μL−1polydeoxy[inosinate-cytidylate])atroomtemperature
+Hi-C was performed on tomato fruits from WT and ws at7 DPA as for20min.Protein-DNAcomplexeswereseparatedon5%(w/v)native
+described in refs. 39,40. High-qualityHi-Csequencing libraries con- polyacrylamide gel electrophoresis and transferred to nylon mem-
+structedbya4-cutterrestrictionenzymeDpnIIwereprepared.TheHi- branes,andthebiotin-labeledprobesweredetectedaccordingtothe
+Clibrarieswereamplifiedby12–14cyclesPCR,andsequencedinIllu- instructionsprovidedwiththeEMSAkit(ThermoFisher;20148)for
+minaHiSeqplatform.Sequencinginteractingpatternwasobtainedby chemiluminescent detection. The sequence of the biotin-labeled
+IlluminaHiSeqinstrumentwith2×150-bpreads.Afteradaptortrim- probeswaslistedinSupplementaryData11.
+ming,lowqualityandshortreadsremovalusingfastpv0.22.0,then
+read ends were paired and deduplicated. Juicer41 was used to align DNApull-downassay
+clean reads against tomato reference genome (SL4.0) to construct ToproduceGAME9-HISfusionprotein,full-lengthCDSofGAME9was
+contactmatrices(MAPQ≥30).BasedonDNAfragmentsize,GCcon- PCRamplifiedandclonedintopET28avector.TherecombinantGST,
+tentandothergenomicfeatures,andcomparingtheobservedinter- MYC2-GST (from vector pGEX-4T-1), HIS and GAME9-HIS proteins
+actions with the estimated expected interactions,wefinallydefined wereproducedinBL21codonplusEscherichiacolicellsandpurified.
+significant interactions as P<1×10–15. Next, arrowhead with para- ThetruncatedfragmentofGE1-3(500bp),wasamplifiedbyPCRusing
+meter ‘-k 10kb’ was used to obtain TADs and Hiccups42 with para- 5-biotin-labeledprimers.ForDNApull-downassay,GAME9-HISprotein
+meters‘-m512-r5000,10000-kKR-f.1,.1-p4,2-i7,5-t0.02,1.5,1.75,2-d (40μg) was incubated with biotin-labeled DNA together with resin-
+20000,20000’ were used to chromatin loops. HiC heatmap and bound GST or MYC2-GST fusion proteins in HKMG buffer (pH 7.9,
+chromatinloopsmapwerevisualizedbyHiCExplore43. 10mM HEPES, 100mM KCl, 5mM MgCl2, 10% [v/v] glycerol, 1mM
+DTT, and 0.5% [v/v] NP-40) containing protease and phosphatase
+Transientassay inhibitorsat4°Covernight.Streptavidinagarosebeads(Sigma;16-162)
+Totesttheenhanceractivity,GE1,GE1 (495bpT-DNAsequence was used for pulled down the DNA-binding proteins, and samples
+T-DNA
+wasinsertedattheT-DNAinsertionsitetomimicGE1inws),GE176(the detectedbyimmunoblotanalysisusingananti-GSTantibody(1/1000,
+variantofGE1)andtruncatedsegmentsofGE1(EI,EII,andEIII)were Cell Signaling Technologies, #2622) and anti-HIS antibody (1/3000,
+separately cloned into PGL3 vector with Minimal promoter 35S CellSignalingTechnologies,#9991).
+(mp35S)-drivenLuciferase(LUC).Tofurtherexamtheenhanceractivity
+totargetgenes,theGAME18promoter(proG18),theGAME1promoter Chromatinimmunoprecipitation(ChIP)followedbyqPCR
+(proG1),andtheGAME17promoter(proG17)linkedtomp35Sfollowing (ChIP-qPCR)
+these fragments (EI, EII, EIII and GE1) were constructed as reporter ChIPassayswereperformedonWT,ws,GAME9-OE,andMYC2-OElines
+plasmids. asdescribedinref.45.Inbrief,thefruitsatdifferentstageswerehar-
+ForthetransactivationassaystotesttheregulationofMYC2and vested and cross-linked with 1% (v/v) formaldehyde under vacuum
+GAME9ontheenhancers,full-lengthCDSofGAME9andMYC2were about15min,whichwasquenchedin0.125Mglycineundervacuum
+individuallyclonedintothepGreenII62skvectorwithanCaMV35S for 5min. After three times washed, the quenched samples were
+promoterwereconstructedaseffectors.Tofurtherexplorethefunc- quicklyfrozeninliquidnitrogen.Nucleiwereisolatedbyresuspending
+tionsofMYC2andGAME9proteinsinthetranscriptioncomplex,the thepulverizedtissueinice-coldHondabuffer(0.44Msucrose,20mM
+variant GE1ΔMYC2 (mutated the MYC2 bonding site), GE1ΔGAME9 HEPES,5mMDTT,1mMPMSF,1.25%Ficoll400,2.5%Dextran40,0.5%
+(mutated the GAME9 bonding site), and GE1ΔMYC2ΔGAME9 (mutated Triton X-100, and proteaseand phosphataseinhibitor) and passage
+both the MYC2 and GAME9 bonding sites) were cloned into PGL3 throughtwolayersofmiracloth(Millipore)at4°C.Thechromatinwas
+vectorasreporters.pRL-nullvectorwasusedastheinternalcontrol, pelletedandresuspendedinnucleidilutionbuffer(1MTris-HCl[pH
+whichhadthemp35S-drivenRenillaLuciferase(REN). 8.0], 0.5M EDTA, 10% SDS, 100mM PMSF, and protease and
+NatureCommunications|( 2024)1 5:2894 11
+--- Page 12 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+phosphataseinhibitors),andsonicatedonBioruptorsystemfor11min 7. Kazachkova,Y.etal.TheGORKYglycoalkaloidtransporteris
+(30%power,10s“ON”and10s“OFF”)toshearDNAfragmentsof200- indispensableforpreventingtomatobitterness.Nat.Plants7,
+800bplong. 468–480(2021).
+ThechromatinswereimmunoprecipitatedwithproteinAagarose 8. Cardenas,P.D.etal.GAME9regulatesthebiosynthesisofsteroidal
+beadsandantibodiesagainstFLAG(1/50,CellSignalingTechnologies, alkaloidsandupstreamisoprenoidsintheplantmevalonatepath-
+#14793), or H3K27ac (1/100, Cell Signaling Technologies; #8173), or way.Nat.Commun.7,10654(2016).
+anti-RNA polymerase II (1/500, Abcam, #ab 264350) and then incu- 9. Yu,G.etal.AnallelicvariantofGAME9determinesitsbindingcapa-
+bated at 4°C overnight. The beads were washed in low salt buffer citywiththeGAME17promoterintheregulationofsteroidalgly-
+(150mM NaCl, 0.1% [w/v] SDS, 1% [v/v] Triton X-100, 2mM EDTA, coalkaloidbiosynthesisintomato.J.Exp.Bot.71,2527–2536(2020).
+20mMTris-HCl[pH8.0]),thenwashedinhighsaltbuffer(500mM 10. Zhu,G.etal.Rewiringofthefruitmetabolomeintomatobreeding.
+NaCl,0.1%[w/v]SDS,1%[v/v]TritonX-100,2mMEDTA,20-mMTris- Cell172,249–261.e212(2018).
+HCl[pH8.0]),andthenwashedinLiClbuffer(250mMLiCl,1%[w/v] 11. Panda,S.etal.Steroidalalkaloidsdefencemetabolismandplant
+sodiumdeoxycholate,1%[v/v]NP-40,1mMEDTA,10mMTris-HCl[pH growtharemodulatedbythejointactionofgibberellinandjas-
+8.0]), and finally washed twice in TE buffer (1mM EDTA, 10mM monatesignalling.N.Phytol.233,1220–1237(2022).
+Tris–HCl [pH 8.0]). Samples were incubated at 65°C overnight for 12. Levine,M.,Cattoglio,C.&Tjian,R.Loopingbacktoleapforward:
+reversingcrosslink,andthenincubatingwith50mg/mLProteinaseK transcriptionentersanewera.Cell157,13–25(2014).
+(CellSignalingTechnologies;#10012S)at65°Cfor3h.Theimmuno- 13. Shlyueva,D.,Stampfel,G.&Stark,A.Transcriptionalenhancers:
+precipitated chromatin was recovered, dissolved in water for sub- frompropertiestogenome-widepredictions.Nat.Rev.Genet.15,
+sequentqPCRanalysis. 272–286(2014).
+14. Weber,B.,Zicola,J.,Oka,R.&Stam,M.Plantenhancers:acallfor
+Phylogenetictree discovery.TrendsPlantSci.21,974–987(2016).
+PhylogenetictreeofGE1wasbuiltafteralignmentof10kbsequence 15. Zabidi,M.A.&Stark,A.Regulatoryenhancer-core-promotercom-
+around GE1 (5kb upstream and 5kb downstream) using MUSCLE municationviatranscriptionfactorsandcofactors.TrendsGenet.
+algorithmandMaximumLikelihoodclustering.Thesequencedataof 32,801–814(2016).
+GE1from46tomatoaccessionsaccordingtoRef.46.Analyseswere 16. Nutzmann,H.W.etal.Activeandrepressedbiosyntheticgene
+conductedusingRAxMLsoftwareappliedwith100-timesbootstrap47. clustershavespatiallydistinctchromosomestates.Proc.Natl.
+Acad.Sci.USA117,13800–13809(2020).
+Statisticalanalysis 17. Quevedo,M.etal.Mediatorcomplexinteractionpartnersorganize
+Allexperimentswererepeatedatleastthreetimesindependently,and thetranscriptionalnetworkthatdefinesneuralstemcells.Nat.
+resultsfromrepresentativedatasetsarepresented.Statisticalanalysis Commun.10,2669(2019).
+usingunpairedtwo-tailedStudent’st-testandone-wayANOVA.Rela- 18. Yan,W.etal.Dynamiccontrolofenhanceractivitydrivesstage-
+tedinformationislistedintheSourceData. specificgeneexpressionduringflowermorphogenesis.Nat.
+Commun.10,1705(2019).
+Reportingsummary 19. Iwafuchi-Doi,M.&Zaret,K.S.Pioneertranscriptionfactorsincell
+Further information on research design is available in the Nature reprogramming.GenesDev.28,2679–2692(2014).
+PortfolioReportingSummarylinkedtothisarticle. 20. Wang,H.etal.MED25connectsenhancer-promoterloopingand
+MYC2-dependentactivationofjasmonatesignalling.Nat.Plants5,
+Dataavailability 616–625(2019).
+Thewholegenomeresequencingdata,theRNA-SeqdataandtheHi-C 21. Zhao,H.etal.Identificationandfunctionalvalidationofsuper-
+sequencing data have been deposited in the Genome Sequence enhancersinArabidopsisthaliana.Proc.Natl.Acad.Sci.USA119,
+Archive (GSA) under accession number CRA011801. The DNase-seq e2215328119(2022).
+data,andChIP-seqdata(H3K27ac,H3K4me3,H3K27me3andMYC2) 22. Huang,Y.etal.HSFA1amodulatesplantheatstressresponsesand
+weredownloadedfromNCBI(BioProjects:PRJNA381300,SRA046131 altersthe3Dchromatinorganizationofenhancer-promoterinter-
+and PRJNA375842)23,24,26. The source data for Figs. 1–6, and Supple- actions.Nat.Commun.14,469(2023).
+mentaryFigs.1–4areprovidedasaSourceDatafile.Sourcedataare 23. Zhong,S.etal.Single-baseresolutionmethylomesoftomatofruit
+providedwiththispaper. developmentrevealepigenomemodificationsassociatedwith
+ripening.Nat.Biotechnol.31,154–159(2013).
+References 24. Lü,P.etal.Genomeencodeanalysesrevealthebasisofconvergent
+1. Friedman,M.Tomatoglycoalkaloids:roleintheplantandinthe evolutionoffleshyfruitripening.Nat.Plants4,784–791(2018).
+diet.J.Agric.FoodChem.50,5751–5780(2002). 25. Andersson,R.etal.Anatlasofactiveenhancersacrosshumancell
+2. Itkin,M.etal.GLYCOALKALOIDMETABOLISM1isrequiredforster- typesandtissues.Nature507,455–461(2014).
+oidalalkaloidglycosylationandpreventionofphytotoxicityin 26. Du,M.etal.MYC2orchestratesahierarchicaltranscriptionalcas-
+tomato.PlantCell23,4507–4525(2011). cadethatregulatesjasmonate-mediatedplantimmunityintomato.
+3. Itkin,M.etal.Biosynthesisofantinutritionalalkaloidsinsolanaceous PlantCell29,1883–1906(2017).
+cropsismediatedbyclusteredgenes.Science341,175–179(2013). 27. Wong,E.S.etal.Deepconservationoftheenhancerregulatory
+4. Friedman,M.Potatoglycoalkaloidsandmetabolites:rolesinthe codeinanimals.Science370,eaax8137(2020).
+plantandinthediet.J.Agric.FoodChem.54,8655–8681(2006). 28. Field,B.&Osbourn,A.E.Metabolicdiversification-independent
+5. Sonawane,P.D.etal.Short-chaindehydrogenase/reductasegov- assemblyofoperon-likegeneclustersindifferentplants.Science
+ernssteroidalspecializedmetabolitesstructuraldiversityand 320,543–547(2008).
+toxicityinthegenusSolanum.Proc.Natl.Acad.Sci.USA115, 29. Oh,S.etal.Enhancerreleaseandretargetingactivatesdisease-
+E5419–E5428(2018). susceptibilitygenes.Nature595,735–740(2021).
+6. Cardenas,P.D.etal.Pathwaystodefensemetabolitesandevading 30. Boycheva,S.,Daviet,L.,Wolfender,J.L.&Fitzpatrick,T.B.Therise
+fruitbitternessingenusSolanumevolvedthrough2-oxoglutarate- ofoperon-likegeneclustersinplants.TrendsPlantSci.19,
+dependentdioxygenases.Nat.Commun.10,5169(2019). 447–459(2014).
+NatureCommunications|( 2024)1 5:2894 12
+--- Page 13 ---
+Article https://doi.org/10.1038/s41467-024-47292-7
+31. Zhang,Z.etal.AmultiplexCRISPR/Cas9platformforfastand (2023NSFSC1991toY.Z.),theInstitutionalResearchFundingofSichuan
+efficienteditingofmultiplegenesinArabidopsis.PlantCellRep.35, University(2022SCUNL105toM.L.),theAppliedBasicResearchCate-
+1519–1533(2016). goryofScienceandTechnologyProgramofSichuanProvince
+32. Chen,S.,Zhou,Y.,Chen,Y.&Gu,J.fastp:anultra-fastall-in-one (2021YFQ0071;2022YFSY0059-1;2021YFYZ0010-5-LHtoM.L.),andthe
+FASTQpreprocessor.Bioinformatics34,i884–i890(2018). TechnologyInnovationandApplicationDevelopmentProgramof
+33. Li,H.&Durbin,R.Fastandaccurateshortreadalignmentwith Chongqing(cstc2021jscx-cylhX0001toM.L.).WethankDr.HsihuaWang
+Burrows-Wheelertransform.Bioinformatics25,1754–1760(2009). fromtheMassSpectrometryCoreFacilityinCollegeofLifeSciences,
+34. Deng,H.etal.SlERF.F12modulatesthetransitiontoripeningin SichuanUniversityfortheassistanceinmetabolicanalysis.
+tomatofruitbyrecruitingtheco-repressorTOPLESSandhistone
+deacetylasestorepresskeyripeninggenes.PlantCell34, Authorcontributions
+1250–1272(2022). M.L.plannedanddesignedtheresearch;F.B.,P.S.,H.D.,Y.W.,Y.C.and
+35. Kim,D.,Paggi,J.M.,Park,C.,Bennett,C.&Salzberg,S.L.Graph- M.W.performedexperiments.T.M.,Y.Z.,J.P.andZ.L.analyzeddata.F.B.,
+basedgenomealignmentandgenotypingwithHISAT2andHISAT- M.L.andM.B.wrotethemanuscriptandY.H.helpedimprovethe
+genotype.Nat.Biotechnol.37,907–915(2019). manuscript.
+36. Danecek,P.etal.TwelveyearsofSAMtoolsandBCFtools.Giga-
+science10,giab008(2021). Competinginterests
+37. Petit,J.etal.Analysesoftomatofruitbrightnessmutantsuncover Theauthorsdeclarenocompetinginterests.
+bothcutin-deficientandcutin-abundantmutantsandanewhypo-
+morphicalleleofGDSLlipase.PlantPhysiol.164,888–906(2014). Additionalinformation
+38. Li,Y.etal.MicroTommetabolicnetwork:rewiringtomatometabolic SupplementaryinformationTheonlineversioncontains
+regulatorynetworkthroughoutthegrowthcycle.Mol.Plant13, supplementarymaterialavailableat
+1203–1218(2020). https://doi.org/10.1038/s41467-024-47292-7.
+39. Zhao,L.etal.Chromatinloopsassociatedwithactivegenesand
+heterochromatinshapericegenomearchitecturefortranscrip- Correspondenceandrequestsformaterialsshouldbeaddressedto
+tionalregulation.Nat.Commun.10,3640(2019). MondherBouzayenorMingchunLiu.
+40. Belaghzal,H.etal.LiquidchromatinHi-Ccharacterizes
+compartment-dependentchromatininteractiondynamics.Nat. PeerreviewinformationNatureCommunicationsthankstheanon-
+Genet.53,367–378(2021). ymousreviewersfortheircontributiontothepeerreviewofthiswork.A
+41. Durand,N.C.etal.Juicerprovidesaone-clicksystemforanalyzing peerreviewfileisavailable.
+loop-resolutionHi-Cexperiments.CellSyst.3,95–98(2016).
+42. Rao,S.S.etal.A3Dmapofthehumangenomeatkilobasereso- Reprintsandpermissionsinformationisavailableat
+lutionrevealsprinciplesofchromatinlooping.Cell159, http://www.nature.com/reprints
+1665–1680(2014).
+43. Wolff,J.etal.GalaxyHiCExplorer3:awebserverforreproducible Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+Hi-C,captureHi-Candsingle-cellHi-Cdataanalysis,qualitycontrol isdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+andvisualization.NucleicAcidsRes.48,W177–W184(2020).
+44. Yoo,S.D.,Cho,Y.H.&Sheen,J.Arabidopsismesophyllprotoplasts: OpenAccessThisarticleislicensedunderaCreativeCommons
+aversatilecellsystemfortransientgeneexpressionanalysis.Nat. Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+Protoc.2,1565–1572(2007). adaptation,distributionandreproductioninanymediumorformat,as
+45. Zhang,Y.etal.Multi-levelengineeringfacilitatestheproductionof longasyougiveappropriatecredittotheoriginalauthor(s)andthe
+phenylpropanoidcompoundsintomato.Nat.Commun.6, source,providealinktotheCreativeCommonslicence,andindicateif
+8635(2015). changesweremade.Theimagesorotherthirdpartymaterialinthis
+46. Zhou,Y.etal.Graphpangenomecapturesmissingheritabilityand articleareincludedinthearticle’sCreativeCommonslicence,unless
+empowerstomatobreeding.Nature606,527–534(2022). indicatedotherwiseinacreditlinetothematerial.Ifmaterialisnot
+47. Stamatakis,A.RAxMLversion8:atoolforphylogeneticanalysisand includedinthearticle’sCreativeCommonslicenceandyourintended
+post-analysisoflargephylogenies.Bioinformatics30, useisnotpermittedbystatutoryregulationorexceedsthepermitted
+1312–1313(2014). use,youwillneedtoobtainpermissiondirectlyfromthecopyright
+holder.Toviewacopyofthislicence,visithttp://creativecommons.org/
+Acknowledgements licenses/by/4.0/.
+ThisworkwassupportedinpartbytheNationalNaturalScienceFoun-
+dationofChina(No.31772372andNo.32172643toM.L.andNo.32172271 ©TheAuthor(s)2024
+toH.D.),theNaturalScienceFoundationofSichuanProvince,China
+NatureCommunications|( 2024)1 5:2894 13

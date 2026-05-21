@@ -1,0 +1,807 @@
+Open Access This file is licensed under a Creative Commons Attribution 4.0 
+International License, which permits use, sharing, adaptation, distribution and 
+reproduction in any medium or format, as long as you give appropriate credit to 
+the original author(s) and the source, provide a link to the Creative Commons license, and indicate if 
+changes were made. In the cases where the authors are anonymous, such as is the case for the reports of 
+anonymous peer reviewers, author attribution should be to 'Anonymous Referee' followed by a clear 
+attribution to the source work.  The images or other third party material in this file are included in the 
+article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is 
+not included in the article’s Creative Commons license and your intended use is not permitted by statutory 
+regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright 
+holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/. 
+Peer Review File
+An Epigenetically Mediated Double Negative Cascade from
+EFD to HB21 Regulates Anther Development
+ 
+REVIEWER COMMENTS 
+ 
+Reviewer #1 (Remarks to the Author): 
+ 
+The manuscript entitled “A double negative cascade mediated by epigenetic modifications of EFD 
+to HB21 coordinates anther development in plant” reports the author’s work about the role of FED 
+and H3K27me3-mediated HB21 silencing in anther development. The authors highlight three 
+important findings in the manuscript: (1) discovering the involvement of both DNA methylation and 
+H3K27me3 in anther development, (2) linking EFD to HB21 and downstream cascades, and (3) 
+showing the newfound role of EFD in sporopollenin synthesis. This is a hot topic in the field of plant 
+reproduction and epigenetics and is worthy to be published. However, the following comments and 
+suggestions may assist authors in improving the manuscript: 
+ 
+Major points: 
+1. The authors demonstrated that the expression of DNA methyltransferase DRM2 in the efd mutant 
+could complement the pollen grain defects. This is significant evidence that confirms EFD encodes 
+a de novo DNA methyltransferase. However, it would be preferable to confirm the de novo DNA 
+methyltransferase activity of EFD by using additional and independent techniques. For example, 
+expressing other types of DNA methyltransferases, such as MET1, CMT2, and CMT3 in the efd 
+mutant, could serve as controls and validate this conclusion. 
+ 
+2. Determining whether EFD has a redundant role with DRM1/2 in de novo methylation is a crucial 
+aspect of the manuscript. Comparing the expression patterns of EFD and DRM1/2 during anther 
+and pollen development would be useful in understanding this. It is possible that only EFD is 
+expressed in the anther, but not DRM1/2. Therefore, ectopically expressing DRM2 in the efd mutant 
+could complement the phenotype. This approach can provide evidence that EFD functions as a de 
+novo DNA methyltransferase in anther and pollen development and clarify its redundancy with 
+DRM1/2. 
+ 
+3. The H3K27me3-mediated HB21 suppression is another vital finding in this manuscript. It would 
+be beneficial to examine the expression level of HB21 in PRC2 component mutants, including swn 
+clf double mutants and fie mutants, to validate this finding. Additionally, analyzing whether swn clf 
+and fie mutants exhibit similar defects in anther development would further corroborate the 
+conclusion. 
+ 
+4. Comparing the expression levels of CalS5, RPG1/SWEET5, CYP703A2 and NST2 in WT, HB21 
+overexpression plants, and hb21 plants would be an excellent approach to confirm the role of HB21 
+in suppressing the expression of downstream genes. This analysis would provide a more 
+comprehensive understanding of the role of HB21 in anther development. 
+ 
+Minor points: 
+1. “pHB21: GFP” should be revised as “gHB21: GFP” in the manuscript. 
+ 
+2. Additional information on the procedure for chip analysis, including the antibodies used, should 
+be added to the manuscript. 
+ 
+3. The replicates and statistical data for Fig 1b-g, Fig2b-d, Fig. S5, and other experiments should be 
+stated in the manuscript. 
+ 
+4. Significant tests for Fig. S1 and S2 should be performed and indicated in the manuscript. 
+ 
+5. The image resolution of some figures, such as Fig. 3d and 4c, should be enhanced to improve 
+their clarity and quality. 
+ 
+ 
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+This manuscript reports functional analyses of the EFD for its role in regulating anther 
+development. The results include phenotypes of mutants and transgenic plants, gene expression 
+patterns, DNA-methylation, protein expression/localization, and others. 
+ 
+Although, the results provide meaningful information about EFD function and mechanisms, they 
+are not sufficient to support key conclusions of the manuscript. The authors should address the 
+following comments. 
+ 
+Major comments on the experiments, analyses, and conclusions 
+1. It is not clear that EFD is a DNA methylase. The authors show that the expression of a known DNA 
+methylase DRM2 can rescue the phenotypes of the efd mutant. However, it is known that DNA 
+methylation and histone methylation/chromatin structure are inter-related, so it is possible that the 
+role of EFD is histone (or another protein) methylation, not DNA methylation. There could also be 
+other indirect effect of the EFD on in vivo DNA methylation. 
+It is important to demonstrate that EFD can methylate DNA in vitro. It was mentioned that there is 
+supporting evidence in a previous paper, but the DNA was not analyzed directly for methylation. 
+2. What is the sequence similarity between EFD and DRM2? 
+3. It should be possible to obtain a predicted 3D structure of EFD and compare to the structure of 
+DRM2. This could provide support that EFD is a DNA methylase. 
+4. How many DRM2 transgenic plants were obtained? How many showed normal developmental 
+and fertility phenotypes? Is the DRM2 transgene expressed at similar levels to the EFD gene? 
+5. Do the DRM2 transgenic plants show any difference from the wild-type plants in morphology, 
+fertility, or gene expression (transcriptomes)? 
+6. If EFD can be shown to methylate DNA in vitro, a specific point mutation can be generated that 
+disrupts the DNA methylase activity (using in vitro tests). A further test for the importance of the 
+DNA methylation activity of EFD can be performed using such a specific point mutation, by 
+introducing the mutation into the efd mutant background and then examining the developmental 
+phenotype and DNA methylation pattern (on HB21 genomic sequence, for example). 
+7. To test for rescue of efd mutant phenotypes, three putative downstream genes were expressed 
+using three different promoters, respectively. It is not clear why three promoters were used. Only 
+one of the transgenes (pAMS: CYP703A2) was able to rescue. Could the AMS promoter be better 
+than the other two promoters? Were the expression levels or patterns different from the three 
+different transgenes? 
+8. The characterization of HB21 is rather limited. What is its expression pattern? Did the authors 
+perform a rescue experiment by introducing a wild-type HB21 gene into the hb21 mutant? Does the 
+mutant have any subtle developmental phenotype, of the flower, the anther, or pollen grains? Are 
+known anther or pollen gene expression changed in the hb21 mutant? 
+9. Beside the changes of gene expression in the efd hb21 double mutant that were reported in the 
+manuscript, any changes of gene expression in the hb21 single mutant? Were the CYP703A2, NST1, 
+and NST2 gene expressed changed in the hb21 mutant? Any other genes? 
+10. The analyses of several HB21 related transgenes need further support. The author compared 
+transgene expression using RT-PCR and GFP signals. It is known that different transgenic plants of 
+the same transgene can show widely different expression levels, due to variation in copy number of 
+transgene, local chromatin environment for expression, and other factors. Therefore, it is not 
+enough to show one example of each transgene, and conclude they are expressed at different 
+levels. Transgene copy number should be estimated using quantitative PCR with genomic DNA, and 
+multiple plants with the same transgenic copy number for each transgene should be used for 
+expression analyses. This way, a range of expression levels can be obtained for each transgene, and 
+the majority of plants, or a median value, can be used for comparison of different transgenes. 
+11. GFP signals are not accurate estimates of gene expression levels, but can provide localization 
+information. 
+12. Transient expression in tobacco leaves should include a control for copy number, such as a 
+reporter gene that is independent of EFD and located on the same plasmid. The level of this second 
+reporter gene can be used as a control. 
+13. The direct binding of EFD to the HB21 gene should be shown using ChIP-PCR. 
+14. Is there any information how EFD could specifically repress HB21? 
+15. The direct binding of HB21 to CYP703A2 and other putative target genes should be shown using 
+ChIP-PCR. 
+The writing should be further improved. The following are some examples, but there are others. 
+16. For example, the authors sometimes used mutant phenotypes to claim that a gene is 
+responsible for some process (line 226). Loss-of-function analyses provide evidence for the need or 
+requirement of gene for the process, whereas gain-of-function studies can help understand 
+whether a gene is sufficient (in a specific circumstance) for the process. 
+17. Also, sometimes it is not clear what a pronoun refers to. Example, line 21, does “its” refer to EFD 
+or HB21? Readers might be able to figure out the meaning from the context, but explicit statements 
+are better because they are less ambiguous. 
+18. Line 71-72, EFD has not been shown to have de novo DNA methyltransferase activity, only the 
+efd mutant was rescue by a de novo DNA methylase. The results are not sufficient for the 
+conclusion. 
+The sentence on line 166 should also be modified. 
+19. Another problem is when the subject contains two parts, both are not properly matched with 
+the verb; example: lines 23-24, the authors stated that “both EMSA and tobacco transient 
+expression assays showed that HB21 repressed the expression of …..”, but EMSA only showed 
+binding, not repression of gene expression. 
+20. Additional minor comments: 
+In the title, the words “in plant” are not needed, because anther development is in plant. 
+Lines 32-34, some words need to be changed; one line 33 “in the non-methylation DNA strand” 
+should be changed to “in the unmethylated DNA” because both strands of DNA should be 
+unmethylated, but the words could be interpreted as only one strand is non-methylated. Also, on 
+line 34, “initial methylation on the DNA strand” should be changed to “initial methylation on one of 
+the DNA strands”, to be clear that one of the strand is still unmethylated. 
+Line 44-45: change “the repressively expressed genes” to “repressed genes” 
+Line 121, what is the meaning of “pEFD: NST2 ABORTED MICROSPORES (AMS)”? Is seems that the 
+transgene should be pEFD: NST2. 
+Figure S2, there appear to be a third bar of very low values for both NST1 and NST2, but this is not 
+explained. Maybe it was an oversight in making this figure. It should be deleted if no information is 
+to be shown. 
+The references should be formatted properly. 
+ 
+Reviewer #1 (Remarks to the Author): 
+ 
+The manuscript entitled “A double negative cascade mediated by epigenetic modifications 
+of EFD to HB21 coordinates anther development in plant” reports the author’s work about 
+the role of FED and H3K27me3-mediated HB21 silencing in anther development. The 
+authors highlight three important findings in the manuscript: (1) discovering the 
+involvement of both DNA methylation and H3K27me3 in anther development, (2) linking 
+EFD to HB21 and downstream cascades, and (3) showing the newfound role of EFD in 
+sporopollenin synthesis. This is a hot topic in the field of plant reproduction and epigenetics 
+and is worthy to be published. However, the following comments and suggestions may 
+assist authors in improving the manuscript: 
+ 
+Major points: 
+1. The authors demonstrated that the expression of DNA methyltransferase DRM2 in the 
+efd mutant could complement the pollen grain defects. This is significant evidence that 
+confirms EFD encodes a de novo DNA methyltransferase. However, it would be preferable 
+to confirm the de novo DNA methyltransferase activity of EFD by using additional and 
+independent techniques. For example, expressing other types of DNA methyltransferases, 
+such as MET1, CMT2, and CMT3 in the efd mutant, could serve as controls and validate 
+this conclusion. 
+Answer: Thank you for this crucial suggestion! We have chosen CMT3 which is a DNA 
+methyltransferase required for maintaining DNA methylation (Lindroth et al., Science, 2001) 
+as a control. pEFD:CMT3 was constructed and transformed into the efd homozygous 
+mutants. The results showed that CMT3 failed to complement the male sterile defects in 
+efd (0/15; Figure S1c). This result further supports that EFD is likely to be a de novo DNA 
+methyltransferase. The result has been added into the revised manuscript. Thank you! 
+ 
+2. Determining whether EFD has a redundant role with DRM1/2 in de novo methylation is 
+a crucial aspect of the manuscript. Comparing the expression patterns of EFD and 
+DRM1/2 during anther and pollen development would be useful in understanding this. It is 
+possible that only EFD is expressed in the anther, but not DRM1/2. Therefore, ectopically 
+expressing DRM2 in the efd mutant could complement the phenotype. This approach can 
+provide evidence that EFD functions as a de novo DNA methyltransferase in anther and 
+pollen development and clarify its redundancy with DRM1/2.  
+Answer: According to our RT-qPCR results, EFD, DRM1 and DRM2 were all expressed 
+in both the vegetative cells (root, leave, stem) and in floral buds in a low level (figure). 
+However, the pEFD:GFP showed that EFD was expressed in various cells in anther layer 
+including endothecium, tapetum and microsporocytes (Figure S1f), while the drm1 drm2 
+showed normal fertility, especially the pollen production (Figure S1c), which is similar to 
+that of the wild type. A recent research showed that DRMs may function in the RNA splice 
+of the meiotic related genes (28%; Walker et al., Nature Plants, 2018), suggesting its role 
+in male meiosis. However, this effect is too slight to affect pollen development and 
+production. These information suggest that EFD plays a more crucial role in pollen 
+development than DRM2. Thank you for your suggestion! 
+ 
+3. The H3K27me3-mediated HB21 suppression is another vital finding in this manuscript. 
+It would be beneficial to examine the expression level of HB21 in PRC2 component 
+mutants, including swn clf double mutants and fie mutants, to validate this finding. 
+Additionally, analyzing whether swn clf and fie mutants exhibit similar defects in anther 
+development would further corroborate the conclusion.  
+Answer: Thank you for this suggestion! 1) We searched the open database for the 
+H3K27me3 immuno-chromatin precipitation (Ch-IP) data in both swn clf double mutant 
+(Shu et al., Plant Direct, 2019) and mifie knockdown mutant (Ye et al., Nature, 2022), 
+finding that the H3K27me3 deposition on the HB21 gene is significantly reduced in these 
+two mutants (Figure S11). These information further support that the trimethylation of 
+H3K27 affects the deposition on HB21. 2) We obtained the swn-1 clf-50 double mutant 
+from professor Justin Goodrich from the University of Edinburgh. Unfortunately, based on 
+the locus analyses, we failed to identify the double homozygous mutant (swn-1-/- clf-50-/-; 
+n=16). This may be because the embryo lethal of the swn clf double homozygous mutant. 
+But we found the pollen grains were defective to various degrees in different anthers of the 
+swn-1-/- clf-50+/- heterozygous mutants (Figure S13a and b). The pollen wall was defective 
+surrounding pollen grains (Figure S13c). As the seeds we obtained were very limited and 
+the double mutant grew very slowly (about 4~5 months for a whole life cycle), we cannot 
+get more information about this double mutant before our resubmission. Taken together, 
+these results may further indicate that H3K27me3 deposition repressed the expression of 
+HB21. Thank you again for this suggestion! 
+ 
+4. Comparing the expression levels of CalS5, RPG1/SWEET5, CYP703A2 and NST2 in 
+WT, HB21 overexpression plants, and hb21 plants would be an excellent approach to 
+confirm the role of HB21 in suppressing the expression of downstream genes. This 
+analysis would provide a more comprehensive understanding of the role of HB21 in anther 
+development. 
+Answer: We performed the RT-qPCR experiment of CalS5, RPG1/SWEET5, CYP703A2 
+and NST2 in Wt, the p35S:HB21 overexpression line and the hb21 single mutant. Results 
+showed that these genes were downregulated, while HB21 was significantly upregulated 
+in the p35S:HB21 overexpression line (Figure S9). In the hb21 mutant, the expression of 
+these genes displayed no significant difference compared with those in the wild type 
+(Figure S6f). These results suggest that the expression of HB21 should be repressed 
+during anther development to ensure the normal expression of these genes. The knockout 
+of HB21 did not affect the normal anther development. The related data were added into 
+the revised manuscript. Thank you for your detailed suggestions! 
+ 
+Minor points: 
+1. “pHB21: GFP” should be revised as “gHB21: GFP” in the manuscript. 
+Answer: This mistake has been corrected in the revised manuscript.  
+ 
+2. Additional information on the procedure for chip analysis, including the antibodies used, 
+should be added to the manuscript. 
+Answer: These information have been added in the revised manuscript! Thank you! 
+ 
+3. The replicates and statistical data for Fig 1b-g, Fig2b-d, Fig. S5, and other experiments 
+should be stated in the manuscript. 
+Answer: The replicates and statistical data have been added in the revised manuscript. 
+Thank you for this careful suggestion!  
+ 
+4. Significant tests for Fig. S1 and S2 should be performed and indicated in the manuscript. 
+Answer: The significant tests required for several statistical results in the manuscript have 
+all been tested. Thank you for this careful suggestion!  
+ 
+5. The image resolution of some figures, such as Fig. 3d and 4c, should be enhanced to 
+improve their clarity and quality. 
+Answer: The images with low resolution have been replace in the revised manuscript, 
+thank you!  
+ 
+ 
+ 
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+This manuscript reports functional analyses of the EFD for its role in regulating anther 
+development. The results include phenotypes of mutants and transgenic plants, gene 
+expression patterns, DNA-methylation, protein expression/localization, and others.  
+ 
+Although, the results provide meaningful information about EFD function and mechanisms, 
+they are not sufficient to support key conclusions of the manuscript. The authors should 
+address the following comments. 
+ 
+Major comments on the experiments, analyses, and conclusions 
+1. It is not clear that EFD is a DNA methylase. The authors show that the expression of a 
+known DNA methylase DRM2 can rescue the phenotypes of the efd mutant. However, it is 
+known that DNA methylation and histone methylation/chromatin structure are inter-related, 
+so it is possible that the role of EFD is histone (or another protein) methylation, not DNA 
+methylation. There could also be other indirect effect of the EFD on in vivo DNA 
+methylation. 
+It is important to demonstrate that EFD can methylate DNA in vitro. It was mentioned that 
+there is supporting evidence in a previous paper, but the DNA was not analyzed directly 
+for methylation. 
+Answer: Thank you for this crucial suggestion! Based on this suggestion, we have 
+performed the in vitro DNA methyltransferase activity examination of EFD vitro using both 
+the full length EFD and the potential methylase domain (1~260aa) for several times, but 
+the DNA sequence treated with EFD did not show the C to T change in vitro. We think this 
+may be because the in vitro system cannot fully work without some other unknown factors 
+that may be required for the DNA methylation by EFD in vivo. We still believe that EFD is 
+likely to be a de novo DNA methyltransferase mainly because: 1) DRM2 has been 
+demonstrated to be a de novo DNA methyltransferase and can complement the defects in 
+the efd mutant. And DRM2 has not been reported to show the function in the methylation 
+of histone or other proteins up to now. 2) The transgenic experiments showed that CMT3 
+failed to rescue the male sterility of efd, while CMT3 is not a de novo DNA 
+methyltransferase but required for maintaining DNA methylation. 3) We performed the 
+structure prediction and sequence analyses as you suggested. The results showed that 
+the core domain of EFD and DRM2 displayed similar structure and have several conserved 
+amino acids (Figure S1). 4) SWN, CLF and FIE are the members of PRC complex which 
+functions in histone 3 K27 trimethylation. The trimethylation of H3K27 was largely reduced 
+in the swn-1 clf-50 double mutant and amifie (Figure S12), which indicates that these three 
+proteins are responsible for the trimethylation of H3K27. Some of these information have 
+been added into the result or the discussion part of the manuscript. Of course, we will make 
+effort to modify the experimental conditions to test the de novo methylation activity of EFD 
+using other in vitro or in vivo methods in the future. Thank you again for your critical 
+suggestion. 
+ 
+ 
+2. What is the sequence similarity between EFD and DRM2?  
+Answer: We have compared the core area in the SAM-MT domain (methyltransferase 
+domain) between EFD and DRM2. Sequence alignment of the methyltransferase domain 
+between EFD and DRM2 showed that the I104，V105，Q108，V110，L115，V117，F118 
+in EFD have the identity or similarity amino acids to those in the DRM2 core area (Figure 
+S1e). Both of these two information supports that EFD is likely to be a de novo DNA 
+methyltransferase. The related results were added into the revised manuscript. Thank you 
+for this detailed suggestion! 
+ 
+3. It should be possible to obtain a predicted 3D structure of EFD and compare to the 
+structure of DRM2. This could provide support that EFD is a DNA methylase.  
+Answer: We have compared the predicted 3D-structure of both EFD and DRM2. Both of 
+these two proteins have the similar structure in the core area of SAM-MT methyltransferase 
+domain (Figure S1d). Sequence alignment also suggests the identical or similar amino 
+acids in the core area sequence of EFD and DRM2 as shown in the answer of the previous 
+question. Thank you for this suggestion! We have added these results in the revised 
+manuscript. 
+ 
+4. How many DRM2 transgenic plants were obtained? How many showed normal 
+developmental and fertility phenotypes? Is the DRM2 transgene expressed at similar levels 
+to the EFD gene? 
+Answer: We have obtained sixteen lines of the transgenic pEFD: DRM2 plants, and eleven 
+lines showed fertility restoration (Figure 1). All these fertile lines displayed normal 
+vegetative development, similar to that of the wild type. We also detected the expression 
+of DRM2 in the transgenic lines which was restored to the level of EFD and DRM2 in the 
+wild type (Figure S1a). The related results were added into the revised manuscript. Thank 
+you for your detailed suggestion! 
+ 
+5. Do the DRM2 transgenic plants show any difference from the wild-type plants in 
+morphology, fertility, or gene expression (transcriptomes)? 
+Answer: All the DRM2 complemented lines displayed normal vegetative development and 
+fertility in the DRM2 transgenic plants, similar to those in the wild type (Figure 1). The 
+expression of the crucial downstream genes such as CalS5, RPG1, CYP703A2 and NST2 
+were restored in the transgenic lines, compared with them in efd (Figure S1b). The related 
+results were added into the revised manuscript. Thank you for your detailed suggestion! 
+ 
+6. If EFD can be shown to methylate DNA in vitro, a specific point mutation can be 
+generated that disrupts the DNA methylase activity (using in vitro tests). A further test for 
+the importance of the DNA methylation activity of EFD can be performed using such a 
+specific point mutation, by introducing the mutation into the efd mutant background and 
+then examining the developmental phenotype and DNA methylation pattern (on HB21 
+genomic sequence, for example). 
+Answer: Thank you for this crucial suggestion! As the DNA methylation activity in vitro was 
+not able to be proved in our experiment, we did not performed the EFD point mutation 
+experiment. But our latest results showed that CMT3 was unable to complement the 
+defects of efd (Figure S1c), and the structure prediction analysis between EFD and DRM2 
+may support EFD is a de novo DNA methyltransferase (Figure S1d and e). EFD was 
+express in various anther cell layers during anther development (Figure S1f). These results 
+could support that EFD is likely a de novo DNA methyltransferase. Of course, the point 
+mutation of the crucial region of EFD are still excellent experiment to further test the activity 
+of EFD in vitro. We will make effort to test the de novo methylation activity of EFD in the 
+future. Thank you again for your detailed suggestion! 
+ 
+7. To test for rescue of efd mutant phenotypes, three putative downstream genes were 
+expressed using three different promoters, respectively. It is not clear why three promoters 
+were used. Only one of the transgenes (pAMS: CYP703A2) was able to rescue. Could the 
+AMS promoter be better than the other two promoters? Were the expression levels or 
+patterns different from the three different transgenes? 
+Answer: These promoters are tissue specific which can drive gene transcription in different 
+anther cell layers. The promoter AMS is a tapetum specific promoter (Wang et al., Plant 
+Physiol, 2018). The NPU promoter could drive gene expression in microsporocyte (Chang 
+et al., Plant Physiol, 2012). The EFD promoter is the native promoter which can drive the 
+expression in the whole anther (Hu et al., New Phyto, 2014). As RPG1 was expressed in 
+microsporocyte (Zhang et al., Plant J, 2021), we chose the NPU promoter to drive the 
+expression of RPG1. As CYP703A2 was specifically expressed in tapetum (Wang et al., 
+Plant Physiol, 2018), we chose the AMS promoter to drive the expression of CYP703A2. 
+As NST2 was expressed in anther walls including endothecium (Mitsuda et al., Plant Cell, 
+2005), and there is still no suitable promoter that specifically and effectively drives gene 
+expression in the endothecium, we chose the EFD native promoter to drive the expression 
+of NST2. We have illustrated the information of these promoters in the related part in the 
+revised manuscript. Thank you! 
+ 
+ 
+8. The characterization of HB21 is rather limited. What is its expression pattern? Did the 
+authors perform a rescue experiment by introducing a wild-type HB21 gene into the hb21 
+mutant? Does the mutant have any subtle developmental phenotype, of the flower, the 
+anther, or pollen grains? Are known anther or pollen gene expression changed in the hb21 
+mutant?  
+Answer: According to RT-PCR results in a previous paper, the HB21 was expressed in 
+various tissues such as roots, leaves, stems and floral buds (Figure 5 in Henriksson et al., 
+Plant Physiol, 2005). We also performed the RT-qPCR (Figure S4) using the RNAs from 
+these tissues as templates, confirming that HB21 was expressed in a low level in root and 
+floral buds and almost no expression in stems and leaves (Figure S5). We did not perform 
+the rescue experiment by introducing a wild-type HB21 into the hb21 single mutant 
+because the hb21 mutant exhibited normal vegetative similar to the wild type (Figure S6c). 
+Both anther and pollen development were also normal in the hb21 mutant (Figure S6d, e 
+and g). Further results showed that the expression level of CalS5, RPG1, CYP703A2 and 
+NST2 were also similar to those in the wild type (Figure S6f). These information suggest 
+that the expression of HB21 should be repressed during anther development to ensure 
+pollen development. The related results and descriptions have been added into the revised 
+manuscript. Thank you! 
+ 
+9. Beside the changes of gene expression in the efd hb21 double mutant that were reported 
+in the manuscript, any changes of gene expression in the hb21 single mutant? Were the 
+CYP703A2, NST1, and NST2 gene expressed changed in the hb21 mutant? Any other 
+genes? 
+Answer: Thank you for your question! We have examined the expression of the 
+downstream gene expression using RT-qPCR. The results revealed that the expression of 
+CalS5, RPG1, CYP703A2 and NST2 in the hb21 mutant were similar to those in the wild 
+type (Figure S6f). Combined with the low expression level of HB21, the expression of HB21 
+should be limited to maintain the normal anther and pollen development. The related 
+results and descriptions have been added into the revised manuscript. Thank you! 
+ 
+ 
+10. The analyses of several HB21 related transgenes need further support. The author 
+compared transgene expression using RT-PCR and GFP signals. It is known that different 
+transgenic plants of the same transgene can show widely different expression levels, due 
+to variation in copy number of transgene, local chromatin environment for expression, and 
+other factors. Therefore, it is not enough to show one example of each transgene, and 
+conclude they are expressed at different levels. Transgene copy number should be 
+estimated using quantitative PCR with genomic DNA, and multiple plants with the same 
+transgenic copy number for each transgene should be used for expression analyses. This 
+way, a range of expression levels can be obtained for each transgene, and the majority of 
+plants, or a median value, can be used for comparison of different transgenes. 
+Answer: Thank you for your detailed suggestion! We have re-performed the expression of 
+HB21-GFP related transgenes in the tobacco, based on the similar copy number of each 
+transgenic tobacco leaves (the Ct values of different transgenic tobacco leaves are 
+between 17~17.5 ). The related results have been added in the revised manuscript. Thank 
+you! 
+ 
+ 
+11. GFP signals are not accurate estimates of gene expression levels, but can provide 
+localization information. 
+Answer: We have added the RT-qPCR data into the related results and figure (Figure 4c). 
+Thank you! 
+ 
+12. Transient expression in tobacco leaves should include a control for copy number, such 
+as a reporter gene that is independent of EFD and located on the same plasmid. The level 
+of this second reporter gene can be used as a control. 
+Answer: We have transformed the empty reporter gene (pCAMBIA1300-GFP) into the 
+tobacco leaves as a control, and the result was added into the revised figure 4. Thank you! 
+ 
+13. The direct binding of EFD to the HB21 gene should be shown using ChIP-PCR. 
+Answer: Thank you for this suggestion! To prepare the appropriate EFD-tag transgenic 
+plants for ChIP-PCR, we have prepared several constructs (EFD-VENUS; VENUS-EFD; 
+EFD-GFP; EFD-6xmyc and 6xmyc-EFD) and transformed them into the efd homozygous 
+mutants. Unfortunately, none of these lines complemented the defects of efd mutant (n>10), 
+suggesting that both N- and C-terminal of EFD are essential for its function (like DNA 
+binding). Even so, we still collected the floral buds of the pEFD: VENUS-EFD transgenic 
+lines to perform the ChIP-PCR for several times, but no significant difference between +AB 
+and -AB samples (four times for ChIP-PCR). Subsequently, to study the direct binding of 
+EFD to the HB21 gene, we carried out the EMSA experiment using the probe containing 
+the potential DNA methylation sites on the HB21 gene. Results revealed that both full-
+length EFD and the potential methyltransferase domain of EFD (1~260aa) could directly 
+bind to the probe as a dose-dependent manner (Figure 4h). Therefore, EFD is likely to 
+directly bind to HB21. Thank you again for your suggestion!  
+ 
+14. Is there any information how EFD could specifically repress HB21? 
+Answer: Thank you for your question! It is still largely unknown how EFD could specifically 
+repress HB21. We have attempted to explore the potential interacted proteins of EFD using 
+the yeast two hybrid library, but no protein has been detected up to now. We have 
+discussed that DNA methylation by EFD might lead to the trimethylation of H3K27. 
+H3K27me3 was a repressive marker which may then prevent the transcription of coding 
+gene. 
+ 
+15. The direct binding of HB21 to CYP703A2 and other putative target genes should be 
+shown using ChIP-PCR. 
+Answer: Thank you for this suggestion! HB21 showed very low expression level in wild 
+type. The overaccumulation of HB21 led to the downregulation of the crucial downstream 
+genes, such as CalS5, RPG1, CYP703A2 and NST2. Therefore, we constructed 
+p35S:HB21-GFP and obtained its transgenic lines (the HB21 overexpression lines). The 
+floral buds of the overexpression line was used as the material to perform the ChIP-PCR. 
+Results showed that the probes on downstream genes (CalS5, RPG1, CYP703A2 and 
+NST2; Figure 6a) revealed much more fold enrichment to various degrees with the GFP 
+antibody than those with no antibody (Figure 6c). Besides, the negative control (the 
+promoter of the β-TUBULIN) showed no difference of fold enrichment with or without the 
+antibody (Figure 6c). We have added this result into the revised manuscript, thank you 
+again! 
+ 
+The writing should be further improved. The following are some examples, but there are 
+others. 
+ 
+16. For example, the authors sometimes used mutant phenotypes to claim that a gene is 
+responsible for some process (line 226). Loss-of-function analyses provide evidence for 
+the need or requirement of gene for the process, whereas gain-of-function studies can help 
+understand whether a gene is sufficient (in a specific circumstance) for the process.  
+Answer: We have revised the improper expression of the sentence. Thank you! 
+ 
+17. Also, sometimes it is not clear what a pronoun refers to. Example, line 21, does “its” 
+refer to EFD or HB21? Readers might be able to figure out the meaning from the context, 
+but explicit statements are better because they are less ambiguous. 
+Answer: We have revised the improper expression of the sentence. 
+ 
+18. Line 71-72, EFD has not been shown to have de novo DNA methyltransferase activity, 
+only the efd mutant was rescue by a de novo DNA methylase. The results are not sufficient 
+for the conclusion. 
+The sentence on line 166 should also be modified. 
+Answer: We have revised the improper expression of the sentences. Thank you! 
+ 
+ 
+19. Another problem is when the subject contains two parts, both are not properly matched 
+with the verb; example: lines 23-24, the authors stated that “both EMSA and tobacco 
+transient expression assays showed that HB21 repressed the expression of …..”, but 
+EMSA only showed binding, not repression of gene expression. 
+Answer: These incorrect descriptions have been corrected in the revised manuscript.  
+ 
+20. Additional minor comments: 
+In the title, the words “in plant” are not needed, because anther development is in plant. 
+Answer: The words “in plant” has been deleted from the title in the revised manuscript.  
+ 
+Lines 32-34, some words need to be changed; one line 33 “in the non-methylation DNA 
+strand” should be changed to “in the unmethylated DNA” because both strands of DNA 
+should be unmethylated, but the words could be interpreted as only one strand is non-
+methylated. Also, on line 34, “initial methylation on the DNA strand” should be changed to 
+“initial methylation on one of the DNA strands”, to be clear that one of the strand is still 
+unmethylated. 
+Answer: These words have been corrected in the revised manuscript. Thank you! 
+ 
+Line 44-45: change “the repressively expressed genes” to “repressed genes” Answer: The 
+words have been changed in the revised manuscript.  
+ 
+Line 121, what is the meaning of “pEFD: NST2 ABORTED MICROSPORES (AMS)”? Is 
+seems that the transgene should be pEFD: NST2. 
+Answer: The incorrect words have been deleted and corrected in the revised manuscript. 
+Thank you for your reminding! 
+ 
+Figure S2, there appear to be a third bar of very low values for both NST1 and NST2, but 
+this is not explained. Maybe it was an oversight in making this figure. It should be deleted 
+if no information is to be shown. 
+Answer: The incorrect words and bars have been deleted and corrected in the revised 
+manuscript.  
+ 
+The references should be formatted properly. 
+Answer: The references have been formatted according to the requests in the journal. 
+Thank you for your reminding! 
+REVIEWER COMMENTS 
+ 
+Reviewer #1 (Remarks to the Author): 
+ 
+Authors have addressed the comments that I pointed out in the last review. I appreciate their effort 
+to improve the manuscript. I only have some minor points that may help authors further improve 
+the manuscript. 
+ 
+1. In Figure 3b, what do 'es6' and 'ls6' mean? Are they referring to early stage and late stage? It 
+would be much better to indicate these abbreviations in the figure legend. 
+ 
+2. The formatting of figures can be improved, especially by ensuring the consistency of the width of 
+the scale bars, as well as the size and font of letters and words in all figures. 
+ 
+ 
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+Zhang et al. have made several revisions to address the comments on the previous version of their 
+manuscript reporting the analyses of EFD and HB21 in regulating anther development. They also 
+performed several new experiments in an attempt to address some comments, but the results were 
+negative; therefore, the comments were not (fully) addressed. 
+ 
+The following comments on the revised manuscript should be addressed. Specifically, stronger 
+support for the “double negative” regulation needs to be provided. 
+1. The authors stated that they have performed in vitro DNA methylase assays, but the experiments 
+were unsuccessful. It was reported that DNAs treated with EFD could not be digested with a 
+methylation sensitive enzyme, as the authors also cited. Did they include this experiment as a 
+positive control? 
+2. The authors indicated that the rescue of efd mutant by the known DNA methylase DRM2 is in 
+support of their conclusion. Also, there are some structural similarities between EFD and DRM2. 
+Generally speaking, the failed rescue of efd male sterility phenotype by CMT3 is informative, but not 
+definitive, because the failure might be due to other possible reasons. 
+Given these results, but not direct evidence for EFD being a DNA methylase on specific DNA 
+substrates, the authors should be cautious, and use “putative de novo DNA methylase” to describe 
+EFD. For example, “putative” should be added to the title of Figure 1, and other similar places in the 
+manuscript. 
+3. The authors stated that the hb21 single mutant does not have obvious morphological defects, 
+thus they did not perform a rescue experiment. However, the bh21 mutation clearly has an effect on 
+the efd mutant. Therefore, a wild-type HB21 transgene can be introduced into the efd hb21 double 
+mutant. If the reduced expression of HB21 can suppress the efd defects, then the wild-type HB21 
+transgene should make the double mutant sterile again. This is an important test to support the role 
+of HB21 in the proposed “double negative” model for regulation of anther development. 
+4. The genes that show expression changes in the efd and efd hb21 mutants should also be tested 
+in the efd hb21 mutant carrying the rescuing wild-type HB21 transgene. 
+5. The authors’ experiments using three different tags showed that they tried hard to test for binding 
+of EFD to the HB21 gene, but these constructs did not rescue efd. It is not clear whether these 
+transgenes were expressed to sufficient levels. Was there signals for the fusion proteins, in the 
+anther? Were the RNA levels similar to the wild-type EFD RNA level? 
+6. The authors reported that the DNA methylation changed in efd compared with WT. Because they 
+used DRM2 rescue of efd and the failure of CMT3 to rescue of efd to support the idea that EFD is a 
+DNA methylase, it is important to include the efd plants carrying the DRM2 or CMT3 transgene in 
+the analyses of DNA methylation of HB21 gene sequences. One can expect the DRM2 transgenic 
+plants would show DNA methylation patterns similar to the WT and the CMT3 might be similar to 
+the efd mutant. 
+7. The authors mentioned an EMSA experiment for binding EFD to HB21 DNA in vitro (this should be 
+Figure 4i, not 4h as indicated in the responses to comments). What is the probed used in the EMSA 
+experiment? Is it the sequence shown in Figure 4f? Are the C’s in the sequence all methylated? Did 
+EFD bind to unmethylated sequences? Did EFD bind to probes carrying the mutation(s) shown in 
+Figure 4f? 
+8. In Figure 4a, are the constructs pHB21:HB21-GFP with different amounts of HB21 coding region 
+for protein fusions between HB21 and GFP? The observation that the full-length fusion has the 
+lowest signal is used to support the idea that the 3’ portion of HB21 has cis elements for negative 
+regulation. This region needs to be added to the pHB21:GFP construct to test whether it is sufficient 
+to confer negative regulation. 
+9. The pHB21:GFP and pHB21:Hb21-GFP fusions (including the one in comment 8) should also be 
+tested in efd plants carrying a WT EFD gene that rescues the efd defects. 
+10. In Figure 4b, what is the meaning of the red bar under the gene diagram at the top? If this is the 
+region of nucleotides 1435 to 1540, then the regions on both sides of this region also have EFD-
+dependent DNA methylation. Do these methylation sites have an effect on HB21 expression? 
+11. Also, Figure 4b shows that the second intron contains a region (closer to the 3’ end of intron) 
+that has methylation in the WT, but much less in efd. Does this region play a role in the negative 
+regulation of HB21 expression, by EFD? 
+12. In Figure 4b, what is “HB21 geno” for the top row, related to methylation pattern? 
+ 
+ 
+ 
+Reviewer #1 (Remarks to the Author):  
+ 
+Authors have addressed the comments that I pointed out in the last review. I appreciate their effort 
+to improve the manuscript. I only have some minor points that may help authors further improve 
+the manuscript.  
+ 
+1. In Figure 3b, what do 'es6' and 'ls6' mean? Are they referring to early stage and late stage? It 
+would be much better to indicate these abbreviations in the figure legend.  
+Answer: Thank you! We have added the indication of S5~S11, eS6 and lS6 in the figure legend of 
+Figure 3b. 
+ 
+2. The formatting of figures can be improved, especially by ensuring the consistency of the width 
+of the scale bars, as well as the size and font of letters and words in all figures.  
+Answer: We have improved the scale bars, the font of letters, and the words in the figures of this 
+work. Thank you for your careful reading. 
+ 
+ 
+ 
+ 
+ 
+Reviewer #2 (Remarks to the Author):  
+ 
+Zhang et al. have made several revisions to address the comments on the previous version of their 
+manuscript reporting the analyses of EFD and HB21 in regulating anther development. They also 
+performed several new experiments in an attempt to address some comments, but the results were 
+negative; therefore, the comments were not (fully) addressed.  
+ 
+The following comments on the revised manuscript should be addressed. Specifically, stronger 
+support for the “double negative” regulation needs to be provided.  
+1. The authors stated that they have performed in vitro DNA methylase assays, but the experiments 
+were unsuccessful. It was reported that DNAs treated with EFD could not be digested with a 
+methylation sensitive enzyme, as the authors also cited. Did they include this experiment as a 
+positive control?  
+Answer: Yes, we have included the in vitro DNA methylation experiment shown in Hu et al., 2014 
+as a positive control. In our experiment, the template DNA treated with EFD could be digested by 
+the methylation sensitive enzyme (SssI) as performed in Hu’s study. However, our results of the in 
+vitro incubation of EFD with the target HB21 DNA showed that the potential methylated HB21 
+sequence still did not show the C to T conversion. We consider that it is because our DNA template 
+is different from that in Hu’s study. We used the potential methylation region on the HB21 gene as 
+a template, while the experiment in Hu’s study used a DNA fragment containing the potential 
+methylation sensitive enzyme digestion site (AACGTT: AclI) as a template which cannot fully 
+represent the methylated cytosines on HB21. Therefore, the Hu’s experiment may not fully represent 
+the DNA methylation function of EFD. We predict that EFD may require other proteins to 
+commonly perform the DNA methylation function on HB21 in vivo. Thank you for your question! 
+ 
+ 
+2. The authors indicated that the rescue of efd mutant by the known DNA methylase DRM2 is in 
+support of their conclusion. Also, there are some structural similarities between EFD and DRM2. 
+Generally speaking, the failed rescue of efd male sterility phenotype by CMT3 is informative, but 
+not definitive, because the failure might be due to other possible reasons.  
+Given these results, but not direct evidence for EFD being a DNA methylase on specific DNA 
+substrates, the authors should be cautious, and use “putative de novo DNA methylase” to describe 
+EFD. For example, “putative” should be added to the title of Figure 1, and other similar places in 
+the manuscript.  
+Answer: Thank you! We have carefully read the whole manuscript and revised the statements 
+involved in the description of “DNA methylase on specific DNA substrates”. The “putative” has 
+been added in the related positions in sentences of the revised manuscript. 
+ 
+ 
+3. The authors stated that the hb21 single mutant does not have obvious morphological defects, thus 
+they did not perform a rescue experiment. However, the bh21 mutation clearly has an effect on the 
+efd mutant. Therefore, a wild-type HB21 transgene can be introduced into the efd hb21 double 
+mutant. If the reduced expression of HB21 can suppress the efd defects, then the wild-type HB21 
+transgene should make the double mutant sterile again. This is an important test to support the role 
+of HB21 in the proposed “double negative” model for regulation of anther development. 
+Answer: Based on your suggestion, we introduced the pHB21:HB21 construct into the efd-/- hb21-
+/- double mutant. As a result, seven transgenic plants showed male sterility. This result suggests that 
+the introduction of HB21 led the fertile efd hb21 double mutant to be sterile again. Further SEM 
+observations revealed that the pollen wall pattern was obviously disrupted and the anther failed to 
+dehiscence (Figure S8). These phenotypes are similar to those in the efd phenotypes, indicating that 
+the introduced HB21 leads to the pollen wall defects and anther indehiscence as the efd single mutant 
+shows. These results were added into the revised manuscript. Thank you for your suggestion! 
+ 
+ 
+4. The genes that show expression changes in the efd and efd hb21 mutants should also be tested in 
+the efd hb21 mutant carrying the rescuing wild-type HB21 transgene.  
+Answer: The expression of the downstream genes (CalS5, RPG1, CYP703A2, NST2) have been 
+tested by RT-qPCR. All these four genes displayed obviously reduced expression level in the efd 
+hb21 mutant that carries the rescuing HB21 transgene, which is similar to those in the efd single 
+mutant. The results were added into the revised manuscript (Figure S9). Thank you! 
+ 
+ 
+5. The authors’ experiments using three different tags showed that they tried hard to test for binding 
+of EFD to the HB21 gene, but these constructs did not rescue efd. It is not clear whether these 
+transgenes were expressed to sufficient levels. Was there signals for the fusion proteins, in the anther? 
+Were the RNA levels similar to the wild-type EFD RNA level?  
+Answer: We observed the fluorescent signal of VEUNS-EFD protein using the confocal 
+microscopy (Figure S1f; pEFD:VENUS-EFD). The signals were detected in microsporocytes, 
+tapetum and tetrads during early anther developmental stages, indicating that VENUS-EFD was 
+expressed in anther cells. Besides, we detected the RNA levels of EFD in the pEFD:EFD-GFP and 
+pEFD:GFP-EFD transgenic plants using RT-qPCR. It is reported that EFD is expressed in a low 
+level in wild type flower (Hu et al., 2014). In the transgenic lines (n=3), both EFD-GFP and GFP-
+EFD displayed much higher expression level compared with that in the wild type using RT-qPCR 
+(Figure below) although it is still unclear for us why the expression of EFD was upregulated so 
+much. Altogether, all these results indicate that EFD could express in the tag fusion EFD transgenic 
+plants, but both EFD-GFP and GFP-EFD may be dysfunctional. Thank you for your question! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6. The authors reported that the DNA methylation changed in efd compared with WT. Because they 
+used DRM2 rescue of efd and the failure of CMT3 to rescue of efd to support the idea that EFD is 
+a DNA methylase, it is important to include the efd plants carrying the DRM2 or CMT3 transgene 
+in the analyses of DNA methylation of HB21 gene sequences. One can expect the DRM2 transgenic 
+plants would show DNA methylation patterns similar to the WT and the CMT3 might be similar to 
+the efd mutant.  
+Answer: Thank you for your suggestion! The DNA methylation pattern on the potential cytosines 
+of HB21 was detected in both pEFD:DRM2 and pEFD:CMT3 transgenic lines. The 1467th and 
+1476th cytosines in the pEFD:DRM2 transgenic plants showed obviously higher DNA methylation 
+rate than those in the pEFD:CMT3 transgenic lines (Figure S15) as you predicted. These results 
+further indicate that the introduction of pEFD:DRM2 could restore the cytosine methylation at the 
+potential sites on the HB21 exon. Thank you for your critical suggestion! 
+ 
+ 
+7. The authors mentioned an EMSA experiment for binding EFD to HB21 DNA in vitro (this should 
+be Figure 4i, not 4h as indicated in the responses to comments). What is the probed used in the 
+EMSA experiment? Is it the sequence shown in Figure 4f? Are the C’s in the sequence all methylated? 
+Did EFD bind to unmethylated sequences? Did EFD bind to probes carrying the mutation(s) shown 
+in Figure 4f?  
+Answer: We used the unmethylated HB21 DNA as the template to perform the EMSA experiment 
+which has been added into the figure legend (Figure 4i and S16). The sequence of DNA template is 
+shown in Figure 4f. Thank you for your reminding! Our results indicate that EFD could bind to the 
+unmethylated dsDNA sequence of HB21 in vitro (Figure S16a). In addition, we used the methylated 
+probes of dsDNAs of HB21 to perform the EMSA experiment. Results showed that EFD could also 
+bind to the methylated probes and the mutated probes (Figure S16b). These results suggest that EFD 
+might function in both de novo DNA methylation or the maintenance of DNA methylation on the 
+methylated DNA, as well. We predict that he specificity of EFD to bind to the target DNA may 
+require the help of other accessory proteins. Thank you again for this question! 
+ 
+ 
+8. In Figure 4a, are the constructs pHB21:HB21-GFP with different amounts of HB21 coding region 
+for protein fusions between HB21 and GFP? The observation that the full-length fusion has the 
+lowest signal is used to support the idea that the 3’ portion of HB21 has cis elements for negative 
+regulation. This region needs to be added to the pHB21:GFP construct to test whether it is sufficient 
+to confer negative regulation. 
+Answer: We constructed the pHB21:ΔHB211458~78-GFP (with HB21 promoter and the 
+1458th~1478th DNA sequences of the HB21 gene) and compared the expression of GFP in it with 
+that in the pHB21:GFP (only promoter) transgenic tobacco leaves. Results showed that the GFP 
+expression was also significantly reduced in the tobacco leaves bearing the pHB21:ΔHB211458~78-
+GFP construct (Figure S14). This result indicates that the 1458th to 1478th region of HB21 could 
+confer the negative regulation of the expression of HB21. Thank you for your suggestion! 
+ 
+ 
+9. The pHB21:GFP and pHB21:Hb21-GFP fusions (including the one in comment 8) should also be 
+tested in efd plants carrying a WT EFD gene that rescues the efd defects.  
+Answer: We transformed the pHB21:GFP and pHB21:HB21-GFP into the wild type plants, 
+respectively. The confocal observations showed that various anther layers displayed strong GFP 
+signals in the pHB21:GFP lines (Figure S13a). However, no signal was detected in the anther cells 
+or microsporocytes in the pHB21:HB21-GFP lines (Figure S13a). Further examination of the 
+expression level of downstream genes showed that these genes were normally expressed in the 
+pHB21:GFP lines which are similar with those in the wild type, while they were down-regulated in 
+the pHB21:HB21-GFP lines (Figure S13b). All these results indicate that the repression of HB21 
+expression was contributed within the HB21 gene. Thank you for this suggestion! 
+ 
+ 
+10. In Figure 4b, what is the meaning of the red bar under the gene diagram at the top? If this is the 
+region of nucleotides 1435 to 1540, then the regions on both sides of this region also have EFD-
+dependent DNA methylation. Do these methylation sites have an effect on HB21 expression?  
+Answer: This red bar includes the 1461st ~1476th bp of HB21 gene. We have added the explanation 
+of the exact position of the red bar in the figure legend of Figure 4b. Our results showed that the 
+methylation of the 1467th and 1476th cytosines play major roles in the regulation of HB21 expression 
+(Figure 4g and h), while the other cytosines may also have some minor effects on the expression. 
+Thank you for your question! 
+ 
+ 
+11. Also, Figure 4b shows that the second intron contains a region (closer to the 3’ end of intron) 
+that has methylation in the WT, but much less in efd. Does this region play a role in the negative 
+regulation of HB21 expression, by EFD?  
+Answer: Yes, there is a methylation region at the 3’end of intron in wild type (Figure 4b), but this 
+region did not show high methylation level compared with the 1458th~1478th bp on HB21. In 
+addition, our results have shown that the methylation of the cytosines within the 1458th~1478th bp 
+play a major role in repressing the expression of HB21. Therefore, we consider that the 3’ end of 
+the intron might play a minor role in regulating HB21 expression. Thank you for this question! 
+ 
+ 
+12. In Figure 4b, what is “HB21 geno” for the top row, related to methylation pattern? 
+Answer: Thank you for your reminding. The “HB21 geno” represents the cytosine pattern of the 
+potential methylation region in HB21. The circles represent CG, the rectangles represent CHG, and 
+triangles represent CHH. We have added the explanation of the “HB21 geno” row in the figure 
+legend of figure 4b. 
+ 
+ 
+REVIEWERS' COMMENTS 
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+This revised manuscript has addressed the comments/concerns on the previous version and is now 
+acceptable for publication. 

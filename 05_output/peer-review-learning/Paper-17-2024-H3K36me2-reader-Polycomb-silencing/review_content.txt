@@ -1,0 +1,2745 @@
+Open Access This file is licensed under a Creative Commons Attribution 4.0 
+International License, which permits use, sharing, adaptation, distribution and 
+reproduction in any medium or format, as long as you give appropriate credit to 
+the original author(s) and the source, provide a link to the Creative Commons license, and indicate if 
+changes were made. In the cases where the authors are anonymous, such as is the case for the reports of 
+anonymous peer reviewers, author attribution should be to 'Anonymous Referee' followed by a clear 
+attribution to the source work.  The images or other third party material in this file are included in the 
+article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is 
+not included in the article’s Creative Commons license and your intended use is not permitted by statutory 
+regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright 
+holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/. 
+Peer Review File
+A repressive H3K36me2 reader mediates Polycomb silencing
+Reviewers' Comments: 
+ 
+Reviewer #1: 
+Remarks to the Author: 
+Xu et al. - Review 
+The manuscript by Xu et al. describes the role of Eaf3 in mediating chromatin-based transcriptional 
+silencing in Magnaporthe oryzae, an important fungal plant pathogen. The authors uncovered Eaf3 
+as an ASH1-interacting protein, and demonstrated that the gene encoding Eaf3 is incorrectly 
+annotated in the current M. oryzae genome assembly. Several major conclusions are stated. 1) Eaf3 
+is required for Ash1-dependent H3K36me2 at repressed genomic regions, 2) Eaf3 interacts with the 
+EED subunit of PRC2 and is required for some H3K27me3 in the genome, 3) Eaf interacts with the 
+Sin3 co-repressor to direct histone deacetylation, 4) Eaf3 binds to both H3K36me2/3 and to 
+H3K27me3. Based on these findings, the authors present a model in which Eaf3 directs multiple 
+chromatin binding activities to silence transcription. Overall, the paper addresses an important 
+topic that will be of interest to fungal biologists and chromatin researchers. While this is an exciting 
+topic, there are several issues with the execution and presentation of the work that led to 
+diminished enthusiasm. Most notably, it would be impossible for another group to replicate this 
+work due insufficient description of methods of approaches. Furthermore, the lack or incomplete 
+experimental detail makes interpreting figures and panels difficult or impossible. 
+ 
+Major comments: 
+In several instances, the current literature is not appropriately described or cited. 
+Line 130: states that EAF3 and MRG15 are known to recognize H3K36me3 deposited by SET2. This 
+is accurate, but it is also known that MRG15 is a known interactor of ASH1 in Drosophila and has 
+already been demonstrated as an important regulator of catalytic activity. This should be 
+mentioned and the relevant papers should be cited here (Schmähling et al. 2018, Development; 
+Huang et al. 2017, Nature Comm). 
+Moller et al., 2023, PloS Genetics, implicated an Eaf3 homolog in transcriptional repression at 
+PRC2 target regions in the plant pathogen Zymoseptoria tritici. This paper should be referenced and 
+discussed. 
+ 
+The writing is hard to follow in some places. The authors should seek some editorial assistance 
+with writing and grammar. 
+ 
+Line 70 and 116 – these statements refer to recent data showing that Ash1 and Set2 methylate 
+H3K36me2/3 in different contexts and with different functional outcomes. No citation is provided. 
+ 
+In Figure 1A. A table of hits is presented from a pull-down/LC-MS/MS experiment. Does this table 
+include all proteins identified by mass spectrometry or was this list filtered to remove background 
+proteins. If filtered, how was this done? 
+ 
+The evidence presented indicates that two predicted open reading frames named MGG_06716 and 
+MGG_06717 represent incorrect annotations in the current genome assembly. In fact, this genomic 
+region encodes for a single open reading frame, and the authors propose the name N1617 for this 
+corrected annotation. This proposed name is not informative and likely to lead to confusion in the 
+field. It would be more appropriate to propose a corrected annotation and name this region MgEaf3, 
+given that both predicted open reading frames align well with the full-length Eaf3 homolog from 
+yeast. 
+ 
+It difficult to interpret genomics data presented due to insufficient information. 
+The description of bioinformatic analyses used to generate lists of genes or peaks that are plotted in 
+heatmaps is incomplete. It appears that heat maps depict genes that overlap peaks, though 
+heatmap labels describe “peaks” throughout the text. If plots depict genes that overlap peaks, then 
+the degree of overlap used to classify these genes should be described. 
+ 
+It is unclear in all cases how the lists of genes that were used to generate Venn diagrams or 
+heatmaps were produced. These gene lists should be included as supplemental tables. 
+Were libraries normalized for read depth? 
+ 
+It is unclear if and how replicates were analyzed. Were the figures presented in this manuscript 
+generated by merging two replicates or is a representative image of a single replicate shown? In all 
+cases, supplementary data should be presented to demonstrate that replicate experiments yielded 
+similar results. In addition, some quality control metrics should be presented to indicate that the 
+ChIP-seq was successful. These include the # of mapped reads, the Fraction of Reads in Peaks, and 
+the number of duplicate reads. 
+ 
+It may be better to present heat maps across peak edges, rather than across genes, if this is indeed 
+what is being shown. Most of these modifications are enriched in large, multi-gene domains. In 
+some cases, plotting single genes does not capture the enrichment of the modificaiton relative to 
+background. 
+ 
+Figure 2A/B/C: Where did the list of Ash1-K36me2 genes come from? How were genes with Ash1-
+H3K36me2 occupancy determined? This is not described in the methods. 
+Figure 2D: replicates? Statistics? 
+Figure 2E: A region lacking H3K36me2 in the delta eaf3 strain is shown. This DNA sequence appears 
+to be deleted. Were any reads recovered for this region? Are these data normalized to an input 
+sample? If so, what sample? 
+Figure 2F/G: The heat maps are labeled as “Distance from peak summits”, but the x-axis labels 
+include TSS and TTS labels. Are these heatmaps displaying enrichment across genes or peaks? 
+Figure 3A/B. What is being shown here, genes or peaks? If these are peaks, what do the labels TSS 
+and TTS refer to? 3A- Enrichment shown for N1617 targets appear to be lower than background. 
+Similarly, in 3B, regions depicted at the bottom of the heatmap do not appear to be enriched at all. 
+It is not clear that any site-specific enrichment was observed in this experiment. 
+Figure 3F. The reduction in H3K36me2 is not convincing. While the amplitude of enrichment 
+appears to be reduced, the pattern of enrichment appears unchanged. Changes in the amplitude of 
+ChIP-signal are difficult to interpret in the absence of a spike-in control or at least by showning 
+multiple replicates. 
+Figure 4A - A table of pull-down hits is presented. Does this table include all proteins identified by 
+mass spectrometry or was this list filtered to remove background proteins. If filtered, how was this 
+done? 
+The authors report a direct interaction between EED and the Eaf3 chromodomain based on Y2H 
+assays. This is supported by in vivo Co-IP data. Overall, the data are presented with appropriate 
+controls, the Y2H approach is prone to false-positives. It is hard to imagine a scenario where the 
+chromodomain of EAf3 is bound to both chromatin and EED as well as Sin3. It seems more likely 
+that the interaction between Eaf3 and EED is indirect and mediated through their respective 
+chromatin-binding activities. Do the proteins still interact in vivo if the chromatin is digested with 
+DNAse? 
+4J. EED is required for normal levels of Eaf3. How was this strain made? Is this a transcriptional or 
+post-transcriptional effect? 
+Figure 5C – It is not surprising that Eaf3 interacts with Sin3 based on data from yeast. However, 
+these data are not convincing? In other panels, IP was performed with GFP. In this case, an IP was 
+performed with FLAG, which produced only a weak interaction. Why is a FLAG IP shown instead of a 
+GFP pull down? 
+Figure 5D – Are these data statistically significant? 
+Fig 6B/C - A single replicate experiment is shown and quanitified. MNase experiments can be highly 
+variable and influenced by a variety of technical issues that arise during nuclear isolation. Data for 
+three replicate experiments should be included. 
+For ChiP and MNase seq experiments – how are replicates treated? Were figures shown generated 
+by merging two experimental replicates or is a single replicate shown? In either case, both 
+replicates should be shown in the supplement to demonstrate reproducibility of the reported 
+trends. 
+Given the high degree of variability between MNase sequencing experiments, it would be useful to 
+report how many nucleosome shifts were examined between replicate experiments peformed for 
+the same strain genotypes. Are these changes biologically meaningful? 
+Figure 8 A/B - Methods state “after extensive washing” - What were the wash conditions used here? 
+Given that the Kd of Eaf3 for H3K36me2 is three orders of magnitude lower than for H3K27me3, it is 
+hard to imagine that H3K27me3 binding is biologically relevant. An H3K9me3 peptide should be 
+used as a second negative control. In addition, does Eaf3 localize to H3K27me3 regions in an Ash1 
+mutant? 
+Figure S7 – How was this analysis performed? Is it possible that orthologs in other fungi also have 
+incorrect gene annotations. The authors should examine adjacent genes to look for MRG and 
+Chromo-domain containing proteins. 
+Line 630: What protease inhibitor cocktail was used? 
+I 
+ 
+ 
+ 
+Reviewer #2: 
+Remarks to the Author: 
+The manuscript reports an extensive functional characterization of the Magnaporthe oryzae 
+ortholog of EAF3. There is an massive amount of experimental work that includes extensive 
+biochemistry, genomics. imaging and phenotyping. The work substantially improves our knowledge 
+of chromatin in this specific species and fungi in general. We had some concerns as detailed 
+below. 
+The manuscript could contextualize and introduce the relevance of the results with more nuance. 
+For example the link to PRC1 feels forced and not well explained. PRC1 has many roles and -
+despite the convincing prose in the abstract- it is not clear if and how these roles are carried out by 
+N1617. Moreover, the abstract and introduction suggests that N1617 is some kind of lineage 
+specific replacement for PRC1. However N1617 is “simply” the full length ortholog of yeast EAF3 
+and in a one-to-many orthology to human MORF4L1, MSL3, MORF4L2. Perhaps using a moniker 
+that acknowledges this EAF3 name contextualizes these relations better. In addition it is known 
+from yeast (and human) that EAF3 interacts with SIN3. This pre-existing knowledge should be made 
+more explicit. Of course these are still very important and interesting results in Magnaporthe, but 
+also fully consistent with a conserved activity. The introduction presents quite some of the 
+activities of the known orthologs, but perhaps could do more to lay out the expected activity from 
+these activities for the Magnaporthe system. 
+The gene model for N1617 that is displayed in Figure 1 B seems atypical for a fungal gene with one 
+very long intron between the two domains. Moreover, compared with the likely erroneous individual 
+gene models, some exons seem to have been omitted. The manuscript needs to display additional 
+evidence that the gene is actually looking like proposed in Figure 1B. This can be done by for 
+example performing RACE PCR, direct long-read RNA sequencing and/or mapping of RNAseq reads 
+at the gene model to provide evidence for the correct annotation. While this most likely does not 
+have functional implications when the complete gene is considered, e.g., in gene knock out or 
+complementation experiments, the potential incorrect annotation might have considerable impact 
+on assays in which the N- and C-terminal of the protein have been independently assayed. 
+The manuscript reports that for ChIPSeq and MNAse experiments, two biological replicates have 
+been performed. However, the correlation between replicates have not been reported nor is any 
+data of the replicates shown. Have these been analyzed independently or jointly? The manuscript 
+needs to report details on this. Lastly, no input controls (e.g., MNAse treated DNA or IgG) for the 
+ChIPseq experiments have been performed, and the manuscript needs to at least discuss the 
+potential implications on the occupancy patterns at or around nucleosome free/depleted regions at 
+TSS. 
+The usage of the term ‘effector’ throughout the manuscript is unfortunate in context of a plant 
+pathogenic fungus. While the term effector is often used for proteins that exert an effect on 
+transcription and transcriptional regulation, in plant pathogens effector molecules are those that 
+mediate the interaction with the plant host. To avoid confusion from different scientific 
+communities, the term needs to be clearly defined or avoided. 
+Additional detailed comments: 
+L30: this sentence is grammatically not correct, please rephrase 
+L63 (and L28-29): orthologs of subunits of PRC1 have recently been observed in some fungi, and 
+thus this statement needs to be revised 
+L73: ‘filament’ ‘filamentous’ 
+L117: the observation of Set2/Ash1 being involved in differential H3K36me2/3 deposition has been 
+also described in other fungal systems and needs to be acknowledge here too 
+L128: How was this established? Please provide some additional details 
+L147: Based on the PCA, I am not convinced that the transcriptome of the N1617 KO is similar to 
+the KO of the two individual genes. These needs to be clarified and/or rephrased 
+L176: ChIP experiment is only introduced later. Reference to Ash1-H3K36me2-marked genes 
+comes out of now-where. Please introduce the experiment here. 
+L287: to further substantiate the cross-talk between EED and N1616, it would be insightful if the 
+manuscripts would show H3K27me3 in WT and EED deletion especially in regions enriched for 
+H3K36me2 (Fig. 4K). Similarly, ChIPseq and RNASeq for the Sin3 mutant should be added to Fig. 5I 
+to also show the effect of Sin3 deletion on acetylation and gene expression. 
+L361: there seems to be a grammatical issue with the sentence and thus it needs to be rephrased 
+L468: The manuscript does not provide evidence that N1617 directly established H3K27me3, yet 
+the sentence seems to suggest that. Please rephrase. 
+Figure 1H: What is AD and BD in the figure? Please mention in the figure legend 
+Figure 3I: While quantification using imageJ is mentioned, the quantitative differences between the 
+WT and the mutant are hard to appreciate. This is also true in other panels throughout the 
+remaining figures. Moreover, for some of the quantifications, e.g., Fig. 4E, is not obvious from the 
+gel clear how the H3 control behaves w.r.t. to the total abundance 
+Figure 6G: the panel is aimed in showing that up-regulated gene expression is correlated with 
+reduced nucleosome occupancy. However, the panel is not particularly clear ad most genes see, to 
+be overall lowly expressed. Could the manuscript report better examples that can support this 
+point? 
+Figure 7H: the labels on the x-axis are misaligned. 
+Figures: for the meta-plots, it is not clear if the genes are orientated at the transcription start site or 
+translation start site (ATG), and thus depending on the quality of the UTR annotation, the genes 
+might be shifted around the TSS. Please specify if TLS or TSS was used and, if the letter, provide an 
+indication to which extent this might impact the interpretation of the meta-plots. 
+ 
+ 
+ 
+Reviewer #3: 
+None 
+ 
+Reviewer #4: 
+Remarks to the Author: 
+In this study, Xu et al., identify and characterize an Ash1 interacting and H3K36me2 binding protein 
+(N1617, Eaf3 homolog) in the fungal plant pathogen Magnaporthe oryzae. They find that N1617 is 
+important for full Ash1 activity and transcriptional repression in facultative heterochromatin. 
+Interactions with the PRC2 subunit Eed and the ability to bind both H3K36me2/3 and H3K27me2/3 
+suggest that N1617 may play similar roles to PRC1 in animals. 
+ 
+The manuscript provides some important findings for fungal chromatin biology and general 
+understanding of interaction of different histone marks and readers. However, some analyses and 
+experiments may need some further validation before publication and I have some general and 
+specific comments that should be addressed (in no specific order). 
+ 
+1. Annotation of N1617: Did the authors look at transcription of the gene? There should be enough 
+RNA-seq data to confirm that the annotation was incorrect and there is only one gene with both of 
+these domains. Western blot with N and C-terminal tags could also confirm this. I do agree that this 
+is one gene encoding for both domains but think there would be easier ways to confirm than the 
+complementation assays. 
+2. Why name the gene/protein N1617? It was identified as a homolog of Eaf3, so it would be much 
+easier to have a consistent naming here instead of different names for each new homolog that is 
+identified in different species. 
+3. Line 114: Not only H3K36me2, also (or even mostly in the cited Fusarium paper) H3K36me3. 
+There is also a new study in the fungal plant pathogen Zymoseptoria tritici that identified an Eaf3 
+homolog to be essential for H3K36me3 (Moeller et al., 2023: “H4K20me3 is important for Ash1-
+mediated H3K36me3 and transcriptional silencing in facultative heterochromatin in a fungal 
+pathogen”). 
+4. Were there any attempts to delete set2 to clearly define which K36me2/3 is ash1 dependent? In 
+the ash1 deletion mutant, set2 could methylate K36 in absence of ash1, especially if there is 
+transcriptional activation. 
+5. The venn diagrams should be made proportional to the numbers they are showing or a different 
+form of visualization should be used. It is very difficult to see the impacts and overlaps in the non-
+proportional diagrams. 
+6. The bar graphs should clearly state the number of replicates and additionally show the data 
+points. 
+7. In the methods part, different statistical tests are listed. Please clearly state which one was used 
+in each case and evaluate if this is the appropriate test. The t-test is probably not the right choice in 
+many cases. 
+8. Overall, there are quite a few typos and grammatical errors in both text and figures. This needs to 
+be corrected. 
+9. Line 283: Why would the abundance of N1617 be reduced in absence of EED? Is it part of the 
+complex, required for localization? Do transcript levels change in absence of EED? 
+10. Line 486: Figure 4K does not show any H3K27me3 data. 
+11. Instead of including the H3K27me3 data at the end of the results section, it would be better for 
+the overall structure and understanding to include the data with the EED part. 
+12. Figure 5 and acetylation analysis. The increase in acetylation shown in the WB seems pretty 
+high, especially compared to the ChIP data. Is there a big difference outside of N1617 occupied 
+genes? 
+13. Line 304: How was the increase “significant”? 
+14. MNase experiments: Overall, especially for this type of experiment, two replicates is not ideal to 
+be certain about the observed differences. Please clearly state how many independent experiments 
+and replicates were used for these experiments (Fig 6B and C). 
+15. Fungal orthologs of N1617: Please check if the missing domains are actually missing or just 
+annotation/identification errors. 
+16. The antibody that is listed as anti GAPDH (HuaBio, R1208-3) is listed as anti myc tag on the 
+manufacturers website. 
+17. Line 683: What does personalzed analysis mean? 
+18. Line 705: what are clean reads? 
+ 
+ 
+ 
+Reviewer #5: 
+Remarks to the Author: 
+Significance and key results 
+The authors addressed a subject of considerable interest, namely how H3K27-methylated genes 
+are silenced in organisms that appear to lack the repressive machinery initially identified in 
+Drosophila - most notably the PRC1 complex. Noting prior evidence that Ash1-deposited H3K36 
+methylation is associated with H3K27-methylated regions, they affinity purified proteins associated 
+with Ash1 and focused on two proteins, EAF3 and MRG, which they suggest are actually parts of 
+one protein, which they called N1617, in the plant pathogen Magnaporthe oryzae. Their evidence 
+for this is suggestive but not overwhelming. Curiously, they note that the architecture of this protein 
+is not highly conserved, leaving open the question of whether their observations are directly 
+applicable to other filamentous fungi or other organisms. 
+In this context, they present data that strongly suggest N1617 plays an important role in silencing 
+some H3K27-methylated genomic regions in M. oryzae. They provide strong evidence for N1617 
+interactions with the ASH1 H3K36me2 methyltransferase, PRC2 subunit EED, and histone 
+deacetylase complex subunit Sin3 and identified separate roles of the chromodomain and MRG 
+domains of N1617 in mediating these interactions. The authors provide insight into how N1617 is 
+specifically required for gene repression and H3K36me2 deposition. They showed that the MRG 
+domain of N1617 strongly binds H3K36me2 peptides and the chromodomain weakly binds 
+H3K27me2 peptides in vitro, supporting their hypothesis that N1617 acts as a repressive effector 
+that can read these histone modifications. 
+ 
+Major criticisms 
+1. The manuscript requires extensive editing to improve the clarity of the writing and to correct the 
+grammar. 
+2. The authors did not provide strong evidence that N1617 is translated as one protein product and 
+did not test whether EAF3 and MRG can be translated as separate protein products in addition to 
+the N1617 product. At a minimum, western blots to assess the size of protein products encoded by 
+this locus are needed. 
+3. They stated repeatedly that N1617 acts as a scaffold which recruits other proteins such as Sin3, 
+Eed, and Ash1. This seems to be founded on Co-IP results and on their observation of similar genes 
+being upregulated in strains bearing deletions of these genes. However, they did not show that 
+these proteins bind to the same regions as N1617 (e.g. by ChIP-seq), did not demonstrate Ash1-
+Sin3, Ash1-Eed, or Sin3-Eed interactions, and did not show that binding or activity of these proteins 
+was reduced in a ∆n1617 strain, which would support the idea that N1617 is the recruiting factor. 
+4. The microscopy images did not show clear discrete overlap of the indicated proteins and 
+detracted from the authors’ claim that the indicated proteins colocalize. 
+5. The MNase data presented and resulting conclusions were unconvincing of significant chromatin 
+state changes in ∆n1617 and should be removed or further experiments performed. In particular, 
+the use of the trinucleosome to mononucleosome ratio following MNase digestion is a poor 
+measure of chromatin relaxation as different strains can different MNase concentrations to achieve 
+similar digestion, irrespective of chromatin compaction. The number of genes with changes in 
+nucleosome occupancy or shifted position seemed high and the authors did not address how this 
+number compared to the number expected or the number seen in other genotypes with known 
+nucleosome remodeling defects or not. 
+6. The N1617-GFP ChIP-seq data did not show strong binding even at regions defined as N1617-
+occupied and should show N1617 levels at other regions of the genome for comparison. The paper 
+does not address why N1617 appears to only be required for a subset of Ash1-H3K36me2 regions 
+and should discuss why N1617 and Ash1-H3K36me2 only partially overlap. 
+7. The authors should employ better description of how they determined statistical significance, 
+such as explaining what the letters used on violin plots represent (such as Figure 2B, etc), include 
+P-values for all Venn diagram comparisons, and calculate P-values for claims about western blot 
+abundance differences. 
+ 
+Minor criticisms 
+1. For ChIP-seq experiments where regions of the genome are presented in figures, the authors 
+should address why these regions were chosen for presentation, include gene tracks for reference, 
+and include the rest of the genome in supplemental information. 
+2. Better explain how Ash1-H3K36me2 regions were defined. 
+3. Scale the size of circles in Venn diagrams, make sure all categories are labeled, and include P-
+values for each pairwise comparison of Venn diagram categories. 
+4. The use of letters instead of asterisks to indicate significance of comparisons in violin plots is 
+confusing; what the letters represent should be better defined. 
+5. For the pie chart in Figure 3C, the authors should explain how the observed percentages 
+compare to that expected in each category. 
+6. The authors should comment on possible explanations for the observed H3K27ac 
+hyperacetylation (Figure 5D) and whether this is due to a decrease in H3K27 methylation or a 
+separate mechanism. 
+7. The N1617-GFP ChIP-seq peaks presented (Figure 3B) are not convincingly strong, not 
+normalized, and only about 1/4 of the “N1617 occupied” peaks in the heatmap appear to have 
+N1617 signal, weakening the claim of the N1617 presence and function at these regions. 
+8. Figure S8 is barely discussed in text and seems barely relevant to the rest of the results 
+presented. 
+9. The discussion states that the CD domain is necessary for chromatin compaction but the 
+authors did not test the specific roles of the CD and MRG domains separately by MNase-seq. 
+10. Authors should consider using log2 FC >2 instead of >1 to define DE genes, nucleosome 
+occupancy changes, etc. 
+11. Some parts of figures are not addressed in the text; they should be removed or explained why 
+they were included, such as figure 1G or 1F, which were referenced but not discussed. 
+12. Did authors test reciprocal Co-Ips (can N1617 pull down Ash1, etc.)? Such experiments would 
+strengthen the study. 
+13. Figure 3J and 4K are similar (only ∆eed added to 4K); consider combining into one figure. 
+14. How many genes have significant loss of H3K36me2 in ∆n1617? Please add this information. 
+15. Can the authors speculate on why there are three times more genes with up occupancy than 
+down occupancy in ∆n1617 when N1617-occupied genes are highly associated with downward 
+nucleosome occupancy (Fig. 6E)? Do the authors have a proposed explanation for what is 
+responsible for so many nucleosome shifts and occupancy changes at non-N1617 nucleosomes in 
+∆n1617? 
+16. The authors could consider giving N1617 a more descriptive name now that it has been well 
+characterized. 
+17. List the number of genes displayed in all heatmaps. 
+18. By western blot ∆ash1 appears to affect H3K36me2 more than H3K36me3 but in heatmaps it 
+appears to affect H3K36me3 more (Fig. 2D-G); do authors have explanation for this discrepancy? 
+19. Check that all figure axes are properly labelled. For example, Figure 2B-C plots are labelled 
+“Relative expression” but do not explain what they are relative to and other, and this occurs in other 
+figures. The middle circle in the top Venn diagram in Figure 6A is missing a label. Growth inhibition 
+rate in Figure 7G should be better defined in figure legend. 
+20. Images in Figure 7D are small and hard to see differences. 
+21. There is a typo of a missing t in “Backward shift” in Figure 6D. 
+22. Add reference for claim that Ash1 and Set2 mark different regions in M. oryzae (line 115-120). 
+23. Line 128-130: reference needed for this sentence. 
+24. Line 135: don’t show that EAF3 and MRG constructs rescue growth defects in ∆eaf3 and ∆mrg, 
+respectively. 
+25. Line 284-286: Text states reduced H3K27me3 in ∆n1617 but referenced figure 4K does not show 
+H3K27me3 tracks. 
+26. Line 293-295: need reference for Sin3 being identified as N1617 partner; could not find this in 
+two referenced papers. Is this claim based on Figure 4A of the manuscript? 
+27. Line 303-304: Figures do not show Ash1-H3K36me2 regions as stated in text. 
+28. Figure 4B: Did authors test whether N1617 interacts with the other PRC2 member p55? 
+29. Figure 7H: unclear what set of genes is being displayed in heatmap. 
+ 
+Response to Referees 
+We are very grateful to the three reviewers for their positive comments and constructive 
+suggestions and have performed relevant experiments and revised the manuscript 
+accordingly. Our point-to-point responses are presented below. 
+ 
+Reviewer #1 (Remarks to the Author): 
+ 
+The manuscript by Xu et al. describes the role of Eaf3 in mediating chromatin-based 
+transcriptional silencing in Magnaporthe oryzae, an important fungal plant pathogen. 
+The authors uncovered Eaf3 as an ASH1-interacting protein, and demonstrated that the 
+gene encoding Eaf3 is incorrectly annotated in the current M. oryzae genome assembly. 
+Several major conclusions are stated. 1) Eaf3 is required for Ash1-dependent 
+H3K36me2 at repressed genomic regions, 2) Eaf3 interacts with the EED subunit of 
+PRC2 and is required for some H3K27me3 in the genome, 3) Eaf interacts with the 
+Sin3 co-repressor to direct histone deacetylation, 4) Eaf3 binds to both H3K36me2/3 
+and to H3K27me3. Based on these findings, the authors present a model in which Eaf3 
+directs multiple chromatin binding activities to silence transcription. Overall, the paper 
+addresses an important topic that will be of interest to fungal biologists and chromatin 
+researchers. While this is an exciting topic, there are several issues with the execution 
+and presentation of the work that led to diminished enthusiasm. Most notably, it would 
+be impossible for another group to replicate this work due insufficient description of 
+methods of approaches. Furthermore, the lack or incomplete experimental detail makes 
+interpreting figures and panels difficult or impossible. 
+Response: We truly thank the reviewer for the helpful suggestions and an overall 
+positive comment to the manuscript.  
+ 
+Major comments: 
+In several instances, the current literature is not appropriately described or cited. 
+Line 130: states that EAF3 and MRG15 are known to recognize H3K36me3 deposited 
+by SET2. This is accurate, but it is also known that MRG15 is a known interactor of 
+ASH1 in Drosophila and has already been demonstrated as an important regulator of 
+catalytic activity. This should be mentioned and the relevant papers should be cited here 
+(Schmähling et al. 2018, Development; Huang et al. 2017, Nature Comm). 
+Moller et al., 2023, PloS Genetics, implicated an Eaf3 homolog in transcriptional 
+repression at PRC2 target regions in the plant pathogen Zymoseptoria tritici. This paper 
+should be referenced and discussed. 
+Response: As suggested, we added the related references and discussion in the revised 
+manuscript.  
+ 
+The writing is hard to follow in some places. The authors should seek some editorial 
+assistance with writing and grammar. 
+Response: As suggested, we have sought professional editorial assistance to enhance 
+the grammar and clarity of the manuscript. Additionally, we have attached a proof of 
+certification from the proofreading service for your reference. 
+ 
+Line 70 and 116 – these statements refer to recent data showing that Ash1 and Set2 
+methylate H3K36me2/3 in different contexts and with different functional outcomes. 
+No citation is provided. 
+Response: As suggested, we have updated the revised manuscript with the relevant 
+references. In our initial submission of this manuscript, we had mentioned a nearly 
+accepted manuscript concerning the role of Ash1 and Set2 in methylating H3K36me2/3, 
+which was submitted for review as an attachment at that time. Now, it was formally 
+published (Xu et al., 2023, Two H3K36 methyltransferases differentially associate with 
+transcriptional activity and enrichment of facultative heterochromatin in rice blast 
+fungus. aBIOTECH, https://doi.org/10.1007/s42994-023-00127-3), of which the detail 
+information of Ash1 and Set2-catalyzed H3K36me2/3 included. 
+ 
+In Figure 1A, table of hits is presented from a pull-down/LC-MS/MS experiment. Does 
+this table include all proteins identified by mass spectrometry or was this list filtered to 
+remove background proteins. If filtered, how was this done? 
+Response: The table presented in Fig. 1a includes only a subset of potential candidate 
+proteins identified from the pull-down/LC-MS/MS experiment, not the entire list of 
+proteins detected by mass spectrometry. To ensure clarity and accessibility, we have 
+filtered this list to focus on the most relevant candidates for our study. The criteria and 
+process used for filtering to remove background proteins are detailed in the "Data 
+Availability" section of our manuscript. For those interested in the comprehensive 
+dataset, we have deposited the full list of proteomics data with the ProteomeXchange 
+Consortium, available at PXD047046 and iProX, where the complete analysis and 
+dataset can be accessed. 
+ 
+The evidence presented indicates that two predicted open reading frames named 
+MGG_06716 and MGG_06717 represent incorrect annotations in the current genome 
+assembly. In fact, this genomic region encodes for a single open reading frame, and the 
+authors propose the name N1617 for this corrected annotation. This proposed name is 
+not informative and likely to lead to confusion in the field. It would be more appropriate 
+to propose a corrected annotation and name this region MgEaf3, given that both 
+predicted open reading frames align well with the full-length Eaf3 homolog from yeast. 
+Response: We agree with reviewer and use EAF3 in the revised manuscript. 
+ 
+It difficult to interpret genomics data presented due to insufficient information. 
+Response: We truly thank for the helpful suggestions. (1) We carefully check and add 
+detailed description of those genomics data in the reporting summary. (2) We correct or 
+update the presentation of genomics data in the figure of manuscript and add some 
+related description in the figure legend. (3) We add description in the section of methods 
+to generate and analyze those genomics data. 
+ 
+The description of bioinformatic analyses used to generate lists of genes or peaks that 
+are plotted in heatmaps is incomplete. It appears that heat maps depict genes that 
+overlap peaks, though heatmap labels describe “peaks” throughout the text. If plots 
+depict genes that overlap peaks, then the degree of overlap used to classify these genes 
+should be described. 
+Response: We truly thank for the helpful suggestions. We carefully check all heatmaps 
+and metaplots presented in the manuscript. To address the concerns raised, we have 
+made case-by-case corrections to ensure the bioinformatic analyses and the criteria for 
+gene-peak overlaps are clearly described. 
+ 
+It is unclear in all cases how the lists of genes that were used to generate Venn diagrams 
+or heatmaps were produced. These gene lists should be included as supplemental tables. 
+Were libraries normalized for read depth? 
+Response: We appreciate your constructive suggestions. (1) The methods employed to 
+generate the gene lists from both RNA-seq and ChIP-seq data are thoroughly detailed 
+in the "Methods" and "Data Availability" sections of our manuscript. (2) As suggested, 
+we have now included all gene lists used in the creation of Venn diagrams and heatmaps 
+in the Source Data files. (3) Regarding library normalization, we confirm that all 
+libraries were carefully normalized to account for differences in read depth. The 
+specifics of this normalization process, including the algorithms and parameters used, 
+are described in the "Reporting Summary" section. 
+ 
+It is unclear if and how replicates were analyzed. Were the figures presented in this 
+manuscript generated by merging two replicates or is a representative image of a single 
+replicate shown? In all cases, supplementary data should be presented to demonstrate 
+that replicate experiments yielded similar results. In addition, some quality control 
+metrics should be presented to indicate that the ChIP-seq was successful. These include 
+the # of mapped reads, the Fraction of Reads in Peaks, and the number of duplicate 
+reads. 
+Response: We appreciate your constructive suggestions. (1) To address concerns 
+regarding the analysis of replicates, we conduct the reproducibility analysis between 
+biological replicates, which was presented in the supplemental files. (2) Regarding the 
+figures in our manuscript, specifically the metaplot and heatmaps, we have displayed 
+data from a single representative replicate to maintain clarity and focus in our 
+presentation. In addition, we have included data from an additional biological replicate 
+in the supplemental figures, which corroborate the findings shown in the main figures. 
+(3) To ensure the quality and success of our ChIP-seq experiments, we have provided 
+detailed in the files of “Reporting Summary” and “Quality Check”. 
+ 
+It may be better to present heat maps across peak edges, rather than across genes, if this 
+is indeed what is being shown. Most of these modifications are enriched in large, multi-
+gene domains. In some cases, plotting single genes does not capture the enrichment of 
+the modificaiton relative to background. 
+Response: We carefully check case by case and correct to show these figures across 
+peaks. 
+ 
+Figure 2A/B/C: Where did the list of Ash1-K36me2 genes come from? How were genes 
+with Ash1-H3K36me2 occupancy determined? This is not described in the methods. 
+Response: The detailed methods are described in our published paper (Xu et al., 2023, 
+Two H3K36 methyltransferases differentially associate with transcriptional activity and 
+enrichment 
+of 
+facultative 
+heterochromatin 
+in 
+rice 
+blast 
+fungus. aBIOTECH, https://doi.org/10.1007/s42994-023-00127-3). As suggested, we 
+we cite this reference and deposit the gene lists in Source Data files. 
+ 
+Figure 2D: replicates? Statistics? 
+Response: We replace all western blots to histograms, of which value are means ± SD 
+from five biological replicates and the significance are determined by one-way ANOVA. 
+At the same time, we deposit all figures of western blots marked with relative 
+abundance in the Source Data files. 
+ 
+This DNA sequence appears to be deleted. Were any reads recovered for this region? 
+Are these data normalized to an input sample? If so, what sample? 
+Response: Input samples are not included in ChIP-seq assays, but we carefully check 
+this genomic region by mapping H3K36me2 and H3K36me3 simultaneously. Both 
+histone marks in this region were clearly absent in Δeaf3, whereas normal distribution 
+was shown in the WT strain (Fig. a). Thus, we speculate that disruption of EAF3 might 
+result in genomic loss of some regions, which was also reported in previous findings 
+that H3K36me was required for genomic stability in some species. To ensure clarity 
+and prevent any potential misinterpretation of our data, we have made a revision to the 
+regions displayed in Fig. b of our manuscript. The revised figure now highlights a clear 
+reduction in H3K36me2 occupancy in the Δeaf3 strain, while showing no significant 
+difference in H3K36me3 levels, thus providing a more accurate representation of our 
+findings. 
+ 
+ 
+Figure 2F/G: The heat maps are labeled as “Distance from peak summits”, but the x-
+axis labels include TSS and TTS labels. Are these heatmaps displaying enrichment 
+across genes or peaks? 
+Response: In these heatmaps, the intention was indeed to display the enrichment across 
+peaks, not genes. We acknowledge the confusion caused by the labeling of the x-axis 
+with terms such as TSS and TTS, which are gene-centric terms. To rectify this and 
+provide clarity, we have updated the x-axis labels in these heatmaps to "Distance from 
+center," accurately reflecting that the enrichment visualization is centered around the 
+peaks.   
+ 
+Figure 3A/B. What is being shown here, genes or peaks? If these are peaks, what do the 
+labels TSS and TTS refer to? 3A- Enrichment shown for N1617 targets appear to be 
+lower than background. Similarly, in 3B, regions depicted at the bottom of the heatmap 
+do not appear to be enriched at all. It is not clear that any site-specific enrichment was 
+observed in this experiment. 
+Response: We have clarified the labels to display enrichment across Eaf3-occupied 
+peaks. Additionally, to address concerns regarding the apparent lack of site-specific 
+enrichment and the presence of regions that seemed not to be enriched at all, we have 
+included random regions as a negative control. This addition demonstrates clear site-
+specific enrichment against a low background in the revised figures, ensuring that the 
+data presented are both accurate and interpretable. 
+ 
+ 
+Figure 3F. The reduction in H3K36me2 is not convincing. While the amplitude of 
+enrichment appears to be reduced, the pattern of enrichment appears unchanged. 
+Changes in the amplitude of ChIP-signal are difficult to interpret in the absence of a 
+spike-in control or at least by showing multiple replicates. 
+Response: We appreciate the reviewer's observations and understand the concerns 
+raised about the interpretation of ChIP-signal amplitude changes. In response, we have 
+added data from an additional biological replicate in Supplementary Fig. 6b-c with 
+consistent results. Moreover, we have conducted and presented a comprehensive 
+reproducibility analysis between the two biological replicates in Supplementary Fig. 
+4a-d. Through these additional data and analyses, we aim to provide a more robust and 
+convincing demonstration of the reduction in H3K36me2 enrichment, addressing the 
+concerns regarding interpretation without a spike-in control. 
+ 
+Figure 4A - A table of pull-down hits is presented. Does this table include all proteins 
+identified by mass spectrometry or was this list filtered to remove background proteins. 
+If filtered, how was this done? 
+Response: We sincerely thank the reviewer for the insightful query in Fig. 4a. The table 
+selectively shows a subset of potential candidate proteins identified from our pull-down 
+experiments, which emphasize those proteins most relevant to our research aims, rather 
+than presenting the entire proteins detected by mass spectrometry. To ensure a focused 
+and meaningful discussion, we applied specific criteria to filter these candidates from 
+the broader dataset, effectively reducing background noise. These selection criteria are 
+comprehensively detailed in the "Methods" section of our manuscript. Furthermore, we 
+have deposited the full list of proteomic data with the ProteomeXchange Consortium, 
+available at PXD047046 and iProX, which is readily accessible in the "Data 
+Availability" section of our manuscript.  
+ 
+The authors report a direct interaction between EED and the Eaf3 chromodomain based 
+on Y2H assays. This is supported by in vivo Co-IP data. Overall, the data are presented 
+with appropriate controls, the Y2H approach is prone to false-positives. It is hard to 
+imagine a scenario where the chromodomain of EAf3 is bound to both chromatin and 
+EED as well as Sin3. It seems more likely that the interaction between Eaf3 and EED 
+is indirect and mediated through their respective chromatin-binding activities. Do the 
+proteins still interact in vivo if the chromatin is digested with DNAse? 
+Response: We agree with the reviewer and conduct additional in vivo experiments 
+incorporating DNAse digestion to eliminate the influence of chromatin. After isolating 
+nuclei, the protocol involved treating the samples with DNAse at 37°C for 30 minutes 
+to ensure chromatin digestion, followed by immunoprecipitation using Flag beads at 
+4°C over 7 hours. The immunoprecipitated protein complexes still presented EED-GFP, 
+demonstrating that the interaction between Eaf3 and EED can occur in the absence of 
+chromatin. This result suggests that the interaction observed in our study might be direct 
+or, at a minimum, not exclusively reliant on chromatin binding.  
+ 
+ 
+4J. EED is required for normal levels of Eaf3. How was this strain made? Is this a 
+transcriptional or post-transcriptional effect? 
+Response: (1) The Δeed mutant was generated through a standard one-step gene 
+replacement method. Approximately 1.0-kb segments of the 5’ untranslated region 
+(UTR) and 3’ UTR were cloned adjacent to a resistance gene cassette in the pFGL821 
+vector. The resultant construct was then transformed into two independent EAF3-GFP 
+strains using Agrobacterium tumefaciens-mediated transformation (ATMT). (2) 
+Concerning the effects on EAF3 expression, our data indicate that Eed plays a 
+multifaceted role. Eed is required not only for Eaf3 occupancy, but also for the 
+enrichment of H3K27me3. Furthermore, the interaction between Eed and Eaf3 suggests 
+a positive regulatory influence on Eaf3 accumulation. When comparing with WT, we 
+observed a reduction in EAF3 transcription levels in the absence of Eed, which could 
+indicate both transcriptional and post-transcriptional regulatory mechanisms.  
+                 
+ 
+Figure 5C – It is not surprising that Eaf3 interacts with Sin3 based on data from yeast. 
+However, these data are not convincing? In other panels, IP was performed with GFP. 
+In this case, an IP was performed with FLAG, which produced only a weak interaction. 
+Why is a FLAG IP shown instead of a GFP pull down? 
+Response: We agree with reviewer and uniformly conduct all immunoprecipitations 
+(IPs) using Flag beads, including Figure 1h, 4d, and 5c, to ensure comparability of 
+results. The interaction between Eaf3 and Sin3 demonstrated by Flag IP, albeit weaker 
+than expected, is still significant. To substantiate these findings, we have included data 
+from another biological replicate in the Source Data files. This replicate supports the 
+initial observation of the Eaf3-Sin3 interaction. We acknowledge that different tags 
+may yield varying levels of IP efficiency; however, our methodological choice was 
+driven by the need to maintain experimental uniformity and rigor. 
+ 
+ 
+Figure 5D – Are these data statistically significant? 
+Response: We replace all western blots to histograms, of which the values are means ± 
+SD from five biological replicates and the significance are determined by t-test. We 
+deposit all western blots marked with relative abundance in the Source Data. 
+ 
+Fig 6B/C - A single replicate experiment is shown and quantified. MNase experiments 
+can be highly variable and influenced by a variety of technical issues that arise during 
+nuclear isolation. Data for three replicate experiments should be included. 
+Response: The concerns of reviewer are well-understood and additional data from 
+another two biological replicates have been included, showing consistency with the 
+original results. However, following suggestions from another review, the results from 
+this section are not presented or described in the revised manuscript. 
+ 
+ 
+For ChiP and MNase seq experiments – how are replicates treated? Were figures shown 
+generated by merging two experimental replicates or is a single replicate shown? In 
+either case, both replicates should be shown in the supplement to demonstrate 
+reproducibility of the reported trends. 
+Response: We thank the reviewer for highlighting the importance of reproducibility in 
+our ChIP-seq and MNase-seq experiments. For these studies, we conducted two 
+biological replicates. The data shown in Fig 6a and 6d represent a merged analysis from 
+these replicates to provide a comprehensive view. Additionally, we have performed a 
+reproducibility analysis between the two replicates, the results of which are included in 
+the Supplemental Figures.  
+ 
+Given the high degree of variability between MNase sequencing experiments, it would 
+be useful to report how many nucleosome shifts were examined between replicate 
+experiments performed for the same strain genotypes. Are these changes biologically 
+meaningful? 
+Response: We have performed a reproducibility analysis, which have close correlation 
+between the two replicates. The produced changes in Δeaf3 build high association of 
+Eaf3-occupied genes, more relaxed chromatin and transcriptional activation, which was 
+consistent with the role of Eaf3 as a transcriptional repressor. 
+            
+ 
+ 
+Figure 8 A/B - Methods state “after extensive washing” - What were the wash 
+conditions used here? Given that the Kd of Eaf3 for H3K36me2 is three orders of 
+magnitude lower than for H3K27me3, it is hard to imagine that H3K27me3 binding is 
+biologically relevant. An H3K9me3 peptide should be used as a second negative control.  
+Response: We appreciate your constructive suggestions. (1) "After extensive washing" 
+entails that the peptide-protein-beads complex was subjected to five rounds of washing 
+using a washing buffer composed of 20 mM Tris-HCl pH 7.9, 0.2 mM EDTA, 1 mM 
+DTT, 0.2 mM PMSF, 20% glycerol, 200 mM KCl, and a 1× protease inhibitor cocktail 
+at 4°C. This rigorous washing process is designed to reduce non-specific binding. (2) 
+Regarding the affinity of Eaf3 for H3K36me2 compared to H3K27me3, we understand 
+the concerns about biological relevance. Indeed, we performed experiments with 
+H3K9me3 peptide in the MST experiment and did not show another negative control 
+in the initial submission. As suggested, we re-organized the results and shown in the 
+figure of the revised manuscript. 
+  
+ 
+In addition, does Eaf3 localize to H3K27me3 regions in an Ash1 mutant? 
+Response: We are thankful for the suggestion and conduct a ChIP-seq assay to map 
+Eaf3 occupancy within the EAF3-GFP/Δash1 strain, which identified a total of 2651 
+peaks, corresponding to 1411 genes. A significant overlap was observed in the gene sets 
+between H3K27me3 and Eaf3 occupancy in the Ash1 mutant context. Therefore, our 
+findings confirm that Eaf3 partially localizes to H3K27me3 regions in an ∆ash1 mutant. 
+    
+ 
+Figure S7 – How was this analysis performed? Is it possible that orthologs in other 
+fungi also have incorrect gene annotations. The authors should examine adjacent genes 
+to look for MRG and Chromo-domain containing proteins. 
+Response: We appreciate the inquiry regarding the method for Fig. S7. The process 
+involved several steps: (1) We retrieved the protein sequences of Eaf3 orthologs from 
+various species using the NCBI database, employing the Basic Local Alignment Search 
+Tool (BLAST) for initial queries. These sequences were then aligned utilizing the 
+ClustalW algorithm, followed by phylogenetic analysis using the Neighbor-Joining 
+method in MEGA software (version 11.0.10). For visualization, schematic protein 
+diagrams were generated using SMART (http://smart.embl-heidelberg.de/). (2) As 
+suggested, we conducted a thorough examination of genes adjacent to Eaf3 orthologs 
+across different fungi. This investigation led us to identify incorrect gene annotations 
+in other species as well, notably in Neurospora crassa. The figure has been updated to 
+reflect these corrections and insights, providing a more accurate representation of Eaf3 
+orthologs and their genomic context across fungi. 
+  
+ 
+ 
+Line 630: What protease inhibitor cocktail was used? 
+Response: An EDTA-free protease inhibitor from MedChemExpress (Catalog number 
+HY-K0010) was used in our study.  
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+The manuscript reports an extensive functional characterization of the Magnaporthe 
+oryzae ortholog of EAF3. There is a massive amount of experimental work that includes 
+extensive biochemistry, genomics. imaging and phenotyping. The work substantially 
+improves our knowledge of chromatin in this specific species and fungi in general. We 
+had some concerns as detailed below. 
+Response: We truly thank the reviewer for the helpful suggestions and an overall 
+positive comment to the manuscript.  
+ 
+The manuscript could contextualize and introduce the relevance of the results with more 
+nuance. For example, the link to PRC1 feels forced and not well explained. PRC1 has 
+many roles and -despite the convincing prose in the abstract- it is not clear if and how 
+these roles are carried out by N1617. Moreover, the abstract and introduction suggests 
+that N1617 is some kind of lineage specific replacement for PRC1. However, N1617 is 
+“simply” the full length ortholog of yeast EAF3 and in a one-to-many orthology to 
+human MORF4L1, MSL3, MORF4L2. Perhaps using a moniker that acknowledges this 
+EAF3 name contextualizes these relations better. In addition, it is known from yeast 
+(and human) that EAF3 interacts with SIN3. This pre-existing knowledge should be 
+made more explicit. Of course, these are still very important and interesting results in 
+Magnaporthe, but also fully consistent with a conserved activity. The introduction 
+presents quite some of the activities of the known orthologs, but perhaps could do more 
+to lay out the expected activity from these activities for the Magnaporthe system. 
+Response: We truly thank the reviewer for the helpful suggestions. As suggested, we 
+have revised the nomenclature within our manuscript to refer to N1617 by the more 
+widely recognized and contextually relevant name "EAF3." Additionally, we have 
+expanded the background information and discussion to more accurately reflect the 
+conserved activities of EAF3 in yeast and human. Therefore, we hope to present a clear 
+introduction and discussion that accurately situates our findings within the broader 
+scientific context and acknowledges the pre-existing knowledge about EAF3 roles in 
+chromatin dynamics.  
+ 
+The gene model for N1617 that is displayed in Figure 1 B seems atypical for a fungal 
+gene with one very long intron between the two domains. Moreover, compared with the 
+likely erroneous individual gene models, some exons seem to have been omitted. The 
+manuscript needs to display additional evidence that the gene is actually looking like 
+proposed in Figure 1B. This can be done by for example performing RACE PCR, direct 
+long-read RNA sequencing and/or mapping of RNAseq reads at the gene model to 
+provide evidence for the correct annotation. While this most likely does not have 
+functional implications when the complete gene is considered, e.g., in gene knock out 
+or complementation experiments, the potential incorrect annotation might have 
+considerable impact on assays in which the N- and C-terminal of the protein have been 
+independently assayed. 
+Response: We agree with the reviewer. (1) We perform a detailed analysis by mapping 
+RNA-seq reads to the gene model from specified strains. This analysis effectively 
+showcases the expression of the EAF3 transcript in WT strain, with a marked reduction 
+in expression observed in the Δeaf3 strain, suggesting the possibility of a truncated 
+transcript in the Δmgg_06716 variant. These findings have been included as 
+Supplementary Fig. 2c in our revised manuscript, providing additional evidence 
+supporting the accuracy of the EAF3 gene model. (2) To address potential concerns 
+regarding the protein N- and C-terminal domains, we performed western blot analysis 
+on both full-length and truncated versions of the EAF3-GFP tagged strains. The 
+observed bands align with the expected molecular weights of the predicted proteins, 
+offering further validation of our gene model. Together, these approaches strengthen 
+the evidence for the proposed structure of the EAF3 gene, ensuring a more accurate and 
+reliable foundation for subsequent assays and interpretations of our results.   
+  
+ 
+ 
+The manuscript reports that for ChIPSeq and MNAse experiments, two biological 
+replicates have been performed. However, the correlation between replicates have not 
+been reported nor is any data of the replicates shown. Have these been analyzed 
+independently or jointly? The manuscript needs to report details on this. Lastly, no input 
+controls (e.g., MNAse treated DNA or IgG) for the ChIPseq experiments have been 
+performed, and the manuscript needs to at least discuss the potential implications on 
+the occupancy patterns at or around nucleosome free/depleted regions at TSS. 
+Response: We truly thank the reviewer for the helpful suggestions. (1) Every two 
+biological replicates were performed in the ChIP-seq and MNase-seq experiments. In 
+Fig 6a, 6d, figures were generated by merging two experimental replicates. (2) In other 
+cases, the reproducibility analysis between biological replicates are conducted and 
+another biological replicate is also represented in the supplemental files to ensure the 
+reliability of our findings. This supplemental data shows similar outcomes, further 
+supporting the reproducibility of our experiments. (3) We acknowledge the absence of 
+input controls, such as MNase-treated DNA or IgG, in our ChIP-seq experiments. The 
+potential implications of this on the interpretation of occupancy patterns, especially in 
+nucleosome-free or depleted regions at transcription start sites (TSS), are significant. 
+We have added a discussion section in our manuscript to address these concerns, 
+outlining the potential impact on our findings and how future studies could mitigate 
+these limitations by including such controls. This addition aims to provide a 
+comprehensive context for our data and encourage a better understanding of chromatin 
+dynamics as observed in our study. 
+ 
+The usage of the term ‘effector’ throughout the manuscript is unfortunate in context of 
+a plant pathogenic fungus. While the term effector is often used for proteins that exert 
+an effect on transcription and transcriptional regulation, in plant pathogens effector 
+molecules are those that mediate the interaction with the plant host. To avoid confusion 
+from different scientific communities, the term needs to be clearly defined or avoided. 
+Response: We agree with the reviewer and replace it with “reader” in the revised 
+manuscript. This change more accurately reflects the role of the proteins in question, 
+specifically in the context of transcription and chromatin regulation, and aligns with the 
+terminology used in epigenetics and gene regulation studies. 
+ 
+Additional detailed comments: 
+L30: this sentence is grammatically not correct, please rephrase 
+Response: Rephrase it as suggested. 
+ 
+L63 (and L28-29): orthologs of subunits of PRC1 have recently been observed in some 
+fungi, and thus this statement needs to be revised 
+Response: Rephrase it as suggested. 
+ 
+L73: ‘filament’ ‘filamentous’ 
+Response: Corrected it. 
+ 
+L117: the observation of Set2/Ash1 being involved in differential H3K36me2/3 
+deposition has been also described in other fungal systems and needs to be acknowledge 
+here too 
+Response: We have included this information to acknowledge the observation of 
+Set2/Ash1 involvement in differential H3K36me2/3 deposition across other fungal 
+systems as well.  
+ 
+L128: How was this established? Please provide some additional details 
+Response: The table presented in Fig. 1A includes some potential candidate proteins 
+identified from the pull-down/LC-MS/MS experiment, which chromodomain (CD) and 
+MRG domain containing proteins MGG_06716 and MGG_06716 drew our specific 
+attention. The information on the methods fo pull-down/LC-MS/MS and data filtering 
+are detailed in the "Data Availability" section of our manuscript. We add these details 
+in the revised manuscript. 
+ 
+L147: Based on the PCA, I am not convinced that the transcriptome of the N1617 KO 
+is similar to the KO of the two individual genes. These needs to be clarified and/or 
+rephrased. 
+Response: We agree with the reviewer and rephrase the sentence.  
+ 
+L176: ChIP experiment is only introduced later. Reference to Ash1-H3K36me2-marked 
+genes comes out of now-where. Please introduce the experiment here. 
+Response: For the detailed methods, we refer readers to our previously published work 
+(Xu et al., 2023, Two H3K36 methyltransferases differentially associate with 
+transcriptional activity and enrichment of facultative heterochromatin in rice blast 
+fungus. aBIOTECH, https://doi.org/10.1007/s42994-023-00127-3). As suggested, we 
+add the reference and brief description in the revised manuscript. 
+ 
+L287: to further substantiate the cross-talk between EED and N1616, it would be 
+insightful if the manuscripts would show H3K27me3 in WT and EED deletion 
+especially in regions enriched for H3K36me2 (Fig. 4K). Similarly, ChIPseq and RNA-
+Seq for the Sin3 mutant should be added to Fig. 5I to also show the effect of Sin3 
+deletion on acetylation and gene expression. 
+Response: We have incorporated additional data showing H3K27me3 levels in both 
+WT and EED deletion contexts, specifically in regions enriched for H3K36me2 as 
+illustrated in Fig. 4K. Furthermore, to explore the impact of Sin3 deletion on acetylation 
+and gene expression, we have also included RNA-seq data for the Sin3 mutant in Fig. 
+5I, whereas the sample of the Sin3 mutant did not included in the ChIP-seq assay for 
+H3K27ac. 
+ 
+L361: there seems to be a grammatical issue with the sentence and thus it needs to be 
+rephrased 
+Response: Rephrase it as suggested. 
+ 
+L468: The manuscript does not provide evidence that N1617 directly established 
+H3K27me3, yet the sentence seems to suggest that. Please rephrase. 
+Response: We have revised the sentence to remove the implication that Eaf3 directly 
+establishes H3K27me3. 
+ 
+Figure 1H: What is AD and BD in the figure? Please mention in the figure legend 
+Response: AD refers to the plasmid containing the empty pGADT7 vector, and BD 
+refers to the plasmid with the empty pGBKT7 vector, both of which were utilized in our 
+experiments. We add the description in the figure legend to ensure comprehensive 
+understanding and context for our readers. 
+ 
+Figure 3I: While quantification using imageJ is mentioned, the quantitative differences 
+between the WT and the mutant are hard to appreciate. This is also true in other panels 
+throughout the remaining figures. Moreover, for some of the quantifications, e.g., Fig. 
+4E, is not obvious from the gel clear how the H3 control behaves w.r.t. to the total 
+abundance 
+Response: We have quantified the relative abundance of proteins in all western blots 
+and made these data available in the Source Data files. Furthermore, to improve clarity 
+and the presentation of quantitative differences, we have converted the representation 
+of all western blot data into histograms. These histograms display values as means ± 
+SD derived from at least three biological replicates. Significance testing was performed 
+using either one-way ANOVA or t-tests, as appropriate. This approach aims to provide 
+a clearer, more interpretable visual representation of the data, ensuring that quantitative 
+differences are easily appreciated. 
+  
+Figure 6G: the panel is aimed in showing that up-regulated gene expression is correlated 
+with reduced nucleosome occupancy. However, the panel is not particularly clear ad 
+most genes see, to be overall lowly expressed. Could the manuscript report better 
+examples that can support this point? 
+Response: We agree with the reviewer and replace the current panel with a more 
+representative example in the revised manuscript. 
+ 
+Figure 7H: the labels on the x-axis are misaligned. 
+Response: Correct as suggested. 
+ 
+Figures: for the meta-plots, it is not clear if the genes are orientated at the transcription 
+start site or translation start site (ATG), and thus depending on the quality of the UTR 
+annotation, the genes might be shifted around the TSS. Please specify if TLS or TSS 
+was used and, if the letter, provide an indication to which extent this might impact the 
+interpretation of the meta-plots. 
+Response: We truly thank for the helpful suggestions. We carefully check all heatmap 
+and metaplot and have ensured that the orientation of genes is clearly specified to the 
+transcription start site (TSS). Additionally, we provide an indication of the choice of 
+TSS impact the interpretation of the meta-plots. 
+ 
+Reviewer #4 (Remarks to the Author): 
+ 
+In this study, Xu et al., identify and characterize an Ash1 interacting and H3K36me2 
+binding protein (N1617, Eaf3 homolog) in the fungal plant pathogen Magnaporthe 
+oryzae. They find that N1617 is important for full Ash1 activity and transcriptional 
+repression in facultative heterochromatin. Interactions with the PRC2 subunit Eed and 
+the ability to bind both H3K36me2/3 and H3K27me2/3 suggest that N1617 may play 
+similar roles to PRC1 in animals. 
+ 
+The manuscript provides some important findings for fungal chromatin biology and 
+general understanding of interaction of different histone marks and readers. However, 
+some analyses and experiments may need some further validation before publication 
+and I have some general and specific comments that should be addressed (in no specific 
+order). 
+Response: We truly thank the reviewer for the helpful suggestions and an overall 
+positive comment to the manuscript. 
+ 
+1. Annotation of N1617: Did the authors look at transcription of the gene? There should 
+be enough RNA-seq data to confirm that the annotation was incorrect and there is only 
+one gene with both of these domains. Western blot with N and C-terminal tags could 
+also confirm this. I do agree that this is one gene encoding for both domains but think 
+there would be easier ways to confirm than the complementation assays. 
+Response: Thank you for your suggestion. We have performed RNA-seq analysis to 
+confirm the expression of the EAF3 gene in the indicated strains. Our analysis clearly 
+shows that the expressed transcript of EAF3 is present in the WT strain, while it is 
+nearly unexpressed in the ∆eaf3 strain. This provides strong evidence that there is only 
+one gene with both domains. We have included this RNA-seq data as Supplementary 
+Figure 2c in the revised manuscript for clarity. Additionally, we have performed western 
+blotting using C-terminal tags to further confirm the expression of the full-length and 
+truncated Eaf3-GFP proteins. The bands observed in the Western blot are consistent 
+with the predicted molecular weight of the proteins, supporting our conclusion that 
+there is only one gene encoding for both domains. 
+ 
+2. Why name the gene/protein N1617? It was identified as a homolog of Eaf3, so it 
+would be much easier to have a consistent naming here instead of different names for 
+each new homolog that is identified in different species. 
+Response: Thank you for your suggestion. We agree that it would be more consistent 
+and clearer to use the name "EAF3" for the gene/protein instead of "N1617." Therefore, 
+we adopt the name "EAF3" throughout the manuscript to maintain consistency. 
+ 
+3. Line 114: Not only H3K36me2, also (or even mostly in the cited Fusarium paper) 
+H3K36me3. There is also a new study in the fungal plant pathogen Zymoseptoria tritici 
+that identified an Eaf3 homolog to be essential for H3K36me3 (Moeller et al., 2023: 
+“H4K20me3 is important for Ash1-mediated H3K36me3 and transcriptional silencing 
+in facultative heterochromatin in a fungal pathogen”). 
+Response: We rephrase the sentence and add the reference. 
+ 
+4. Were there any attempts to delete set2 to clearly define which K36me2/3 is ash1 
+dependent? In the ash1 deletion mutant, set2 could methylate K36 in absence of ash1, 
+especially if there is transcriptional activation. 
+Response: Yes, we conducted experiments to address this question. In our published 
+paper (Xu et al., 2023), we performed deletion experiments targeting set2 to investigate 
+the dependency of H3K36me2/3 on Ash1. We present the brief results as follow figures. 
+(a-b) Ash1 and Set2 distinguish genomic H3K36me2/3-marked regions, whereas they 
+are redundantly required for the full H3K36me2/3 activity. (c-d) Ash1 and Set2 are 
+differentially associated with repressed and activated transcription respectively. These 
+findings provide valuable insights into the interplay between Ash1 and Set2 in 
+regulating histone methylation dynamics. For further details, please refer to our 
+published paper. 
+ 
+ 
+5. The venn diagrams should be made proportional to the numbers they are showing or 
+a different form of visualization should be used. It is very difficult to see the impacts 
+and overlaps in the non-proportional diagrams. 
+Response: We re-organize all venn diagrams as suggested.  
+ 
+6. The bar graphs should clearly state the number of replicates and additionally show 
+the data points. 
+Response: We re-organize all bar graphs as suggested.  
+ 
+7. In the methods part, different statistical tests are listed. Please clearly state which one 
+was used in each case and evaluate if this is the appropriate test. The t-test is probably 
+not the right choice in many cases. 
+Response: We thank the reviewer for the helpful suggestions. We carefully check and 
+ensure that the appropriate statistical tests are clearly stated in the methods section and 
+figure legends and evaluate whether the chosen tests are suitable for the data presented. 
+ 
+8. Overall, there are quite a few typo s and grammatical errors in both text and figures. 
+This needs to be corrected. 
+Response: We will carefully review the manuscript and figures to correct any typos 
+and grammatical errors before final submission. Additionally, we will utilize 
+professional proofreading services to ensure the accuracy and clarity of the text and 
+figures. 
+ 
+9. Line 283: Why would the abundance of N1617 be reduced in absence of EED? Is it 
+part of the complex, required for localization? Do transcript levels change in absence 
+of EED? 
+Response: Concerning the effects of Eed on EAF3 expression, our data indicate that 
+Eed plays a multifaceted role. Eed is required not only for Eaf3 occupancy, but also for 
+the enrichment of H3K27me3. Furthermore, the interaction between Eed and Eaf3 
+suggests a positive regulatory influence on Eaf3 accumulation. When comparing with 
+WT, we observed a reduction in EAF3 transcription levels in the absence of Eed, which 
+could indicate both transcriptional and post-transcriptional regulatory mechanisms. 
+Moreover, loss of EED did not change the localization of Eaf3. Thus, we speculate that 
+Eed and Eaf3 are part of the complex, that co-regulate a set of loci. 
+ 
+10. Line 486: Figure 4K does not show any H3K27me3 data. 
+Response: We add H3K27me3 data as suggested. 
+ 
+11. Instead of including the H3K27me3 data at the end of the results section, it would 
+be better for the overall structure and understanding to include the data with the EED 
+part. 
+Response: We thank the reviewer for the helpful suggestions. In this study, we focused 
+on deciphering the role of Eaf3 and Ash1-H3K36me2 at the start of the results section, 
+which the interaction with Eed contributes to this mechanism. Subsequently, Eaf3 was 
+found to recognize H3K36me and H3K27me, which prompt us to examine how Eaf3 
+affect Eed-mediated H3K27me3. Thus, we introduce Eaf3 affecting Eed-mediated 
+H3K27me3 in the later section.  
+ 
+12. Figure 5 and acetylation analysis. The increase in acetylation shown in the WB 
+seems pretty high, especially compared to the ChIP data. Is there a big difference 
+outside of N1617 occupied genes? 
+Response: In our unpublished ChIP-seq data, we identified 4727 regions marked by 
+H3K27ac in the WT strain. However, even when compared to these regions, the average 
+level of H3K27ac in Δeaf3 was found to be higher. This suggests that the observed 
+increase in acetylation is not limited to Eaf3-occupied genes. 
+ 
+ 
+13. Line 304: How was the increase “significant”? 
+Response: We correct it to “significantly higher”. 
+ 
+14. MNase experiments: Overall, especially for this type of experiment, two replicates 
+is not ideal to be certain about the observed differences. Please clearly state how many 
+independent experiments and replicates were used for these experiments (Fig 6B and 
+C). 
+Response: Thank you for your comment. We conducted two independent experiments 
+with multiple replicates for the MNase experiments. However, based on another 
+reviewer's suggestion, we have decided not to display or describe the results of this 
+section in the revised manuscript. 
+ 
+15. Fungal orthologs of N1617: Please check if the missing domains are actually 
+missing or just annotation/identification errors. 
+Response: Thank you for your suggestion. We have carefully examined adjacent genes 
+and corrected the figure. It appears that incorrect annotations were also present in other 
+fungi, such as Neurospora crassa. 
+ 
+ 
+16. The antibody that is listed as anti GAPDH (HuaBio, R1208-3) is listed as anti myc 
+tag on the manufacturer’s website. 
+Response: This product was removed from the inventory due to being out of stock and 
+labeled as anti-Myc tag on their website at that time. After communicating with the 
+merchant, they reschedule the inventory and list as (HuaBio, R1208-3) in their current 
+website. 
+ 
+17. Line 683: What does personalzed analysis mean? 
+Response: "Personalized analytics" refers to downstream data analysis conducted 
+independently of the server's upstream analysis. This includes tasks such as RNAseq 
+differential expression analysis and various visual displays. 
+ 
+18. Line 705: what are clean reads? 
+Response: "Clean reads" refer to the processed data after removing connectors and 
+low-quality reads and subsequent analysis is based on this refined dataset. "Raw reads" 
+refer to the the original image data obtained from the sequencing machine through base 
+calling. 
+ 
+Reviewer #5 (Remarks to the Author): 
+ 
+Significance and key results 
+The authors addressed a subject of considerable interest, namely how H3K27-
+methylated genes are silenced in organisms that appear to lack the repressive machinery 
+initially identified in Drosophila - most notably the PRC1 complex. Noting prior 
+evidence that Ash1-deposited H3K36 methylation is associated with H3K27-
+methylated regions, they affinity purified proteins associated with Ash1 and focused on 
+two proteins, EAF3 and MRG, which they suggest are actually parts of one protein, 
+which they called N1617, in the plant pathogen Magnaporthe oryzae. Their evidence 
+for this is suggestive but not overwhelming. Curiously, they note that the architecture 
+of this protein is not highly conserved, leaving open the question of whether their 
+observations are directly applicable to other filamentous fungi or other organisms. 
+In this context, they present data that strongly suggest N1617 plays an important role 
+in silencing some H3K27-methylated genomic regions in M. oryzae. They provide 
+strong evidence for N1617 interactions with the ASH1 H3K36me2 methyltransferase, 
+PRC2 subunit EED, and histone deacetylase complex subunit Sin3 and identified 
+separate roles of the chromodomain and MRG domains of N1617 in mediating these 
+interactions. The authors provide insight into how N1617 is specifically required for 
+gene repression and H3K36me2 deposition. They showed that the MRG domain of 
+N1617 strongly binds H3K36me2 peptides and the chromodomain weakly binds 
+H3K27me2 peptides in vitro, supporting their hypothesis that N1617 acts as a 
+repressive effector that can read these histone modifications. 
+Response: We truly thank the reviewer for the helpful suggestions and an overall 
+positive comment to the manuscript. 
+ 
+Major criticisms 
+1. The manuscript requires extensive editing to improve the clarity of the writing and 
+to correct the grammar. 
+Response: We are deeply grateful for the reviewer's constructive feedback emphasizing 
+the need for improvements in the clarity and grammar of our manuscript. In response, 
+we have engaged a professional proofreading service to thoroughly revise our text. 
+ 
+2. The authors did not provide strong evidence that N1617 is translated as one protein 
+product and did not test whether EAF3 and MRG can be translated as separate protein 
+products in addition to the N1617 product. At a minimum, western blots to assess the 
+size of protein products encoded by this locus are needed. 
+Response: We agree with the reviewer. To address this crucial point: (1) We conducted 
+an analysis of RNA-seq data, mapping reads to the gene model for the indicated strains. 
+This analysis revealed that the EAF3 transcript is prominently expressed in the wild-
+type (WT) strain. In contrast, expression is nearly absent in the ∆eaf3 strain, suggesting 
+the possibility of a truncated transcript in the ∆mgg_06716 strain. We have included 
+these findings as Supplementary Fig. 2c in the revised manuscript, offering clearer 
+evidence of the transcriptional activity relevant to our study. (2) We also performed 
+Western blot analysis on both the full-length and truncated versions of the EAF3-GFP 
+fusion protein. The observed bands align with the anticipated molecular weights for 
+these constructs, providing direct evidence of the protein products encoded by this locus. 
+This data has been carefully prepared and is now included in the revised manuscript to 
+substantiate our claims regarding the translation of N1617 and the potential separate 
+translation of EAF3 and MRG. 
+Through these additional experiments, we aim to provide a more comprehensive 
+understanding of the protein products encoded by this locus, directly addressing the 
+concerns raised by the reviewer. We believe these enhancements significantly bolster 
+the evidence for our claims. 
+ 
+3. They stated repeatedly that N1617 acts as a scaffold which recruits other proteins 
+such as Sin3, Eed, and Ash1. This seems to be founded on Co-IP results and on their 
+observation of similar genes being upregulated in strains bearing deletions of these 
+genes. However, they did not show that these proteins bind to the same regions as 
+N1617 (e.g. by ChIP-seq), did not demonstrate Ash1-Sin3, Ash1-Eed, or Sin3-Eed 
+interactions, and did not show that binding or activity of these proteins was reduced in 
+a ∆n1617 strain, which would support the idea that N1617 is the recruiting factor. 
+Response: We agree with the reviewer and rephrase the related sentence in the revised 
+manuscript. Indeed, our current results did not demonstrate that these proteins bind to 
+the same regions. Additionally, we recognize the lack of direct evidence for interactions 
+among Ash1, Sin3, and Eed in the context of N1617-mediated recruitment. We have 
+revised the relevant sections of our manuscript to more accurately reflect the current 
+scope and limitations of our findings. 
+ 
+4. The microscopy images did not show clear discrete overlap of the indicated proteins 
+and detracted from the authors’ claim that the indicated proteins colocalize. 
+Response: We are sorry to make confusion in the description of these pictures. We 
+performed the experiments and stained the nuclei with DAPI. Moreover, we organized 
+the pictures with higher resolution and better-quality visualization, which were indeed 
+consistent with our description. 
+ 
+5. The MNase data presented and resulting conclusions were unconvincing of 
+significant chromatin state changes in ∆n1617 and should be removed or further 
+experiments performed. In particular, the use of the trinucleosome to mononucleosome 
+ratio following MNase digestion is a poor measure of chromatin relaxation as different 
+strains can different MNase concentrations to achieve similar digestion, irrespective of 
+chromatin compaction. The number of genes with changes in nucleosome occupancy 
+or shifted position seemed high and the authors did not address how this number 
+compared to the number expected or the number seen in other genotypes with known 
+nucleosome remodeling defects or not. 
+Response: Given these insights, we have decided to remove the section concerning 
+MNase digestion data from our manuscript. Consequently, we have revised related 
+results and discussions to ensure that our conclusions do not rely on this data.  
+ 
+6. The N1617-GFP ChIP-seq data did not show strong binding even at regions defined 
+as N1617-occupied and should show N1617 levels at other regions of the genome for 
+comparison. The paper does not address why N1617 appears to only be required for a 
+subset of Ash1-H3K36me2 regions and should discuss why N1617 and Ash1-
+H3K36me2 only partially overlap. 
+Response: In the revised manuscript, we correct to show EAF3-GFP ChIP-seq data 
+with occupied peaks and add random regions as control. This approach has allowed us 
+to demonstrate clear site-specific enrichment of EAF3-GFP with significantly lower 
+background, thereby offering a more accurate and convincing binding profile. 
+Moreover, we address the question of why N1617 appears to be required for only a 
+subset of Ash1-H3K36me2 regions by discussing potential reasons. This discussion 
+explores the specificity of N1617 recruitment, its possible functional interactions with 
+Ash1-H3K36me2, and the biological implications of their overlapping and distinct 
+genomic distributions.  
+    
+ 
+ 
+7. The authors should employ better description of how they determined statistical 
+significance, such as explaining what the letters used on violin plots represent (such as 
+Figure 2B, etc), include P-values for all Venn diagram comparisons, and calculate P-
+values for claims about western blot abundance differences. 
+Response: We thank the reviewer for the helpful suggestions. We have thoroughly 
+reviewed and updated the statistical test descriptions in the legends for each figure, 
+including those for violin plots like Figure 2b, to ensure readers have a clear 
+understanding of the methods used and the significance of our findings. For Venn 
+diagram, we have now included P-values with each comparison. For western blotting 
+assay, we replace it with histogram, of which value are means ± SD from five biological 
+replicates and the significance are determined by one-way ANOVA or t-test. This 
+approach not only improves the precision of our data presentation but also ensures our 
+findings are presented with scientific accuracy. In addition, we deposit all figures of 
+western blots marked with relative abundance and P-value in the Source Data. 
+ 
+Minor criticisms 
+1. For ChIP-seq experiments where regions of the genome are presented in figures, the 
+authors should address why these regions were chosen for presentation, include gene 
+tracks for reference, and include the rest of the genome in supplemental information. 
+Response: We agree with the reviewer and add detailed description to elucidate why 
+specific regions of the genome were highlighted in our figures, complete with gene 
+tracks for context. Furthermore, to ensure a thorough presentation of our data, we have 
+included information on the rest of the genome within Source Data file. 
+ 
+2. Better explain how Ash1-H3K36me2 regions were defined. 
+Response: The methodology and criteria used to delineate these regions are thoroughly 
+detailed in our recently published paper (Xu et al., 2023, Two H3K36 
+methyltransferases differentially associate with transcriptional activity and enrichment 
+of 
+facultative 
+heterochromatin 
+in 
+rice 
+blast 
+fungus. aBIOTECH, https://doi.org/10.1007/s42994-023-00127-3). We have included 
+the list of all regions utilized in this study within the supplementary files of our current 
+manuscript. 
+ 
+3. Scale the size of circles in Venn diagrams, make sure all categories are labeled, and 
+include P-values for each pairwise comparison of Venn diagram categories. 
+Response: Modified as suggested. 
+ 
+4. The use of letters instead of asterisks to indicate significance of comparisons in violin 
+plots is confusing; what the letters represent should be better defined. 
+Response: We agree with the reviewer. For determining the significance of comparison 
+in violin plots, we used a two-tailed Student’s test (*, P < 0.05; **, P < 0.01) in the 
+revised manuscript. 
+ 
+5. For the pie chart in Figure 3C, the authors should explain how the observed 
+percentages compare to that expected in each category. 
+Response: We have added random regions as an expected control for comparison in 
+the revised manuscript. This adjustment allows for a clearer interpretation of the 
+observed percentages in each category by offering a context of what would be expected 
+by chance. We believe this enhancement significantly improves the comprehensiveness 
+and clarity of our data presentation. 
+ 
+ 
+6. The authors should comment on possible explanations for the observed H3K27ac 
+hyperacetylation (Figure 5D) and whether this is due to a decrease in H3K27 
+methylation or a separate mechanism. 
+Response: We have incorporated a comment within the manuscript “ However, 
+whether the increased histone acetylation is due to imbalance of histone modification 
+or disrupted interaction with Sin3 is currently unknown” in line 504. 
+ 
+7. The N1617-GFP ChIP-seq peaks presented (Figure 3B) are not convincingly strong, 
+not normalized, and only about 1/4 of the “N1617 occupied” peaks in the heatmap 
+appear to have N1617 signal, weakening the claim of the N1617 presence and function 
+at these regions. 
+Response: In the revised manuscript, we correct to show Eaf3-occupied peaks, which 
+demonstrate clear site-specific enrichment with minimal background noise. This 
+adjustment not only strengthens the evidence for Eaf3 presence and function at these 
+regions 
+but 
+also 
+enhances 
+the 
+overall 
+clarity 
+of 
+our 
+data.
+ 
+ 
+8. Figure S8 is barely discussed in text and seems barely relevant to the rest of the 
+results presented. 
+Response: After careful consideration, we agree that this figure does not substantially 
+contribute to the overall narrative and findings of our study and remove this part from 
+the revised manuscript. This decision is aimed at ensuring coherence and relevance 
+throughout our presentation of results. 
+ 
+9. The discussion states that the CD domain is necessary for chromatin compaction but 
+the authors did not test the specific roles of the CD and MRG domains separately by 
+MNase-seq. 
+Response: We agree with the reviewer. In the revised manuscript, we have carefully 
+rephrased the relevant sentences in the discussion section.  
+ 
+10. Authors should consider using log2 FC >2 instead of >1 to define DE genes, 
+nucleosome occupancy changes, etc. 
+Response: We agree with the reviewer and perform a comprehensive comparison using 
+both Log2 Fold Change (Log2FC) >2 and Log2FC >1 to assess the impact of these 
+thresholds on our findings. Specifically, we conducted analyses to: (a) determining 
+increased and decreased using Log2FC >1, determining DEGs in ∆eaf3 using 
+Log2FC >1;(b) determining increased and decreased using Log2FC >2, determining 
+DEGs in ∆eaf3 using Log2FC >1;(c) determining increased and decreased using 
+Log2FC >2, determining DEGs in ∆eaf3 using Log2FC >2.  
+ 
+Based on these evaluations, we decided to apply a Log2FC >2 threshold for determining 
+changes in nucleosome occupancy and a Log2FC >1 threshold for identifying DEGs in 
+RNA-seq assays. This nuanced approach allows us to accurately capture significant 
+changes in gene expression and chromatin structure. The results of these analyses are 
+presented in the revised manuscript as Figure b, offering a clear and rigorous depiction 
+of 
+our 
+findings.    
+ 
+ 
+11. Some parts of figures are not addressed in the text; they should be removed or 
+explained why they were included, such as figure 1G or 1F, which were referenced but 
+not discussed. 
+Response: We have carefully examined our manuscript to ensure that all figures and 
+their components are either directly addressed within the text or have a clear rationale 
+for their inclusion. Where necessary, we have either removed the figures that do not 
+significantly contribute to our narrative or added detailed descriptions to justify their 
+presence and relevance to our findings. 
+ 
+12. Did authors test reciprocal Co-IPs (can N1617 pull down Ash1, etc.)? Such 
+experiments would strengthen the study. 
+Response: We agree with the reviewer. We have conducted reciprocal Co-IP 
+experiments, utilizing Flag beads, to verify the interactions from both directions. These 
+additional experiments, presented in Fig. 4d, confirm our initial findings and provide 
+stronger support for the specificity and significance of the interactions. Furthermore, 
+we have performed additional biological replicates for the experiments presented in 
+Figures 1h and 5c, obtaining consistent results across these repetitions. The detailed 
+outcomes of these experiments, including all corresponding western blots, have been 
+meticulously documented and are now available in the Source Data section of our 
+manuscript. 
+ 
+13. Figure 3J and 4K are similar (only ∆eed added to 4K); consider combining into one 
+figure. 
+Response: Upon re-evaluation, we realize that our presentation may have caused some 
+confusion due to the omission of H3K27me3 data in the initial submission. To clarify: 
+(a) Figure 3J was designed to show that representative genes with Eaf3 occupancy are 
+associated with reduced H3K36me2 levels and increased transcription. (b) Figure 4K 
+aimed to demonstrate that in the Δeaf3 background, these representative genes not only 
+show reduced H3K36me2 but also reduced H3K27me3, highlighting a specific effect 
+of the Eaf3 deletion on these modifications. Thus, we have adding the H3K27me3 data 
+to the integrated genome viewer (IGV) in the revised manuscript. By addressing this 
+issue and enriching the data presentation, we aim to more effectively communicate the 
+distinct impacts of Eaf3 occupancy on histone modifications and gene expression. 
+ 
+14. How many genes have significant loss of H3K36me2 in ∆n1617? Please add this 
+information. 
+Response: We have identified a total of 495 genes that exhibit a significant loss of 
+H3K36me2 in the ∆eaf3 background. We add this information to provide a more 
+detailed understanding in the revised manuscript. 
+ 
+15. Can the authors speculate on why there are three times more genes with up 
+occupancy than down occupancy in ∆n1617 when N1617-occupied genes are highly 
+associated with downward nucleosome occupancy (Fig. 6E)? Do the authors have a 
+proposed explanation for what is responsible for so many nucleosome shifts and 
+occupancy changes at non-N1617 nucleosomes in ∆n1617? 
+Response:  
+(1) Just as mentioned in Minor Concern 10, 59 nucleosomes with increased occupancy 
+and 695 with decreased occupancy were identified when higher stringent criteria 
+(Log2FC>2) was applied in the MNase-seq analysis. We speculate that relative variable 
+and background would affect determining the increased nucleosome occupancy, when 
+lower stringent criteria (Log2FC>1) was applied in the MNase-seq analysis. Thus, we 
+apply Log2FC >2 to determine increased and decreased occupancy in MNase-seq 
+assays in the revised manuscript. This approach aims to mitigate the impact of 
+variability and provide a more accurate representation of occupancy changes. 
+(2) Loss of EAF3 could directly and indirectly induce lots of nucleosome changes and 
+expression changes, which might associate with changes at without-Eaf3-occupied 
+nucleosomes. However, nucleosomes changes have closely association with Eaf3-
+occupied than that with no-Eaf3-occupied. 
+ 
+16. The authors could consider giving N1617 a more descriptive name now that it has 
+been well characterized. 
+Response: Yes, we use EAF3 to replace N1617 in the revised manuscript. 
+ 
+17. List the number of genes displayed in all heatmaps. 
+Response: As suggested, we show the numbers in all heatmaps. 
+ 
+18. By western blot ∆ash1 appears to affect H3K36me2 more than H3K36me3 but in 
+heatmaps it appears to affect H3K36me3 more (Fig. 2D-G); do authors have 
+explanation for this discrepancy? 
+Response: In our published paper, we reported that in M. oryzae, the two H3K36 
+methyltransferases, Ash1 and Set2, are associated with distinct genomic regions 
+marked by H3K36me2 and H3K36me3, respectively. This specificity in their action 
+contributes to the differential distribution of these marks across the genome. The 
+apparent discrepancy observed in the figures may be attributed to the background 
+activity of Set2, which continues to mark regions with H3K36me3 in the absence of 
+Ash1. This overlap in function and the distinct roles of Ash1 and Set2 in chromatin 
+modification could explain the variance in the impact of Δash1 on H3K36me2 and 
+H3K36me3 
+levels. 
+ 
+ 
+19. Check that all figure axes are properly labelled. For example, Figure 2B-C plots are 
+labelled “Relative expression” but do not explain what they are relative to and other, 
+and this occurs in other figures. The middle circle in the top Venn diagram in Figure 6A 
+is missing a label. Growth inhibition rate in Figure 7G should be better defined in figure 
+legend. 
+Response: We carefully check all figure to ensure clarity and accuracy in our data 
+presentation. (1) Correct Y axes with Log2(FPKM+1) in Fig. 2b-c and other figures. 
+This change provides a precise understanding of the data normalization and 
+transformation method used, enhancing the interpretability of our expression data. (2) 
+Add the label in Fig. 6a. (3) For Figure 7G, we have included a detailed description of 
+how the growth inhibition rate was determined in the figure legend. This addition offers 
+a clearer explanation of the methodology behind the data, facilitating a more 
+comprehensive understanding of the results presented. 
+ 
+20. Images in Figure 7D are small and hard to see differences. 
+Response: We re-organize the figure. 
+ 
+21. There is a typo of a missing t in “Backward shift” in Figure 6D. 
+Response: Correct it. 
+ 
+22. Add reference for claim that Ash1 and Set2 mark different regions in M. oryzae 
+(line 115-120). 
+Response: Add as suggested. 
+ 
+23. Line 128-130: reference needed for this sentence. 
+Response: We have carefully reviewed the relevant literature and added appropriate 
+references as suggested. 
+ 
+24. Line 135: don’t show that EAF3 and MRG constructs rescue growth defects in 
+∆eaf3 and ∆mrg, respectively. 
+Response: We add the results as Supplementary figure. 
+ 
+25. Line 284-286: Text states reduced H3K27me3 in ∆n1617 but referenced figure 4K 
+does not show H3K27me3 tracks. 
+Response: We add the H3K27me3 tracks in figure. 
+ 
+26. Line 293-295: need reference for Sin3 being identified as N1617 partner; could not 
+find this in two referenced papers. Is this claim based on Figure 4A of the manuscript? 
+Response: Yes, the references were claimed for the role of Sin3 (Grzenda et al., 2009) 
+and Sin3 in M. oryzae (Lin et al., 2022). We add two references for the interaction of 
+Sin3 and Eaf3 as suggested. 
+ 
+27. Line 303-304: Figures do not show Ash1-H3K36me2 regions as stated in text. 
+Response: We add this figure in the revised manuscript. 
+ 
+28. Figure 4B: Did authors test whether N1617 interacts with the other PRC2 member 
+p55? 
+Response: As suggested, we performed the experiments and no interaction between 
+Eaf3 and P55 was found. 
+ 
+29. Figure 7H:  
+Response: We re-organize the figure. 
+Reviewers' Comments: 
+ 
+Reviewer #1: 
+Remarks to the Author: 
+The clarity of the manuscript and figures has been sufficiently improved to enable critical review. 
+Overall, this is an important study of EAF3 protein-interactions and phenotypes of an EAF3-
+deficient strain. Currently, many of the conclusions are not fully supported by the data. Additional 
+revision is needed to improve this important paper. 
+1. As indicated in the first found of review, the conclusion that EAF3 plays a role analogous to PRC1 
+is not supported by the data and should be removed from the abstract and manuscript. 
+2. The lack of input samples for ChIP-seq experiments is problematic, especially for those samples 
+used to call peaks of EAF-3 enrichment. Some genomic regions, such as Nucleosome Free 
+Regions, are known to produce artifactual enrichment (Jain et al. 2015; Nucleic Acids Research). 
+The EAF3-enriched regions shown in 2j and other browser shots are large multi-kilobase domains, 
+but ~70% of reported peaks are less than 500bp in size. The fact that H3K36me2 enrichment 
+appears only modestly impacted in the eaf3 mutant may indicate a non-essential role for EAF3 in 
+regulating Ash1 activity, but this weak effect might be an artifact of erroneous peak calling. 
+Furthermore, all peaks for H3K27me3 shown in Fig 8f are 500bp or larger. Were the same peak 
+calling procedures applied to both samples? 
+3. Figure S4 – what is shown here? Are these genomic bins? Correlation analysis for ChIP-seq 
+experiments should be performed for called peaks, not for the entire genome. 
+4. Biochemical data from yeast show Eaf3 binding do H4K20me3 with a much higher affinity than 
+that reported here for H3K27me3? Furthermore, genetic data from Zymoseptoria have linked 
+H4K20me3 to Ash1/PRC2 activity. Reference 19 has been added in response to a critique the prior 
+round of review, but the author is incorrect. Additional discussion of how H4K20me3 might fit into 
+this picture is needed. It would be nice to see a pulldown with H4K20 peptides, but that may be 
+beyond the scope of this paper. 
+5. Although some changes in nucleosome positions are observed in ∆eaf3, this does not 
+demonstrate that EAF3 controls chromatin compaction. All of these changes could be indirect 
+results of transcription. Statements regarding the role of the EAF3 in compaction should be 
+rephrased. 
+6. In both Neurospora and Zymoseptoria, loss of ASH1 activity leads to regional loss of H3K27me3. 
+Better characterization of H3K27me3 losses in the ∆eaf-3 mutant is needed. 
+ 
+Line 29-30 – rephrase for clarity 
+Line 31 – domains should be domain 
+Major conclusion – Eaf3 plays a Pc-like role is mis-leading. 
+Line 56 – H3K27me3 and H3K9me3 
+Line 59 – Polycomb proteins should be “Polycomb Group Proteins” 
+Line 63 – Fungal PRC2 has been shown to recognize H3K27me3 directly via the H3K27me3-binding 
+domain of EED, similar to mammals. This recognition does not require PRC1. This sentence should 
+be rephrased to clarify. 
+Line 68 – This statement is inaccurate. There are multiple H3K36 methyltransferases in higher 
+eukaryotes. E.g. NSD1 family, ASH1-family, and SET2 homologs. 
+ 
+Line 180 – This is the first description of “Ash1-H3K36me2 genes”, but it is not clear what this 
+means or how this list of genes was generated. 
+Line 196 – what does “substantial reduction in occupancy of Ash1-H3K36me3 marked regions” 
+mean? What does occupancy refer to here? 
+Figure 2e – Is this supposed to show peaks of H3K36me2 enrichment? It looks like background 
+signal. 
+Line 219 – “Ash1-H3K36me2 occupancy” – what is this referring to? Is it Ash1-dependent K36me2 or 
+regions occupied by both Ash1 and K36me2? Please clarify. 
+Line 245 – “and directly recruits its targets” – what does this mean? It is unclear and should be 
+rephrased. 
+Figure 4k/8f/h – It appears that loss of EAF3 has a subtle impact on the overall levels of H3K27me3. 
+How much of an impact does eaf3 have on the genome-wide distribution of H3K27me3? The 
+authors should call H3K27me3 peaks in WT and call peaks in ∆eaf-3. For each strain, the % of the 
+genome enriched for H3K27me3 should be reported. Then the % overlap of peaks in the two strains 
+should be reported. 
+Line 299 – 300 – please rephrase to clearly indicate that Sin3 is a component of the HDAC complex. 
+Figure 5f/h – these do not convincingly show increased acetylation. 
+The data in figure 6 are largely descriptive and do not support the conclusion that Eaf3 compacts 
+chromatin compaction. These changes could be indirect results of transcription or changes in 
+acetylation. The conclusion should be restated. 
+ 
+ 
+ 
+Reviewer #2: 
+Remarks to the Author: 
+The authors have sufficiently revised the manuscript. 
+ 
+ 
+ 
+Reviewer #4: 
+Remarks to the Author: 
+The authors have addressed most of the points I raised. A version with tracked changes would have 
+been helpful. 
+Reference 19 is incorrect. 
+Suppl Figure 12, what does the red coloring of species names mean? 
+ 
+ 
+ 
+Reviewer #5: 
+Remarks to the Author: 
+This draft is much improved from the initial draft in its clarity, specificity, and presentation of data. 
+The inclusion of random regions as a comparison for ChIP heatplots helps support claims about 
+differences in occupancy of proteins and histone modifications discussed. The addition of p-values 
+for Venn diagram overlaps, asterisks denoting significant comparisons in the RNAseq violin plots, 
+and edited labels make the figures easier to understand. However, the greatest remaining 
+weakness is the interpretation of the MNase data. Firstly, the authors focus on a large number of 
+changes in nucleosome position or occupancy in ∆eaf3 but do not address the expected number of 
+changes one would expect in any deletion mutant, or between wild type samples. For example, 
+Figure 6a shows that the majority of changes in nucleosome positioning and occupancy in ∆eaf3 
+are not at Eaf3-occupied regions, so it is hard to know which of the nucleosome changes in ∆eaf3 
+are due to the loss of Eaf3 and which are reflecting general variability in nucleosome positioning. 
+Furthermore, we are not convinced that a decrease in occupancy as measured by MNase-seq is a 
+measure of decreased chromatin compaction as the authors claim; adding references that show 
+this is the case would support the claim. We feel the MNase data would be more convincing if the 
+authors focused only on nucleosome changes at Eaf3-occupied genes (or genes upregulated in 
+∆eaf3) compared to a set of random genes and were able to show a specific difference in ∆eaf3 
+there. 
+ 
+Additionally, we are not convinced that decreased Eaf3 levels in ∆ash1 and ∆eed strains seen in 
+western blots means there is decreased Eaf3 occupancy at target regions as claimed, as there 
+could be less Eaf3 present but still normal levels of binding. ChIP-seq or qPCR at Eaf3-occupied 
+regions would be helpful if the authors want to make this claim. Similarly, the ChIP-seq tracks and 
+heatmaps shown are not convincing of the claims of decreased occupancy of Eaf3 and histone 
+modifications without ChIP-qPCR for quantification or sequencing input or a spike-in control for 
+normalization. Finally, while the manuscript is much clearer following the professional 
+proofreading, there are still some grammatically incorrect sentences and typos remaining, which 
+we have tried to point out in the line-by-line comments below, and a further round of proofreading 
+might be beneficial before publication. 
+ 
+General comments: 
+1. We still find that the microscopy colocalization figures are unconvincing that Eaf3 is specifically 
+colocalizing with Ash1 and Eed – the fluorescence signals seem to fill the nucleus, only indicating 
+both localize to DAPI-stained chromatin. The yeast two-hybrid assays and CoIPs are sufficient to 
+show Eaf3 interactions with the other proteins discussed. 
+2. Use of letters instead of asterisks in histograms makes it difficult to understand statistically 
+significant differences. 
+3. Some supplementary figures appear to be replicates of main figures and should be removed. 
+4. For violin plots, labels are often unnecessarily wordy, i.e. instead of “with Ash1-H3K36me2-
+marked” and “without Ash1-H3K36me2-marked” in Fig. 2b, perhaps just use “Ash-1-H3K36me2-
+marked” and “not Ash1-H3K36me2-marked” or even “Ash1-H3K36me2” and “Not Ash1-
+H3K36me2”. 
+5. Figure captions and text are not clear that ChIP-seq, RNA-seq and MNase tracks are only showing 
+one biological replicate. The figure captions should indicate this, and that a second replicate was 
+performed and found to be highly consistent. 
+ 
+Line by line comments: 
+1. Line 89-90: “Mrg15 is also an integral subunit of the Ash1 complex” – in what organism? 
+2. The first paragraph of results mostly restates information already conveyed in the introduction – 
+consider shortening or removing. 
+3. Line 128: Fig. 1b doesn’t label where the CD and MRG domain are in the old annotation of 
+MGG_06716 and MGG-06717; add labels for these to the top part of diagram. 
+4. Figure 1c: Use asterisks instead of letters to convey significant differences in colony size. 
+5. Line 136-138: Fig.1e shows results of RNAseq, not PCA, so mention RNAseq analysis in text. 
+6. Line 138-141: This sentence mentions tandem arrangement twice, can it be edited to only 
+mention it once? 
+7. Line 139: Should protein or gene name be used here? 
+8. Line 152-154: Rephrase 
+9. Line 188-190: Mention ∆ash1 reduces H3K36me3 
+10. Figure 2f-g: Labeled “relative” H3K36me2 and H3K36me3 occupancy; relative to what? 
+11. Line 195-198: Don’t think you can claim a reduction in occupancy based only on ChIP-seq 
+without normalization (spike-in) or qPCR for quantification 
+12. Line 198-200: ∆ash1 appears to be reduced more than ∆eaf3, not comparably reduced 
+13. Fig. 3b, f: Labelled “relative” intensity; relative to what? 
+14. Line 208-211: Says that peaks were predominantly in intergenic regions followed by regions 
+within gene bodies, but doesn’t that essentially encompass the entire genome? Leave out second 
+part of sentence or be more specific about which gene body regions were identified the most. 
+15. Fig. 3c: We don’t understand the peak distribution % -- the percentages add up to over 100%? 
+Please be clearer about how these percentages were calculated. 
+16. Fig. 3h: change labels to “Eaf-3 occupied” and “Not Eaf-3 occupied” and make text size 
+uniform. 
+17. Line 217-221: Eaf3-occupied genes only make up 200 of the 1423 Ash1-H3K36me2-marked 
+genes, so how is Eaf3 playing a role in recruiting Ash1-H3K36me2 at the 1223 genes without Eaf3? 
+18. Line 231-233: Be more clear that this sentence is based on western blotting. Also, we don’t 
+agree with the assumption that lower abundance of Eaf3 affects occupancy on its target loci 
+without performing ChIP-seq or ChIP-qPCR to show lower Eaf3 binding. Although less Eaf3 is being 
+produced, the same amount could be binding to chromatin as in wild type. 
+19. Line 233-236: Sentence is grammatically incorrect, fix. 
+20. Fig. 3k: Hard to know if enrichment over input is significant without showing results at a gene 
+with no Eaf3 enrichment (such as a constitutively expressed housekeeping gene) as a control. Why 
+is Eaf3 binding not enriched at position II of both genes by qPCR when the ChIP-seq track in shows 
+Eaf3 occupancy at both position I and II? Normalization of ChIP-seq (by spike-in control or 
+sequencing Eaf3 input) would make these results more trustworthy. 
+21. Line 254: Grammatically incorrect, fix 
+22. Line 262-263: Supplementary Fig. 3d-e doesn’t show data relating to EAF3-FLAG and EED-GFP 
+interaction, so why is it referenced here? 
+23. Fig. 4e: Use asterisks instead of letters to show significant differences. 
+24. Line 271-272: Is reference to Supplementary Fig. 4 needed here? 
+25. Line 272-274: Figure 4f and Supplementary Fig. 8a appear to be the same; if so, remove 
+supplementary figure. 
+26. Fig. 4g: change labels to “Ash1-H3K36me2-marked” and “Not Ash1-H3K36me2-marked” 
+27. Fig. 4i: change labels to “Eaf3-occupied” and “Not Eaf3-occupied” 
+28. Line 281-273: Fig. 4h and Supplementary Fig. 8c appear to be the same; if so, remove 
+supplementary figure. 
+29. Line 288-290: As stated above, we don’t feel that lower levels of Eaf3 in ∆eed assayed by 
+western blot can be assumed to result in decreased Eaf3 occupancy at particular genomic targets 
+without ChIP-seq or ChIP-qPCR. 
+30. Line 290-292: Revise grammar 
+31. Line 300: replace “which involves in” with “which is involved in” 
+32. Line 301-303: The phrasing makes it sound like the Eaf3 CD domain only interacts with Sin3 and 
+not other proteins; reword to indicate you are referring to the CD but not MRG domain interacting 
+with Sin3. 
+33. Line 308-310: Should not claim a “significant” increase without statistical test for significance. 
+H3K27ac increase at Ash1-H3K36me2-marked regions appears to be major, but we don’t see a 
+large difference at Eaf3-occupied regions by heatmap or plot (qPCR would validate this). 
+34. Line 310-311: Fig. 5f and 5h appear to be the same as Supplementary Fig. 9a-b; if so, remove 
+supplementary figure. 
+35. Fig. 5i: Change labels to “Eaf3-occupied” and “Not Eaf3-occupied” 
+36. Fig. 5j: change labels to “Ash1-H3K36me2-marked” and “Not Ash1-H36K36me2-marked” 
+37. Supplementary Fig. 9c: Change label of H3K27ac circle to “H3K27ac hyperacetylated genes” 
+(Current label implies it includes all genes with H3K27ac, which is not the same as the description 
+in the text). 
+38. Line 314-317: Grammatically incorrect, fix. Also, doesn’t appear to be a large difference 
+between ChIP-seq tracks; need spike-in control or ChIP-qPCR to be more convincing of decreases 
+in histone modifications in ∆eaf3. 
+39. Line 326-329: Sentence is hard to understand, consider revising. 
+40. Line 352-354: Revise grammar 
+41. Fig. 6b: Fix typos – missing letters in title “nucleosome” and “backward shift” label. 
+42. Line 362-364: Although genes with decreased occupancy in ∆eaf3 have lower transcription, this 
+is still true in ∆eaf3, so it doesn’t seem like Eaf3 is playing a role in repressing transcription at these 
+genes. Also, Figure 6d (which is not well discussed in the text) shows that transcription at 
+decreased occupancy genes in ∆eaf3 goes up in both Eaf3-occupied and not Eaf3-occupied genes, 
+so it seems like the decreased occupancy and increased transcription are independent of Eaf3 
+presence. Could authors speculate on the role Eaf3 is playing? How do we know Eaf3 regions are 
+not simply more prone to decreased occupancy than the rest of the genome because they are 
+repressed, H3K27me-marked, and in compacted chromatin? 
+43. Line 371-395: This section describing the CD and MRG domain roles in pathogenicity and DNA 
+damage repair feels out of place and is an abrupt transition from MNase – consider moving to the 
+beginning when you characterize CD and MRG domains for the first time, or to the very end to 
+emphasize the importance of Eaf3 in overall M. oryzae function? 
+44. Line 379: Add “mutants” after “deletion” 
+45. Line 401: Are Fig. 7h and Supplementary Fig. 11 the same? If so, remove supplementary figure. 
+46. Fig. 7 histograms: Use asterisks instead of letters to show statistically significant differences. 
+47. Line 402-404: Mention this is based on western blotting in text. 
+48. Line 410-412: Which orthologs showed a loss of chromodomain? All displayed in figure seem to 
+have chromodomain. 
+49. Supplementary Fig. 12: What do the pink rectangles represent? 
+50. Line 421: Use “a chromodomain” instead of “the chromodomain” since not talking about a 
+specific protein’s CD. 
+51. Line 426: “has” not “have” 
+52. Line 445-447: Can’t say “significantly” lower without statistical test. H3K27me3 intensity 
+appears much lower at H3K27me-marked regions, but don’t see a large difference at Eaf-3 regions 
+(Fig. 8h) so hard to say whether slight reduction is actually occurring without ChIP-qPCR or spike-in 
+normalization. 
+53. Line 447: Are Fig. 8f-i and Supplementary Fig. 13 the same? If so, remove supplementary figure. 
+54. Line 449: Shouldn’t this say “repression” instead of “de-repression”? If transcription is higher in 
+∆eaf3, that would indicate Eaf3 is required for repression of these genes. 
+55. Figure 8j: Change labels to “H3K27me3-marked” and “Not H3K27me3-marked”. 
+56. Line 447-450: Mention that derepression of H3K27me3 genes in ∆eaf3 is not as high as in ∆eed 
+57. Line 457-459: This sentence is somewhat redundant with the previous sentence; consider 
+condensing or revising. 
+58. Line 474-476: Reference needed 
+59. Line 476: Describe what BAH-EMF1c is and in what organism. 
+60. Line 465-501: This paragraph is too long; consider breaking into two to three paragraphs 
+(Perhaps at line 473 and line 486). 
+61. Line 486-488: I don’t think data presented shows Eaf3 “recruits” Ash1; certainly they interact 
+with each other, but if Eaf3 was responsible for recruiting Ash1 wouldn’t we see no Ash1-
+H3K36me2 at Eaf3 regions in ∆eaf3, which isn’t the case (Fig. 3f)? 
+62. Line 488-490: Sentence doesn’t make sense, revise. 
+63. Line 493: add “in ∆eaf3” after “histone acetylation” 
+64. Line 495: “decreases” not “decrease” 
+65. Line 498-501: The orthologs presented don’t seem very divergent since all but one share a 
+chromodomain and MRG domain. Either discuss how they are divergent more or consider cutting 
+the first half of sentence and starting with “further studies are needed…” 
+66. Line 511-512: Rephrase sentence 
+67. Line 512-514: Be clearer whether you are discussing decreased nucleosome occupancy or 
+decreased Eaf3 occupancy. 
+68. Line 514-516: Does transcriptional silencing lead to less accessible chromatin, or is it the other 
+way around? 
+69. Line 527-528: Sentence grammatically incorrect; fix. 
+70. Line 530: Does Eaf3 facilitate activation of genes? The data presented in this paper seem to 
+focus on its role in silencing. 
+71. Line 549: “driven” not “drived” 
+72. Line 596-600, 611, 622, 656: what cocktail proteinase inhibitor was used? 
+73. Line 723: Did you confirm that all samples were equally digested by MNase? Was selection for 
+mononucleosomal chromatin performed? How did you ensure that changes in nucleosome 
+positioning and occupancy were not due to differences in digestion between strains, which in our 
+experience we have found to be highly variable even among biological replicates of the same 
+genotype? 
+74. Line 956 and 1089: Should this say “Radial” not “radical” growth? 
+75. Line 1011, 1061, 1078: “Eaf3 occupancy” not “Eaf3-occupied” 
+76. Line 1062: delete “-marked” 
+77. Line 1068-1069: Fig. 6a caption is confusing, revise 
+78. Line 1073: “statistically” instead of “statically” 
+79. Line 1134: delete “-marked” 
+80. Line 1136: delete “that” 
+81. Line 1140: delete “which" 
+Response to Referees 
+ 
+We are very grateful to the reviewers for their positive comments and constructive 
+suggestions. We have performed relevant experiments and revised the manuscript 
+accordingly. Our point-to-point responses are presented below. 
+ 
+Reviewer #1 (Remarks to the Author): 
+ 
+The clarity of the manuscript and figures has been sufficiently improved to enable 
+critical review. Overall, this is an important study of EAF3 protein-interactions and 
+phenotypes of an EAF3-deficient strain. Currently, many of the conclusions are not 
+fully supported by the data. Additional revision is needed to improve this important 
+paper. 
+Response: We truly thank your helpful and constructive suggestions, which certainly 
+improve our manuscript. 
+ 
+1. As indicated in the first found of review, the conclusion that EAF3 plays a role 
+analogous to PRC1 is not supported by the data and should be removed from the 
+abstract and manuscript. 
+Response: We agree with your comments and have revised the abstract and manuscript 
+accordingly to remove the statement regarding the role of EAF3 analogous to PRC1. 
+ 
+2. The lack of input samples for ChIP-seq experiments is problematic, especially for 
+those samples used to call peaks of EAF-3 enrichment. Some genomic regions, such as 
+Nucleosome Free Regions, are known to produce artifactual enrichment (Jain et al. 
+2015; Nucleic Acids Research). The EAF3-enriched regions shown in 2j and other 
+browser shots are large multi-kilobase domains, but ~70% of reported peaks are less 
+than 500bp in size. The fact that H3K36me2 enrichment appears only modestly 
+impacted in the Δeaf3 mutant may indicate a non-essential role for EAF3 in regulating 
+Ash1 activity, but this weak effect might be an artifact of erroneous peak calling. 
+Furthermore, all peaks for H3K27me3 shown in Fig 8f are 500bp or larger. Were the 
+same peak calling procedures applied to both samples? 
+Response: We agree with your comments. (1) Actually, we have performed the Eaf3-
+GFP ChIP-seq assays with input samples. We call peaks of EAF3 enrichment with 
+comparing input sample, which the samples with the quenching data were included and 
+uploaded into the database in the first submission. In the second submission, random 
+regions were shown according with the suggestion from one reviewer. The inclusion of 
+random regions as a comparison for heatplots helps supported claims about differences 
+in occupancy of proteins discussed. (2) As you mentioned, enriched peaks in this study 
+were called by two methods HOMER (v.4.9.1) and MACS2 (version 2.2.6), which 
+broad marks such as H3K27me3 and H3K36me2/3 use HOMER and sharp marks such 
+as Eaf3 or H3K27ac use MACS2. The detail descriptions and methods can be found in 
+the section of Methods  
+ 
+3. Figure S4 – what is shown here? Are these genomic bins? Correlation analysis for 
+ChIP-seq experiments should be performed for called peaks, not for the entire genome. 
+Response: As suggested, we performed the correlation analysis with called peaks 
+between two biological repeats, rather than for the entire genome. 
+ 
+4. Biochemical data from yeast show Eaf3 binding do H4K20me3 with a much higher 
+affinity than that reported here for H3K27me3? Furthermore, genetic data from 
+Zymoseptoria have linked H4K20me3 to Ash1/PRC2 activity. Reference 19 has been 
+added in response to a critique the prior round of review, but the author is incorrect. 
+Additional discussion of how H4K20me3 might fit into this picture is needed. It would 
+be nice to see a pulldown with H4K20 peptides, but that may be beyond the scope of 
+this paper. 
+Response: We agree with your suggestion. (1) We clarified the relationship between 
+Eaf3 binding to H4K20me3 and its coordination with Ash1-H3K36me and H3K27me3  
+to induce facultative heterochromatin formation and maintain transcriptional silencing. 
+(2) We correct the author of reference 19. (3) We add H4K20me3 in our final working-
+model and discussion section, which state the potential role in the facultative 
+heterochromatin formation and transcriptional silencing. (4) As we have not H4K20 
+peptides currently in stock, we consider performing this experiment in our further 
+investigation. 
+ 
+5. Although some changes in nucleosome positions are observed in ∆eaf3, this does not 
+demonstrate that EAF3 controls chromatin compaction. All of these changes could be 
+indirect results of transcription. Statements regarding the role of the EAF3 in 
+compaction should be rephrased. 
+Response: We agree with your comments and have carefully revised the statements 
+regarding the role of EAF3 in chromatin compaction to ensure clarity and accuracy. 
+ 
+6. In both Neurospora and Zymoseptoria, loss of ASH1 activity leads to regional loss 
+of H3K27me3. Better characterization of H3K27me3 losses in the ∆eaf-3 mutant is 
+needed. 
+Response: We agree with your suggestion. We add the descriptions in line 398-401: 
+“Deletion of EAF3 accumulated less H3K27me3 level and led to a loss of H3K27me3 
+in 529 genes. The resulting H3K27me3-marked regions occupied 7.36 % of the genome 
+in the Δeaf3 strain, compared with 10.08 % in the WT strain” of the revised manuscript. 
+ 
+Line 29-30 – rephrase for clarity 
+Response: We rephrase the sentence. 
+ 
+Line 31 – domains should be domain 
+Response: Correct as suggested. 
+ 
+Major conclusion – Eaf3 plays a Pc-like role is mis-leading. 
+Response: We modify related sentences and conclusions as suggested. 
+ 
+Line 56 – H3K27me3 and H3K9me3 
+Response: Correct as suggested. 
+ 
+Line 59 – Polycomb proteins should be “Polycomb Group Proteins” 
+Response: Correct as suggested. 
+ 
+Line 63 – Fungal PRC2 has been shown to recognize H3K27me3 directly via the 
+H3K27me3-binding domain of EED, similar to mammals. This recognition does not 
+require PRC1. This sentence should be rephrased to clarify. 
+Response: We agree your comment and rephrase the sentence. 
+ 
+Line 68 – This statement is inaccurate. There are multiple H3K36 methyltransferases 
+in higher eukaryotes. E.g. NSD1 family, ASH1-family, and SET2 homologs. 
+Response: We agree with your comment and rephrase the sentence. 
+ 
+Line 180 – This is the first description of “Ash1-H3K36me2 genes”, but it is not clear 
+what this means or how this list of genes was generated. 
+Response: We add descriptions in the revised manuscript. We have added clarification 
+regarding the generation of the "Ash1-H3K36me2 genes" in 177-181 of the revised 
+manuscript. The detailed methods are described in our published paper (Xu et al., 2024, 
+Two H3K36 methyltransferases differentially associate with transcriptional activity and 
+enrichment of facultative heterochromatin in rice blast fungus. aBIOTECH, 5: 1-16), of 
+which the detail information of generating Ash1 and Set2-catalyzed H3K36me2/3 
+genes was included. We also deposit the gene lists in Source Data files. 
+ 
+Line 196 – what does “substantial reduction in occupancy of Ash1-H3K36me3 marked 
+regions” mean? What does occupancy refer to here? 
+Response: The phrase "substantial reduction in occupancy of Ash1-H3K36me2 
+marked regions" refers to a significant decrease in the intensity of H3K36me2 marks 
+within genomic regions that are marked by Ash1-established H3K36me2. In this 
+context, "occupancy" specifically refers to the level of H3K36me2 ChIP-seq signal 
+detected within these regions. This reduction in occupancy suggests a decrease in the 
+deposition or maintenance of H3K36me2 marks in the absence of EAF3, as illustrated 
+by the H3K36me2 intensity data presented in Fig. 2f. 
+ 
+Figure 2e – Is this supposed to show peaks of H3K36me2 enrichment? It looks like 
+background signal. 
+Response: Figure 2e is intended to illustrate the peaks of H3K36me2 enrichment, but 
+we understand that the presentation may not clearly convey this information. To address 
+this issue, we revise the figure to better highlight the regions of interest enlarged 
+snapshot and improve the clarity of the H3K36me2 enrichment signals. This will ensure 
+that the data are accurately represented and easily interpretable by readers. 
+ 
+Line 219 – “Ash1-H3K36me2 occupancy” – what is this referring to? Is it Ash1-
+dependent K36me2 or regions occupied by both Ash1 and K36me2? Please clarify. 
+Response: As mentioned above, H3K36me2-marked regions were divided into Ash1-
+catalyzed and Set2-catalyzed. Ash1-H3K36me2 were denoted of those with significant 
+reduction of H3K36me2 occupancy in Δash1 strain, when compared with WT. In M. 
+oryzae, 1510 Ash1-H3K36me2 peaks, corresponding 1423 Ash1-H3K36me2-marked 
+genes, were identified. Thus, “Ash1-H3K36me2 occupancy” refer to “ChIPseq signal 
+of regions marked with Ash1-H3K36me2”. We clarify this point in line 177-181 of the 
+revised manuscript. 
+ 
+Line 245 – “and directly recruits its targets” – what does this mean? It is unclear and 
+should be rephrased. 
+Response: We rephrase this sentence as suggested. 
+ 
+Figure 4k/8f/h – It appears that loss of EAF3 has a subtle impact on the overall levels 
+of H3K27me3. How much of an impact does eaf3 have on the genome-wide distribution 
+of H3K27me3? The authors should call H3K27me3 peaks in WT and call peaks in ∆eaf-
+3. For each strain, the % of the genome enriched for H3K27me3 should be reported. 
+Then the % overlap of peaks in the two strains should be reported. 
+Response: We agree with your suggestion. We add the description in line 399-401: 
+“The resulting H3K27me3-marked regions occupied 7.36% of the genome in the Δeaf3 
+strain, compared with 10.08% in the WT strain” in the revised manuscript. 
+ 
+Line 299 – 300 – please rephrase to clearly indicate that Sin3 is a component of the 
+HDAC complex. 
+Response: We rephrase the sentence as suggested. 
+ 
+Figure 5f/h – these do not convincingly show increased acetylation. 
+Response: We acknowledge your observation regarding the acetylation levels shown. 
+The differences we reported are indeed present as below, but the clarity of the figures 
+was compromised during the PDF conversion process in the submission system, which 
+affected the brightness and resolution, leading to a distorted presentation. We have 
+adjusted the image settings and reprocessed the figures to better represent the 
+acetylation changes accurately in the revised submission. We appreciate your 
+understanding on this issue. 
+ 
+ 
+ 
+The data in figure 6 are largely descriptive and do not support the conclusion that Eaf3 
+compacts chromatin compaction. These changes could be indirect results of 
+transcription or changes in acetylation. The conclusion should be restated. 
+Response: Thank you for your critical evaluation of the data presented in Figure 6. We 
+appreciate your perspective that the observed effects on chromatin could be secondary 
+to transcriptional changes in acetylation rather than direct consequences of Eaf3 
+function. In light of your comments, we have carefully revised the conclusions drawn 
+in the manuscript to state that while Eaf3 influences chromatin architecture, the specific 
+role of Eaf3 in chromatin compaction requires further investigation to distinguish direct 
+effects from those mediated by transcriptional changes or acetylation levels. This 
+updated interpretation better reflects the complexity of the underlying biological 
+processes and is now clearly articulated in the revised manuscript. We are grateful for 
+your guidance which has helped improve the accuracy and rigor of our findings. 
+ 
+Reviewer #2 (Remarks to the Author): 
+ 
+The authors have sufficiently revised the manuscript. 
+Response: We truly thank your helpful suggestions, which certainly improved our 
+manuscript. 
+ 
+Reviewer #4 (Remarks to the Author): 
+ 
+The authors have addressed most of the points I raised. A version with tracked changes 
+would have been helpful. 
+Response: We truly thank your helpful suggestions, which certainly improved our 
+manuscript. 
+ 
+Reference 19 is incorrect. 
+Response: We correct the authors of reference 19. 
+ 
+Suppl Figure 12, what does the red coloring of species names mean? 
+Response: The pink we marked was used to remind us to compare the results with first 
+version of the manuscript, which we forget to remove when submit the manuscript. We 
+correct the figure in the revised manuscript. 
+ 
+Reviewer #5 (Remarks to the Author): 
+ 
+This draft is much improved from the initial draft in its clarity, specificity, and 
+presentation of data. The inclusion of random regions as a comparison for ChIP 
+heatplots helps support claims about differences in occupancy of proteins and histone 
+modifications discussed. The addition of p-values for Venn diagram overlaps, asterisks 
+denoting significant comparisons in the RNAseq violin plots, and edited labels make 
+the figures easier to understand. However, the greatest remaining weakness is the 
+interpretation of the MNase data. Firstly, the authors focus on a large number of changes 
+in nucleosome position or occupancy in ∆eaf3 but do not address the expected number 
+of changes one would expect in any deletion mutant, or between wild type samples. For 
+example, Figure 6a shows that the majority of changes in nucleosome positioning and 
+occupancy in ∆eaf3 are not at Eaf3-occupied regions, so it is hard to know which of the 
+nucleosome changes in ∆eaf3 are due to the loss of Eaf3 and which are reflecting 
+general variability in nucleosome positioning. Furthermore, we are not convinced that 
+a decrease in occupancy as measured by MNase-seq is a measure of decreased 
+chromatin compaction as the authors claim; adding references that show this is the case 
+would support the claim. We feel the MNase data would be more convincing if the 
+authors focused only on nucleosome changes at Eaf3-occupied genes (or genes 
+upregulated in ∆eaf3) compared to a set of random genes and were able to show a 
+specific difference in ∆eaf3 there. 
+Response: We truly thank your helpful suggestions, which certainly improved the 
+manuscript. We acknowledge the concerns raised regarding the interpretation of the 
+MNase data. To address this: (1) We rephrase the conclusion that Eaf3 associated with 
+chromatin compaction, which also suggested by another reviewer. We now state that 
+Eaf3-associated regions show increased nucleosome occupancy rather than asserting 
+broad impacts on chromatin compaction. This refinement better aligns with the data 
+presented and addresses the ambiguity highlighted in your comments. (2) We re-
+organized the presented data as suggested and apply the ratio of Observed/ Expected 
+as a quantitative measure to specifically assess the impact of EAF3 on nucleosome 
+positioning and occupancy. This approach helps differentiate changes directly 
+attributable to Eaf3 loss from those that might reflect general variability. These changes 
+are reflected in the revised manuscript, ensuring a more accurate representation of the 
+effects of Eaf3 on chromatin. We appreciate your suggestions and believe that these 
+revisions provide a clearer and more rigorous analysis of our data. 
+ 
+Additionally, we are not convinced that decreased Eaf3 levels in ∆ash1 and ∆eed strains 
+seen in western blots means there is decreased Eaf3 occupancy at target regions as 
+claimed, as there could be less Eaf3 present but still normal levels of binding. ChIP-seq 
+or qPCR at Eaf3-occupied regions would be helpful if the authors want to make this 
+claim.  
+Response: We agree with your comments. As suggested, we perform ChIP-seq assays 
+to map genome-wide occupancy of Eaf3 in EAF3-GFP/Δash1 and EAF3-GFP/Δeed, 
+As shown in the belowed figures, either loss of ASH1 or EED significantly reduced the 
+Eaf3 intensity in those Eaf3-occupied regions. We add these results in the revised 
+manuscript.  
+                                 
+                 
+ 
+Similarly, the ChIP-seq tracks and heatmaps shown are not convincing of the claims of 
+decreased occupancy of Eaf3 and histone modifications without ChIP-qPCR for 
+quantification or sequencing input or a spike-in control for normalization.  
+Response: We agree with your comments. As you suggested, we have conducted 
+individual ChIP-qPCR assays to quantify these changes more accurately. The results 
+from these assays confirm the decreased occupancy of Eaf3 and associated histone 
+modifications, strengthening the claims made in our study. We have incorporated these 
+quantitative data into the revised manuscript, specifically in Figure 3 k-m, 4k-m, and 
+5l-n. These enhancements in data presentation and verification address your concerns 
+and improve the robustness of our conclusions. 
+ 
+Finally, while the manuscript is much clearer following the professional proofreading, 
+there are still some grammatically incorrect sentences and typos remaining, which we 
+have tried to point out in the line-by-line comments below, and a further round of 
+proofreading might be beneficial before publication. 
+Response: We sincerely appreciate your valuable comments and suggestions, which 
+largely improved our manuscript. In response to your suggestions, we have carefully 
+addressed each line-by-line comment you provided. Additionally, we have arranged for 
+another round of professional proofreading to ensure that all remaining grammatical 
+errors and typos are corrected.  
+ 
+General comments: 
+1. We still find that the microscopy colocalization figures are unconvincing that Eaf3 is 
+specifically colocalizing with Ash1 and Eed – the fluorescence signals seem to fill the 
+nucleus, only indicating both localize to DAPI-stained chromatin. The yeast two-hybrid 
+assays and CoIPs are sufficient to show Eaf3 interactions with the other proteins 
+discussed. 
+Response: We agree with your comment. As yeast two-hybrid assays and Co-IPs are 
+sufficient to show Eaf3 interactions, we have decided to remove the microscopy 
+colocalization figures from the manuscript. 
+ 
+2. Use of letters instead of asterisks in histograms makes it difficult to understand 
+statistically significant differences. 
+Response: We modify the histograms as suggested. 
+ 
+3. Some supplementary figures appear to be replicates of main figures and should be 
+removed. 
+Response: We remove those replicates as suggested. 
+ 
+4. For violin plots, labels are often unnecessarily wordy, i.e. instead of “with Ash1-
+H3K36me2-marked” and “without Ash1-H3K36me2-marked” in Fig. 2b, perhaps just 
+use “Ash-1-H3K36me2-marked” and “not Ash1-H3K36me2-marked” or even “Ash1-
+H3K36me2” and “Not Ash1-H3K36me2”. 
+Response: Correct as suggested. 
+ 
+5. Figure captions and text are not clear that ChIP-seq, RNA-seq and MNase tracks are 
+only showing one biological replicate. The figure captions should indicate this, and that 
+a second replicate was performed and found to be highly consistent. 
+Response: We agree with your comments and add statements in each applicable figure. 
+We have now added statements in the captions of the relevant figures to indicate that 
+the ChIP-seq, RNA-seq, and MNase-seq tracks shown represent only one biological 
+replicate. Additionally, we clarify that a second replicate was performed and found to 
+be highly consistent with the results presented. This ensures transparency and reinforces 
+the reliability of our findings. 
+ 
+1. Line 89-90: “Mrg15 is also an integral subunit of the Ash1 complex” – in what 
+organism? 
+Response: In Drosophila. We add the description. 
+ 
+2. The first paragraph of results mostly restates information already conveyed in the 
+introduction – consider shortening or removing. 
+Response: We shorten this paragraph as suggested. 
+ 
+3. Line 128: Fig. 1b doesn’t label where the CD and MRG domain are in the old 
+annotation of MGG_06716 and MGG-06717; add labels for these to the top part of 
+diagram. 
+Response: We add labels for the CD and MRG domains to the top part of diagram as 
+suggested. 
+ 
+4. Figure 1c: Use asterisks instead of letters to convey significant differences in colony 
+size. 
+Response: Modify as suggested. 
+ 
+5. Line 136-138: Fig.1e shows results of RNAseq, not PCA, so mention RNAseq 
+analysis in text. 
+Response: We have corrected the text to accurately reflect that the results shown are 
+from RNAseq analysis, and we have removed any incorrect references to PCA analysis. 
+ 
+6. Line 138-141: This sentence mentions tandem arrangement twice, can it be edited to 
+only mention it once? 
+Response: Correct as suggested. 
+ 
+7. Line 139: Should protein or gene name be used here? 
+Response: Yes, we correct it with gene names “MGG_06716 and MGG_06717”. 
+ 
+8. Line 152-154: Rephrase 
+Response: We have revised the sentence to enhance clarity and readability. 
+ 
+9. Line 188-190: Mention ∆ash1 reduces H3K36me3 
+Response: We add the description “whereas significant reduction of H3K36me2 and 
+H3K36me3 was observed in Δash1” in line 192, ensuring that the manuscript 
+accurately reflects these findings. 
+ 
+10. Figure 2f-g: Labeled “relative H3K36me2/3 intensity” occupancy; relative to what? 
+Response: We are sorry to make confusion. We change the description as 
+“H3K36me2/3 ChIP-seq signals” in the figure legend, which ensures that the 
+information is precise and easily understood. 
+ 
+11. Line 195-198: Don’t think you can claim a reduction in occupancy based only on 
+ChIP-seq without normalization (spike-in) or qPCR for quantification 
+Response: Thank you for your critical observation regarding the need for proper 
+normalization in our ChIP-seq data analysis. We performed individual ChIP-seq assay 
+to further support the conclusion. 
+ 
+12. Line 198-200: ∆ash1 appears to be reduced more than ∆eaf3, not comparably 
+reduced 
+Response: We change the description “exhibited a similar reduction with that in 
+Δash1”. 
+ 
+13. Fig. 3b, f: Labelled “relative” intensity; relative to what? 
+Response: We change the description as “ChIP-seq signal” in the figure legend. 
+ 
+14. Line 208-211: Says that peaks were predominantly in intergenic regions followed 
+by regions within gene bodies, but doesn’t that essentially encompass the entire genome? 
+Leave out second part of sentence or be more specific about which gene body regions 
+were identified the most. 
+Response: We rephrase this sentence as “which were mostly located at intergenic, 
+promoter, exon, TTS, and intron regions” for clarity. 
+ 
+15. Fig. 3c: We don’t understand the peak distribution % -- the percentages add up to 
+over 100%? Please be clearer about how these percentages were calculated. 
+Response: We are sorry to make a mistake in this analysis. This analysis was performed 
+by BedTools to systematically isolate a set of peaks across the genome, ensuring both 
+equal numbers and consistent lengths. Moreover, we utilize the HOMER software suite 
+to meticulously annotate each peak, thereby revealing intricate details about their 
+genomic distribution profiles. Finally, we conduct the calculation of percentages for 
+each observed characteristic within the genomic landscape. We carefully re-analyzed, 
+and the results were listed as below. 
+ 
+ 
+16. Fig. 3h: change labels to “Eaf-3 occupied” and “Not Eaf-3 occupied” and make text 
+size uniform. 
+Response: Modify as suggested. 
+ 
+17. Line 217-221: Eaf3-occupied genes only make up 200 of the 1423 Ash1-
+H3K36me2-marked genes, so how is Eaf3 playing a role in recruiting Ash1-H3K36me2 
+at the 1223 genes without Eaf3? 
+Response: Thank you for your guidance on this matter. It's an important point to 
+consider that Eaf3 occupies only a subset of H3K36me2 and H3K27me3 regions, 
+suggesting the involvement of other proteins or recruitment mechanisms in the process. 
+We'll address this aspect in the discussion section and emphasize the potential 
+contribution of additional chromatin-binding proteins or methyltransferases with 
+PWWP motifs in recognizing H3K36me2. 
+ 
+18. Line 231-233: Be more clear that this sentence is based on western blotting. Also, 
+we don’t agree with the assumption that lower abundance of Eaf3 affects occupancy on 
+its target loci without performing ChIP-seq or ChIP-qPCR to show lower Eaf3 binding. 
+Although less Eaf3 is being produced, the same amount could be binding to chromatin 
+as in wild type. 
+Response: We agree with your comment. As suggested, we perform ChIP-seq assays 
+to map genome-wide occupancy of Eaf3 in EAF3-GFP/Δash1 and EAF3-GFP/Δeed, 
+As mentioned above, loss of ASH1 significantly attenuated the Eaf3 intensity in those 
+Eaf3-occupied regions. We add these results as Supplementary Figure for further clarity 
+and validation. 
+ 
+19. Line 233-236: Sentence is grammatically incorrect, fix. 
+Response: We rephrased the sentence. 
+ 
+20. Fig. 3k: Hard to know if enrichment over input is significant without showing 
+results at a gene with no Eaf3 enrichment (such as a constitutively expressed 
+housekeeping gene) as a control. Why is Eaf3 binding not enriched at position II of both 
+genes by qPCR when the ChIP-seq track in shows Eaf3 occupancy at both position I 
+and II? Normalization of ChIP-seq (by spike-in control or sequencing Eaf3 input) 
+would make these results more trustworthy. 
+Response: We agree with your comments and thank for your nice suggestions. (1) 
+Actually, we have performed ChIP-qPCR assays, which quantify Eaf3 enrichment by 
+normalized to housekeeping gene Tub5. The relative enrichments were calculated with 
+2-ΔΔCT methods and that in WT was set as 1. The detailed value in ChIP-qPCR assays 
+was deposit in Source Data. (2) According to ChIP-seq, region I was selected as thehe 
+binding region and II was no-binding region, and Tub5 is used as the internal reference 
+gene to better explain the enrichment. Spike-in control will aplly in our further 
+experiments, according your constructive suggestions. 
+ 
+21. Line 254: Grammatically incorrect, fix 
+Response: We rephrased the sentence. 
+ 
+22. Line 262-263: Supplementary Fig. 3d-e doesn’t show data relating to EAF3-FLAG 
+and EED-GFP interaction, so why is it referenced here? 
+Response: In Supplementary Fig. 3d-e, we characterize the EAF3-FLAG strain to the 
+functionality of the EAF3-FLAG strain used in the Co-IP assay. 
+ 
+23. Fig. 4e: Use asterisks instead of letters to show significant differences. 
+Response: Modified as suggested. 
+ 
+24. Line 271-272: Is reference to Supplementary Fig. 4 needed here? 
+Response: We cite this figure to show the repeatability between two biological repeats 
+in ChIP-seq assays. 
+ 
+25. Line 272-274: Figure 4f and Supplementary Fig. 8a appear to be the same; if so, 
+remove supplementary figure.  
+Response: Yes, we removed this figure. 
+ 
+26. Fig. 4g: change labels to “Ash1-H3K36me2-marked” and “Not Ash1-H3K36me2-
+marked” 
+Response: Modified as suggested. 
+ 
+27. Fig. 4i: change labels to “Eaf3-occupied” and “Not Eaf3-occupied” 
+Response: Modified as suggested. 
+ 
+28. Line 281-273: Fig. 4h and Supplementary Fig. 8c appear to be the same; if so, 
+remove supplementary figure. 
+Response: Yes, we removed this figure. 
+ 
+29. Line 288-290: As stated above, we don’t feel that lower levels of Eaf3 in ∆eed 
+assayed by western blot can be assumed to result in decreased Eaf3 occupancy at 
+particular genomic targets without ChIP-seq or ChIP-qPCR. 
+Response: As mentioned above, we perform ChIP-seq assays to further convince the 
+conclusion. 
+ 
+30. Line 290-292: Revise grammar 
+Response: We rephrased the sentence. 
+ 
+31. Line 300: replace “which involves in” with “which is involved in” 
+Response: Corrected as suggested. 
+ 
+32. Line 301-303: The phrasing makes it sound like the Eaf3 CD domain only interacts 
+with Sin3 and not other proteins; reword to indicate you are referring to the CD but not 
+MRG domain interacting with Sin3. 
+Response: We corrected this sentence as “The CD but not MRG domain of Eaf3 was 
+found to interact with Sin3”. 
+ 
+33. Line 308-310: Should not claim a “significant” increase without statistical test for 
+significance. H3K27ac increase at Ash1-H3K36me2-marked regions appears to be 
+major, but we don’t see a large difference at Eaf3-occupied regions by heatmap or plot 
+(qPCR would validate this). 
+Response: We agree with your comment. We've removed the term "significant" and 
+validated the results through individual ChIP-qPCR assays. 
+ 
+34. Line 310-311: Fig. 5f and 5h appear to be the same as Supplementary Fig. 9a-b; if 
+so, remove supplementary figure. 
+Response: Yes, we removed this figure. 
+ 
+35. Fig. 5i: Change labels to “Eaf3-occupied” and “Not Eaf3-occupied” 
+Response: Modified as suggested. 
+ 
+36. Fig. 5j: change labels to “Ash1-H3K36me2-marked” and “Not Ash1-H36K36me2-
+marked” 
+Response: Modified as suggested. 
+ 
+37. Supplementary Fig. 9c: Change label of H3K27ac circle to “H3K27ac 
+hyperacetylated genes” (Current label implies it includes all genes with H3K27ac, 
+which is not the same as the description in the text). 
+Response: Modified as suggested. 
+ 
+38. Line 314-317: Grammatically incorrect, fix. Also, doesn’t appear to be a large 
+difference between ChIP-seq tracks; need spike-in control or ChIP-qPCR to be more 
+convincing of decreases in histone modifications in ∆eaf3. 
+Response: We rephrased the sentence and performed individual ChIP-qPCR assay to 
+further support the conclusion. The ChIP-qPCR results were added in the revised figure. 
+ 
+39. Line 326-329: Sentence is hard to understand, consider revising. 
+Response: We rephrased the sentence. 
+ 
+40. Line 352-354: Revise grammar 
+Response: We rephrased the sentence. 
+ 
+41. Fig. 6b: Fix typos – missing letters in title “nucleosome” and “backward shift” label. 
+Response: Corrected as suggested. 
+ 
+42. Line 362-364: Although genes with decreased occupancy in ∆eaf3 have lower 
+transcription, this is still true in ∆eaf3, so it doesn’t seem like Eaf3 is playing a role in 
+repressing transcription at these genes. Also, Figure 6d (which is not well discussed in 
+the text) shows that transcription at decreased occupancy genes in ∆eaf3 goes up in 
+both Eaf3-occupied and not Eaf3-occupied genes, so it seems like the decreased 
+occupancy and increased transcription are independent of Eaf3 presence. Could authors 
+speculate on the role Eaf3 is playing? How do we know Eaf3 regions are not simply 
+more prone to decreased occupancy than the rest of the genome because they are 
+repressed, H3K27me-marked, and in compacted chromatin? 
+Response: We agree with your comment. In our study, decreased occupancy occurred 
+in ∆eaf3 would be direct or indirect, which both associated with increased transcription. 
+We further divided these genes with decreased occupancy into Eaf3-occupied and no 
+Eaf3-occupied, and found that the expression with Eaf3-occupied was lower than those 
+no-occupied in WT. However, this lower expression can be partially compromised, 
+which imply the critical role of Eaf3 in decreased occupancy and transcriptional 
+expression.  
+ 
+Thank you for your insightful comment. We acknowledge the complexity of the 
+relationship between Eaf3 occupancy, transcriptional repression, and gene expression 
+changes observed in the Δeaf3 strain. In our study, decreased occupancy occurred in 
+∆eaf3 would be direct or indirect, which both associated with increased transcription. 
+We further divided these genes with decreased occupancy into Eaf3-occupied and no 
+Eaf3-occupied, and found that the expression with Eaf3-occupied was lower than those 
+no-occupied in WT. However, this lower expression can be partially compromised, 
+which imply the critical role of Eaf3 in decreased occupancy and transcriptional 
+expression. Indeed, the observation that transcription at genes with decreased 
+occupancy in Δeaf3 increases in both Eaf3-occupied and non-Eaf3-occupied genes 
+suggests that factors beyond Eaf3 presence may be influencing transcriptional changes. 
+ 
+We appreciate your suggestion to speculate on the role Eaf3 may be playing in this 
+context. Based on our findings, we propose that Eaf3 may be involved in maintaining 
+transcriptional repression at its occupied regions, possibly through mechanisms that 
+regulate chromatin compaction or nucleosome positioning. However, further 
+investigation is needed to elucidate the precise molecular mechanisms underlying these 
+observations. 
+ 
+Regarding your question about whether Eaf3 regions are more prone to decreased 
+occupancy due to their repressed, H3K27me-marked, and compacted chromatin status, 
+we acknowledge that this is a possibility. Our data suggest that Eaf3 occupancy may 
+indeed be influenced by the chromatin landscape, and future studies could explore the 
+interplay between Eaf3, chromatin structure, and transcriptional regulation in more 
+detail. 
+ 
+43. Line 371-395: This section describing the CD and MRG domain roles in 
+pathogenicity and DNA damage repair feels out of place and is an abrupt transition 
+from MNase – consider moving to the beginning when you characterize CD and MRG 
+domains for the first time, or to the very end to emphasize the importance of Eaf3 in 
+overall M. oryzae function? 
+Response: We appreciate your nice suggestion and move this section to the last part. 
+ 
+44. Line 379: Add “mutants” after “deletion” 
+Response: Corrected as suggested. 
+ 
+45. Line 401: Are Fig. 7h and Supplementary Fig. 11 the same? If so, remove 
+supplementary figure. 
+Response: Yes, we removed this figure. 
+ 
+46. Fig. 7 histograms: Use asterisks instead of letters to show statistically significant 
+differences. 
+Response: Modified as suggested. 
+ 
+47. Line 402-404: Mention this is based on western blotting in text. 
+Response: We add the suggested statements in the sentence. 
+ 
+48. Line 410-412: Which orthologs showed a loss of chromodomain? All displayed in 
+figure seem to have chromodomain. 
+Response: It seems there was a mistake in the description. Upon reviewing the data, 
+we found that all Eaf3 orthologs in fungi indeed have both the chromodomain and MRG 
+domain, except for the ortholog from Verticilium alfalfae, which lacks the MRG 
+domain. We corrected the sentence accordingly to accurately reflect this information in 
+the revised manuscript. 
+ 
+49. Supplementary Fig. 12: What do the pink rectangles represent? 
+Response: The pink rectangles in Supplementary Fig were inadvertently left in the 
+figure and were intended as markers for internal reference during the manuscript 
+preparation. We apologize for the oversight. In the revised version of the manuscript, 
+we ensured that these markings were removed for clarity. 
+ 
+50. Line 421: Use “a chromodomain” instead of “the chromodomain” since not talking 
+about a specific protein’s CD. 
+Response: Corrected as suggested. 
+ 
+51. Line 426: “has” not “have” 
+Response: Corrected as suggested. 
+ 
+52. Line 445-447: Can’t say “significantly” lower without statistical test. H3K27me3 
+intensity appears much lower at H3K27me-marked regions, but don’t see a large 
+difference at Eaf-3 regions (Fig. 8h) so hard to say whether slight reduction is actually 
+occurring without ChIP-qPCR or spike-in normalization. 
+Response: We agree with your comment. We have removed the term "significantly" 
+and conducted individual ChIP-qPCR assays to further validate the observed 
+differences in H3K27me3 intensity at Eaf-3 regions. 
+ 
+53. Line 447: Are Fig. 8f-i and Supplementary Fig. 13 the same? If so, remove 
+supplementary figure. 
+Response: We removed this figure as suggested. 
+ 
+54. Line 449: Shouldn’t this say “repression” instead of “de-repression”? If 
+transcription is higher in ∆eaf3, that would indicate Eaf3 is required for repression of 
+these genes. 
+Response: Corrected as suggested. 
+ 
+55. Figure 8j: Change labels to “H3K27me3-marked” and “Not H3K27me3-marked”. 
+Response: Modified as suggested. 
+ 
+56. Line 447-450: Mention that derepression of H3K27me3 genes in ∆eaf3 is not as 
+high as in ∆eed 
+Response: We modified the description as “the average transcription of H3K27me3-
+marked genes in Δeaf3 was significantly higher than those in WT, but still lower than 
+those in Δeed ”. 
+ 
+57. Line 457-459: This sentence is somewhat redundant with the previous sentence; 
+consider condensing or revising. 
+Response: Modified as suggested 
+ 
+58. Line 474-476: Reference needed 
+Response: We added the reference. 
+ 
+59. Line 476: Describe what BAH-EMF1c is and in what organism. 
+Response: We modified the description as “BAH-EMF1c in Arabidopsis”. 
+ 
+60. Line 465-501: This paragraph is too long; consider breaking into two to three 
+paragraphs (Perhaps at line 473 and line 486). 
+Response: We divided it into two paragraphs as suggested. 
+ 
+61. Line 486-488: I don’t think data presented shows Eaf3 “recruits” Ash1; certainly 
+they interact with each other, but if Eaf3 was responsible for recruiting Ash1 wouldn’t 
+we see no Ash1-H3K36me2 at Eaf3 regions in ∆eaf3, which isn’t the case (Fig. 3f)? 
+Response: We corrected “recruits” to “interacts”. 
+ 
+62. Line 488-490: Sentence doesn’t make sense, revise. 
+Response: We rephrased this reference. 
+ 
+63. Line 493: add “in ∆eaf3” after “histone acetylation” 
+Response: Corrected as suggested. 
+ 
+64. Line 495: “decreases” not “decrease” 
+Response: Corrected as suggested. 
+ 
+65. Line 498-501: The orthologs presented don’t seem very divergent since all but one 
+share a chromodomain and MRG domain. Either discuss how they are divergent more 
+or consider cutting the first half of sentence and starting with “further studies are 
+needed…” 
+Response: We deleted the first half of sentence as suggested. 
+ 
+66. Line 511-512: Rephrase sentence 
+Response: We rephrase this reference. 
+ 
+67. Line 512-514: Be clearer whether you are discussing decreased nucleosome 
+occupancy or decreased Eaf3 occupancy. 
+Response: We rephrased this reference and give a clearer statement “resulting in 
+decreased nucleosome occupancy in Eaf3-occupied genes”. 
+ 
+68. Line 514-516: Does transcriptional silencing lead to less accessible chromatin, or 
+is it the other way around? 
+Response: It's indeed more accurate to state that less accessible chromatin tends to 
+maintain stable transcriptional silencing. We adjusted the sentence accordingly for 
+clarity. 
+ 
+69. Line 527-528: Sentence grammatically incorrect; fix. 
+Response: We rephrase this reference. 
+ 
+70. Line 530: Does Eaf3 facilitate activation of genes? The data presented in this paper 
+seem to focus on its role in silencing. 
+Response: We corrected this sentence.  
+ 
+71. Line 549: “driven” not “drived” 
+Response: Corrected as suggested. 
+ 
+72. Line 596-600, 611, 622, 656: what cocktail proteinase inhibitor was used? 
+Response: An EDTA-free protease inhibitor from MedChemExpress (Catalog number 
+HY-K0010) was used in our study. We add detailed message in the revised manuscript. 
+ 
+73. Line 723: Did you confirm that all samples were equally digested by MNase? Was 
+selection for mononucleosomal chromatin performed? How did you ensure that 
+changes in nucleosome positioning and occupancy were not due to differences in 
+digestion between strains, which in our experience we have found to be highly variable 
+even among biological replicates of the same genotype? 
+Response: We really understand your concern. We ensured that all samples were 
+equally digested by MNase through careful optimization of digestion conditions and 
+confirmed mononucleosomal chromatin selection. In the first submission, we present a 
+figure to show partial digestion, which only 1/30 U MNase was used and the majority 
+nucleosome is mononucleosome at 8 min (Fig. a). When we perform the MNase-seq, 
+2U MNase at 10 min were applied with same amount of sample and only mono 
+nucleosome was found as Fig. b. 
+ 
+ 
+74. Line 956 and 1089: Should this say “Radial” not “radical” growth? 
+Response: Corrected as suggested. 
+ 
+75. Line 1011, 1061, 1078: “Eaf3 occupancy” not “Eaf3-occupied” 
+Response: Corrected as suggested. 
+ 
+76. Line 1062: delete “-marked” 
+Response: Corrected as suggested. 
+ 
+77. Line 1068-1069: Fig. 6a caption is confusing, revise 
+Response: We corrected the caption. 
+ 
+78. Line 1073: “statistically” instead of “statically” 
+Response: Corrected as suggested. 
+ 
+79. Line 1134: delete “-marked” 
+Response: Corrected as suggested. 
+ 
+80. Line 1136: delete “that” 
+Response: Corrected as suggested. 
+ 
+81. Line 1140: delete “which 
+Response: Corrected as suggested. 
+ 
+Reviewers' Comments: 
+ 
+Reviewer #1: 
+Remarks to the Author: 
+The authors have addressed my concerns. This study provides important new information about the 
+assembly of facultative heterochromatin in the fungal kingdom. This work will appeal broadly to 
+researchers working on fungal systems and to researchers that study chromatin structure and 
+function. 
+ 
+ 
+ 
+Reviewer #4: 
+Remarks to the Author: 
+The authors have addressed all of my comments. 
+ 
+ 
+ 
+Reviewer #5: 
+Remarks to the Author: 
+The authors have tremendously improved the manuscript with their revisions, and we thank them 
+for their thorough responses to our suggestions. We have a few minor comments remaining which 
+we would recommend the authors to address, but pending minor revisions, the manuscript would 
+be suitable for publication. 
+ 
+Line 66: “H3K36me is catalyzed by histone methyltransferase Set2” – in what organism(s)? 
+ 
+Line 69: “The Trithorax group catalyzes…” – in what organism(s)? 
+ 
+Line 212-214/Fig. 3c: It seems that Eaf3 peaks are at intergenic sites more than expected 
+(compared to random), and at the other categories less than expected, and are at intergenic sites 
+more than all the other categories combined (~60% intergenic compared to ~10% for the other 
+categories). This might be more interesting to mention than simply listing all categories where 
+peaks were found? 
+ 
+Fig. 3h-i: Consider adding EAF3 to Y-axis label 
+ 
+Fig. 4i: Consider adding EAF3 to Y-axis label 
+ 
+Supplementary Fig. 8: Eaf3 abundance doesn’t look very reduced in ∆eed strain compared to WT. 
+The data in Fig. 4g-i are convincing on their own that loss of EED disrupts H3K36me2 and repression 
+at Eaf3 target regions and overall EAF3 abundance without this heatmap. 
+ 
+Line 313/Fig. 4e: H3K27ac doesn’t look very increased in ∆eaf3 compared to WT at Eaf3-regions in 
+this heatmap. In this paragraph, consider only mentioning increased acetylation at Ash1-
+H3K36me2 regions, which definitely show a difference, and which you’ve previously shown highly 
+overlap with Eaf3-regions? 
+ 
+Line 264: add Supplementary figure 3f to reference 
+ 
+Line 345-348: Mention that the number of decreased occupancy nucleosomes was much greater 
+than expected (822/98)? This is really interesting and convincing that loss of Eaf3 leads to reduced 
+occupancy more than expected by chance! 
+ 
+Fig. 6b: Missing t in “backward shift” 
+ 
+Line 401-402/Fig. 7i-j: H3K27me doesn’t look very reduced in ∆eaf3 at Eaf3 regions in heatmap; 
+consider focusing on H3K27me regions, where there is a marked H3K27me decrease in ∆eaf3? 
+ 
+Line 436-438/Fig. 8h: Eaf3 signal doesn’t look very different from WT in EAF3MRG or EAF3CD strains 
+at Eaf3 regions on this heatmap. Since the MRG domain interacts with Ash1 and the CD domain 
+interacts with Eed, would it be more instructive to plot Eaf3 signal in EAF3MRG and EAF3CD at 
+Ash1-H3K36me2 regions and H3K27me regions to see if the truncation mutants have reduced Eaf3 
+occupancy at these sites instead? 
+ 
+Supplementary Fig. 10: Pink rectangles are still displayed, which aren’t described in figure caption 
+ 
+Line 987-988: Text says CPM but referenced Fig. 2b-c says FPKM – use FPKM here instead 
+ 
+Response to Referees 
+ 
+We are very grateful to the reviewers for their positive comments and constructive 
+suggestions. We have performed relevant experiments and revised the manuscript 
+accordingly. Our point-to-point responses are presented below. 
+ 
+You will see that, while the reviewers find that your revisions improved the manuscript, 
+some important points remain to be addressed. Please revise your manuscript, 
+addressing all the remaining issues raised by the reviewers. In particular, please note 
+the questions raised by reviewer #5, such as: Line 436-438/Fig. 8h: Eaf3 signal doesn’t 
+look very different from WT in EAF3MRG or EAF3CD strains at Eaf3 regions on this 
+heatmap. Since the MRG domain interacts with Ash1 and the CD domain interacts with 
+Eed, would it be more instructive to plot Eaf3 signal in EAF3MRG and EAF3CD at 
+Ash1-H3K36me2 regions and H3K27me regions to see if the truncation mutants have 
+reduced Eaf3 occupancy at these sites instead? 
+Response: We agree with your constructive suggestion. We re-organize the illustration 
+and show the Eaf3-GFP ChIP-seq signal at Ash1-H3K36me2 and H3K27me3-marked 
+regions in the indicative strains. As shown in the figure, reduced Eaf3 occupancy was 
+found in the truncation mutants at both Ash1-H3K36me2 and H3K27me3-marked 
+regions, when compared that in the Eaf3-GFP strain. We have included this revised 
+figure and added the corresponding description in the manuscript. Thank you once 
+again for your valuable feedback. 
+ 
+REVIEWER COMMENTS 
+Reviewer #1 (Remarks to the Author): 
+The authors have addressed my concerns. This study provides important new 
+information about the assembly of facultative heterochromatin in the fungal kingdom. 
+This work will appeal broadly to researchers working on fungal systems and to 
+researchers that study chromatin structure and function. 
+Response: hank you for your constructive and helpful suggestions, which have 
+certainly improved our manuscript. We are glad to hear that you find our study valuable 
+and relevant to researchers in the field of fungal systems and chromatin structure and 
+function. 
+ 
+Reviewer #4 (Remarks to the Author): 
+The authors have addressed all of my comments. 
+Response: We truly appreciate your thoughtful comments 
+ 
+Reviewer #5 (Remarks to the Author): 
+The authors have tremendously improved the manuscript with their revisions, and we 
+thank them for their thorough responses to our suggestions. We have a few minor 
+comments remaining which we would recommend the authors to address, but pending 
+minor revisions, the manuscript would be suitable for publication. 
+Response: Thank you for your encouraging feedback and for acknowledging the 
+improvements made to our manuscript. We appreciate and will address your remaining 
+minor comments for the manuscript. 
+ 
+Line 66: “H3K36me is catalyzed by histone methyltransferase Set2” – in what 
+organism(s)? 
+Response: Thank you for pointing that out. We have clarified the description to specify 
+that H3K36me is catalyzed by histone methyltransferase Set2 in yeast. 
+ 
+Line 69: “The Trithorax group catalyzes…” – in what organism(s)? 
+Response: In yeast and higher eukaryotes. We clarified the description. 
+ 
+Line 212-214/Fig. 3c: It seems that Eaf3 peaks are at intergenic sites more than 
+expected (compared to random), and at the other categories less than expected, and are 
+at intergenic sites more than all the other categories combined (~60% intergenic 
+compared to ~10% for the other categories). This might be more interesting to mention 
+than simply listing all categories where peaks were found? 
+Response: Thank you for your insightful suggestion. We have revised the sentence to 
+“Totally, 1365 peaks (Log2FC > 1, P < 0.05), corresponding with 867 genes, were 
+identified, of which 58% peaks were located at the intergenic regions”. 
+ 
+Fig. 3h-i: Consider adding EAF3 to Y-axis label 
+Response: We add EAF3 to Y-axis label as suggested. 
+ 
+Fig. 4i: Consider adding EAF3 to Y-axis label 
+Response: We add EAF3 to Y-axis label as suggested. 
+ 
+Supplementary Fig. 8: Eaf3 abundance doesn’t look very reduced in ∆eed strain 
+compared to WT. The data in Fig. 4g-i are convincing on their own that loss of EED 
+disrupts H3K36me2 and repression at Eaf3 target regions and overall EAF3 abundance 
+without this heatmap. 
+Response: Thank you for your valuable comment. As you mentioned, the data in Fig. 
+4g-i has proved that loss of EED disrupts H3K36me2 and repression at Eaf3 target 
+regions and overall EAF3 abundance. Although the overall Eaf3 intensity from ChIP-
+seq results in the ∆eed strain have no obviously significance than that in the WT, we 
+speculated that the decreased intensity of Eaf3 occupancy might be occurred in some 
+specific loci. To acknowledge your comment, the data of Supplementary Fig. 8 was 
+removed in the revised manuscript. 
+ 
+Line 313/Fig. 4e: H3K27ac doesn’t look very increased in ∆eaf3 compared to WT at 
+Eaf3-regions in this heatmap. In this paragraph, consider only mentioning increased 
+acetylation at Ash1-H3K36me2 regions, which definitely show a difference, and which 
+you’ve previously shown highly overlap with Eaf3-regions? 
+Response: We agree with your suggestion and remove the illustration of the H3K27ac 
+intensity in the Eaf3-occupied regions. 
+ 
+Line 264: add Supplementary figure 3f to reference 
+Response: We add Supplementary figure 3f to reference. 
+ 
+Line 345-348: Mention that the number of decreased occupancy nucleosomes was 
+much greater than expected (822/98)? This is really interesting and convincing that loss 
+of Eaf3 leads to reduced occupancy more than expected by chance! 
+Response: We agree with your suggestion and rephrase the sentence as “Remarkably, 
+over 8-fold (822/98, observed/Expected) occurrence of nucleosomes was found with 
+both decreased occupancy in Δeaf3 and occupied by Eaf3”. 
+ 
+Fig. 6b: Missing t in “backward shift” 
+Response: Corrected it as suggested. 
+ 
+Line 401-402/Fig. 7i-j: H3K27me doesn’t look very reduced in ∆eaf3 at Eaf3 regions 
+in heatmap; consider focusing on H3K27me regions, where there is a marked H3K27me 
+decrease in ∆eaf3? 
+Response: We agree with your suggestion and remove the illustration of the 
+H3K27me3 intensity in the Eaf3-occupied regions. 
+ 
+Line 436-438/Fig. 8h: Eaf3 signal doesn’t look very different from WT in EAF3MRG 
+or EAF3CD strains at Eaf3 regions on this heatmap. Since the MRG domain interacts 
+with Ash1 and the CD domain interacts with Eed, would it be more instructive to plot 
+Eaf3 signal in EAF3MRG and EAF3CD at Ash1-H3K36me2 regions and H3K27me 
+regions to see if the truncation mutants have reduced Eaf3 occupancy at these sites 
+instead? 
+Response: We agree with your constructive suggestion. We re-organize the illustration 
+and show the Eaf3-GFP ChIP-seq signal at Ash1-H3K36me2 and H3K27me3-marked 
+regions in the indicative strains. As shown in the figure, reduced Eaf3 occupancy was 
+found in the truncation mutants at both Ash1-H3K36me2 and H3K27me3-marked 
+regions, when compared that in the Eaf3-GFP strain. We have applied this figure and 
+added the corresponding description in the revised manuscript. Your comment has been 
+very helpful. 
+ 
+ 
+Supplementary Fig. 10: Pink rectangles are still displayed, which aren’t described in 
+figure caption 
+Response: Thank you for pointing out this incomplete message. We denoted pink 
+rectangle as intrinsically disordered regions (IDR) and added the description in the 
+revised manuscript. 
+ 
+Line 987-988: Text says CPM but referenced Fig. 2b-c says FPKM – use FPKM here 
+instead 
+Response: We have corrected the text to use FPKM as referenced in Fig. 2b-c. 
+Reviewers' Comments: 
+ 
+Reviewer #5: 
+Remarks to the Author: 
+Overall, the revised manuscript is much clearer and stronger after the changes to the text and 
+figures and is acceptable for publication. However, there were still some remaining minor errors 
+and points of confusion the authors should consider addressing before publication. 
+ 
+Line 99-101: This should say “an H3K36 methyltransferase AND a core subunit of PRC2” – PRC2 
+does not contain an H3K36 methyltransferase 
+ 
+Supplementary Fig 3b (line 56 in supplement file): how does this measure conidiation? Appears to 
+only show difference in diameter 
+ 
+Line 177: later in sentence, stated that Ash1 and Set2 catalyze H3K36me at different regions from 
+each other, so it is inaccurate to claim they are “redundantly” responsible as they appear to 
+perform distinct roles 
+ 
+Line 180: “strain” should be “strains” 
+ 
+Line 200: Should specifically reference the part of Supplementary Fig 5 discussed here – 
+Supplementary Fig. 5a-f. Should reference Supplementary fig. 5g-o later in paper when discussing 
+H3K27me, H3K27ac, and Eaf3 ChIPseq results 
+ 
+Fig. 2e: List track heights in figure or in figure legend 
+ 
+Line 203-206: Needs reference (Fig. 2e-f) 
+ 
+Line 206-207: Reference should be Fig. 2e, Fig. 2g (Fig. 2f not discussed in this sentence) 
+ 
+Fig 5f: what is causing H3K27 hyperacetylation in ∆eaf3 at the 2873 genes that are not Eaf3 
+occupied? Should be addressed since Eaf3 occupied genes make up less than 20% of the 
+hyperacetylated genes 
+ 
+Line 340-341: confusing, rephrase 
+ 
+Line 398-399/Fig 7f: Sentence makes it sound like ∆eaf3 only has loss of H3K27me3 compared to 
+WT, but in Fig 7f it shows that ∆eaf3 also gains H3K27me3 at 310 genes relative to WT – this should 
+be mentioned in text. Also, what threshold was used to determine if a gene was H3K27me3 or not in 
+WT and ∆eaf3? Not explained in figure caption or text 
+ 
+Line 489: missing “with” before “the H3K36 methyltransferase” 
+Response to Referees 
+ 
+We are very grateful to the reviewers for their positive comments and constructive 
+suggestions. We have performed relevant experiments and revised the manuscript 
+accordingly. Our point-to-point responses are presented below. 
+ 
+Reviewer #5 (Remarks to the Author): 
+ 
+Overall, the revised manuscript is much clearer and stronger after the changes to the 
+text and figures and is acceptable for publication. However, there were still some 
+remaining minor errors and points of confusion the authors should consider addressing 
+before publication. 
+Response: Thank you for your constructive and helpful suggestions. We appreciate and 
+will address your remaining minor comments for the manuscript. 
+ 
+Line 99-101: This should say “an H3K36 methyltransferase AND a core subunit of 
+PRC2” – PRC2 does not contain an H3K36 methyltransferase 
+Response：We added “and” as suggested.  
+ 
+Supplementary Fig 3b (line 56 in supplement file): how does this measure conidiation? 
+Appears to only show difference in diameter 
+Response：We have removed “conidiation” in the revised manuscript. 
+ 
+Line 177: later in sentence, stated that Ash1 and Set2 catalyze H3K36me at different 
+regions from each other, so it is inaccurate to claim they are “redundantly” responsible 
+as they appear to perform distinct roles. 
+Response：We agreed with the reviewer and deleted ‘redundantly’. 
+ 
+Line 180: “strain” should be “strains” 
+Response: Corrected as suggested. 
+ 
+Line 200: Should specifically reference the part of Supplementary Fig 5 discussed here 
+– Supplementary Fig. 5a-f. Should reference Supplementary fig. 5g-o later in paper 
+when discussing H3K27me, H3K27ac, and Eaf3 ChIPseq results 
+Response: We agreed with the reviewer and corrected it as suggested. 
+ 
+Fig. 2e: List track heights in figure or in figure legend 
+Response: We add track heights as suggested in figure. 
+ 
+Line 203-206: Needs reference (Fig. 2e-f) 
+Response: We add reference as suggested. 
+ 
+Line 206-207: Reference should be Fig. 2e, Fig. 2g (Fig. 2f not discussed in this 
+sentence) 
+Response: We corrected it as suggested. 
+ 
+Fig 5f: what is causing H3K27 hyperacetylation in ∆eaf3 at the 2873 genes that are not 
+Eaf3 occupied? Should be addressed since Eaf3 occupied genes make up less than 20% 
+of the hyperacetylated genes 
+Response:  Due to interaction with Sin3, loss of EAF3 led to nearly two-fold increases 
+in the level of examined H3K4ac, H3K27ac, and H4K5ac and direct and indirect 
+changes of histone acetylation on the chromatin, as histone acetylation distributes on 
+chromatin more widely. However, we noticed that 70.9% (615/867) of Eaf3-occupied 
+genes were associated with hyperacetylated H3K27 in Δeaf3. We appreciate this 
+comment and add the comments in line 315-316 in the revised manuscript. 
+  
+Line 340-341: confusing, rephrase 
+Response: We have rephrased this sentence as suggested. 
+ 
+Line 398-399/Fig 7f: Sentence makes it sound like ∆eaf3 only has loss of H3K27me3 
+compared to WT, but in Fig 7f it shows that ∆eaf3 also gains H3K27me3 at 310 genes 
+relative to WT – this should be mentioned in text. Also, what threshold was used to 
+determine if a gene was H3K27me3 or not in WT and ∆eaf3? Not explained in figure 
+caption or text 
+Response: We applied HOMER with q<0.05 to call peaks to compare WT and ∆eaf3. 
+We explained the detailed methods in the section of “Methods”. 
+ 
+Line 489: missing “with” before “the H3K36 methyltransferase” 
+Response: Add it with suggested. 
+ 
+ 

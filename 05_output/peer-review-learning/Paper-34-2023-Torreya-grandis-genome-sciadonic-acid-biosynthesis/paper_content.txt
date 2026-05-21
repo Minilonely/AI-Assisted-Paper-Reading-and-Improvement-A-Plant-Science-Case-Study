@@ -1,0 +1,775 @@
+=== Page 1 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+The Torreya grandis genome illuminates the
+fi
+origin and evolution of gymnosperm-speci c
+sciadonic acid biosynthesis
+Received:28October2022 HeqiangLou 1,7,LiliSong1,7,XiaolongLi2,3,7,HailingZi4,WeijieChen1,YadiGao1,
+ShanZheng1,ZhangjunFei 5,6 ,XuepengSun 2,3 &JiashengWu 1
+Accepted:28February2023
+Torreyaplantsproducedryfruitswithassortedfunctions.Here,wereportthe
+Checkforupdates 19-Gbchromosome-levelgenomeassemblyofT.grandis.Thegenomeis
+shapedbyancientwhole-genomeduplicationsandrecurrentLTRretro-
+transposonbursts.Comparativegenomicanalysesrevealkeygenesinvolved
+inreproductiveorgandevelopment,cellwallbiosynthesisandseedstorage.
+TwogenesencodingaC Δ9-elongaseandaC Δ5-desaturaseareidentifiedto
+18 20
+beresponsibleforsciadonicacidbiosynthesisandbotharepresentindiverse
+plantlineagesexceptangiosperms.Wedemonstratethatthehistidine-rich
+boxesoftheΔ5-desaturasearecrucialforitscatalyticactivity.Methylome
+analysisrevealsthatmethylationvalleysoftheT.grandisseedgenomeharbor
+genesassociatedwithimportantseedactivities,includingcellwallandlipid
+biosynthesis.Moreover,seeddevelopmentisaccompaniedbyDNAmethyla-
+tionchangesthatpossiblyfuelenergyproduction.Thisstudyprovides
+importantgenomicresourcesandelucidatestheevolutionarymechanismof
+sciadonicacidbiosynthesisinlandplants.
+The emergence of seed plants consisting of angiosperms and gym- the Materia Medicaduring the Three KingdomsofChina and dates
+nospermsmarkedamomentouseventintheevolutionoflandplants backtothebeginningofthe3rdcenturyAD5.T.grandisistheonly
+and the change of earth environments. Angiosperms and gymnos- speciesinTaxaceaewithedibleseeds,whichhavebeenusedasfood
+permsdivergedintheLowerMississippian1,followedbyrapidradia- forthousandsofyearsinChinaduetotheiruniqueflavorandbene-
+tion of flowering plants resulting in approximately 352,000 extant ficialcomponents5,6.OilsareenrichedinseedsofT.grandiswithan
+species on Earth compared to only 1000 species of gymnosperms. average content of 45.80–53.16%7. Sciadonic acid (SCA), a non-
+Thereisavarietyofmorphological/anatomicaldiversityandmetabolic methylene-interrupted ω6 fatty acid, has been found as one of the
+versatility between angiosperms and gymnosperms, but the under- majorcomponentsinfattyacidcompositionofthekerneloil7.SCAhas
+lyinggeneticandbiochemicalmechanismsarelargelyelusive2,3. positive effects on humanhealth,and functions in reducing inflam-
+Torreya grandis, a gymnosperm species belonging to a small mation,loweringtriglycerides,preventingbloodclotsandregulating
+genus of the yew family (Taxaceae), is a useful multipurpose tree, lipidmetabolism8–10.ProductionofSCAhasbeendetectedindifferent
+providing timber,medicine,edible seeds and oil4 (Fig. 1a). The first lineagesofgymnospermsandahandfulofalgaeandferns11.However,
+crediblerecordofT.grandisasamedicinalsourceappearsinClassicof SCAisgenerallyabsentinfloweringplants,withtheexceptionofafew
+1StateKeyLaboratoryofSubtropicalSilviculture,ZhejiangA&FUniversity,Hangzhou311300Zhejiang,China.2CollaborativeInnovationCenterforEfficient
+andGreenProductionofAgricultureinMountainousAreasofZhejiangProvince,ZhejiangA&FUniversity,Hangzhou311300Zhejiang,China.3KeyLaboratory
+ofQualityandSafetyControlforSubtropicalFruitandVegetable,MinistryofAgricultureandRuralAffairs,Hangzhou311300Zhejiang,China.4Novogene
+BioinformaticsInstitute,100083Beijing,China.5BoyceThompsonInstitute,CornellUniversity,Ithaca,NY14853,USA.6U.S.DepartmentofAgriculture-
+AgriculturalResearchService,RobertW.HolleyCenterforAgricultureandHealth,Ithaca,NY14853,USA.7Theseauthorscontributedequally:HeqiangLou,
+LiliSong,XiaolongLi. e-mail:zf25@cornell.edu;xs57@zafu.edu.cn;wujs@zafu.edu.cn
+NatureCommunications|( 2023)1 4:1315 1
+;,:)(0987654321 ;,:)(0987654321
+
+=== Page 2 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+Fig.1|GenomeofT.grandis.aTreeandfruitsetofT.grandis.Thelowerpanel membersofGypsyandCopiafamiliesandthetopsixmostabundantsubfamilies
+showstheprocesseddryseedanditsediblepart(endosperm).bCircosplotofT. areshownontherightpanel.dKsdistributionoforthologuesamongT.grandis,
+grandisgenomeandgenomicfeaturesencodedbythechromosomes.Eachfeature Sequoiadendrongiganteum,GinkgobilobaandGnetummontanum.Ksofpara-
+wascalculatedbasedona10-Mbwindowacrossthechromosomes.Coloredstars loguesinT.grandiswasfittedwithGuassianmixturemodelandtheputative
+indicatethepresenceoftelomericsequenceson5’-(green)or3’-end(orange)ofthe ancientWGDisindicated.eMicro-collinearitybetweengenomesofT.grandis,G.
+chromosome.cDistributionofLTR-RTinsertiontime.Theleftpanelshowsall bilobaandG.montanum.SourcedataareprovidedasaSourceDatafile.
+lower eudicots (e.g., Ranunculaceae)12, thus leaving a puzzle on its profilinginmultipletissues.Ourdata,throughcomparativegenomic
+originandevolutioningreenplants. analyses,unravelinterestingfootprintsassociatedwithmorphological
+Genome sequences are key to addressing critical questions of diversityofmajorlandplantlineages,anddiscoverandvalidatetwo
+plantevolution.Analysesofgenomesofrepresentativegymnosperms keyenzymesthatareresponsibleforSCAbiosynthesis.Information
+haveshownuniqueaspectsofgeneandgenomeevolutionthatdis- providedbythisworkwillbeusefulforstrategicdesignonimprove-
+tinguish themselves from flowering plants13–19. However, under- ment of SCA production, and promote the utilization of Torreya
+standingthebiologicalandevolutionarymechanismsofphenotypic geneticresources.
+diversitybetweenfloweringandnon-floweringplantsisstillchallen-
+ging, partly due to the limited availability of genomic resources of Results
+gymnosperms. Genomeassemblyandannotation
+In this study, we assemble a chromosome-scale reference Wegeneratedatotalof1.93TbofIlluminaand463.7GbofPacBioHiFi
+genomeforT.grandis,accompaniedbytranscriptomeandmethylome readsforT.grandis(SupplementaryData1),representing96.5×and
+NatureCommunications|( 2023)1 4:1315 2
+
+=== Page 3 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+23.2× coverage, respectively, of the T. grandis genome that had an distributionof3859paraloguegroupswithinT.grandisindicatedthe
+estimatedsizeof~20Gbaccordingtothek-meranalysisoftheIllumina absenceofrecentWGDs.However,weobservedapeakofKsranging
+reads (Supplementary Fig. 1). The final assembly had a size of from1to2andasummitat1.4,representingapotentialancientWGD
+19,050,820,213bp, comprising 11,811 contigs with an N50 size of thatoccurredinthecommonancestorofconifersandginkgophytes,a
+2.82Mb(SupplementaryTable1).UsingHi-Creadsofapproximately lineagedivergedfromgnetophytes(Fig.1d).Wethenusedatree-based
+106.2× coverage, 18.87Gb (99.1%) of the assembled contigs were approach29, which calculates the frequency of gene duplication on
+groupedinto11chromosomes(Fig.1bandSupplementaryFig.2).All11 everybranchofaphylogenybyreconciliationofgenetreeandspecies
+chromosomeswerefoundtobeenrichedwiththe101-bprepetitive tree,tocrossvalidatetheWGDevent.Analysisof19,649genetrees
+sequenceunitthatresemblesthetandemcentromericsatelliterepeat fromeightselectedspeciesledtothediscoveryofthreeancientWGD
+known as the landmark of centromeres, while 9 chromosomes har- signals including two (zeta and omega) reported previously17,28 and
+bored telomeric sequences (5’-TTTAGGG-3’) in at least one end onethatwasconsistentwiththeKsanalysis(SupplementaryFig.5).
+(Fig. 1b). Assessment of the T. grandis genome using Merqury20 Whole-genomecomparisonshowedhighcollinearityamonggenomes
+revealed a consensus quality score of 46.9, equivalent to a base of T.grandis and two evolutionarily distant gymnosperms,Sequoia-
+accuracyof99.998%.BUSCO21evaluationindicatedthat1386outof dendrongiganteumandGinkgobiloba(SupplementaryFig.6),andalso
+1614landplantconservedorthologuesweresuccessfullycapturedby revealed traces of collinear blocks that were duplicated in both
+theT.grandisassembly,whichwascomparabletothatofothergym- T.grandisandG.bilobabutnotinGnetummontanum,agreeingwith
+nosperm genome assemblies (Supplementary Table 2). The LTR thetimingatwhichthenewlydiscoveredWGDoccurred(Fig.1e).
+assemblyindex(LAI)fortheT.grandisgenomewas10.7,whichwas
+higherthantheproposedstandardforareferencegenome22.These Genefamilyevolution
+together with the high DNA (99.48%) and RNA (up to 97.5%) read We identified 19,362orthologousgroups (gene families)in19 plant
+mappingratessuggestedthehighqualityoftheT.grandisgenome speciescomprising7gymnospermsand12representativespeciesin
+assembly. majorgreenplantlineages.Phylogenyandmoleculardatingusing219
+The T. grandis genome assembly harbored 11.4Gb (59.8%) of low-copy gene families indicated that T. grandis separated from
+repetitivesequences,ofwhichLTRretrotransposons(LTR-RTs;87.0%) T.wallichianaaround68.5mya(Fig.2a).Expansionofgenefamilies
+were predominant, followed by DNA transposons (7.1%) and long has been implicated in tight associations with morphological
+interspersednuclearelements(LINEs;3.1%)(SupplementaryData2). innovations30,31.Throughreconstructionofgenefamilyevolution,we
+The proportion of Copia LTR-RTs(11.6%)was relatively higher inT. found that bursts of gene family expansions coincided with major
+grandisthaninothergymnosperms,possiblyduetorecentspecies- transitionsofplantadaptation(Fig.2a).Massivegenefamilyexpansion
+specificburstsoccurringinmultiplesubfamiliesofLTR-RTs(Fig.1c). (n=417, P<0.05) was observed in the common ancestor of land
+MostoftheLTR-RTexpansionsingymnospermstookplacebetween plants,andsubsequentlyintheextinctancestorsleadingtoseedplants
+25-7millionyearsago(mya;SupplementaryFig.3a),overlappingwith (n=575),angiosperms(n=432)andvariouslineagesofgymnosperms
+thegeologicaltimeofMioceneepoch(23.03–5.33mya)whentheearth (n=428–818). Functions of expanded gene families were mostly
+cooleddowntowardsiceages23,suggestingapotentialenvironmental associated with plant organ development, response to biotic (e.g.,
+effectonthegenomesizeevolutionofgymnosperms. bacteria and fungi) and abiotic (e.g., water deprivation, light, tem-
+A total of 47,089 protein-coding genes were predicted in the perature, and salt) stresses, and biosynthesis and signaling of plant
+T.grandisgenome,ofwhich46,338weresupportedbyhomologyand/ hormones (Supplementary Data 4). Many of the gene families were
+or transcriptome evidence (Supplementary Table 1). Intron size is expandedcontinuouslytowardstheevolutionofhigherplants,sug-
+morevariableingymnospermsthaninangiosperms(Supplementary gestingthatgeneduplication,possiblyfollowedbysub/neo-functio-
+Fig. 3b),which is attributed tothe expansion ofLTR-RTs. In plants, nalization, provides genetic foundation for morphological diversity
+LTR-RTscanbeeliminatedthroughunequalrecombination,creating andenvironmentaladaptationinplants.Amongthegenefamiliesthat
+solo-LTRsinthegenome.Thesolo:intactLTRratioishighinT.grandis weresignificantlyexpandedinT.grandis,manyofthemencodedpfam
+(4.3) and other gymnosperms including Taxus wallichiana (5.5)18, domains associated with important biological functions, including
+Ginkgobiloba(4.26),Welwitschiamirabilis(3.87),and Gnetummon- lipidtransfer(OleosinandPF14368),bioticandabioticstressrespon-
+tanum(2.07)16.Sincegymnospermgenomesareenrichedwithancient ses (PF00201 and PF03018) and secondary metabolism (PF00067)
+LTR-RTs(10–30mya)14–19,wehypothesizethateliminationofancient (SupplementaryData5).TheT.grandisgenomelackedtheortholo-
+LTR-RTswithoutrecentexpansionmayhavecontributedtotheirhigh guesoftaxadienesynthase,acorecomponentofpaclitaxelbiosynth-
+solo:intact LTR ratios. This is in contrast with the small-genome esis,explainingtheabsenceofpaclitaxelandrelevantmetabolitesin
+angiosperms, in which LTR-RT bursts are more recent (<4mya)24. thisspecies.
+Epigenetic silencing of transposons and pericentromeric repeats is
+mediated by RNA-directed DNA methylation (RdDM) and 24-nt Reproductiveorgangenes
+hetsiRNAs25.TheT.grandisgenomeencodedhomologsofkeycom- Gymnosperms have unenclosed or naked seeds on the surface of
+ponentsoftheRdDMpathway(SupplementaryData3);however,small scalesorleaves,whileflowersandfruitsareangiosperminnovations.
+RNAprofilingofseventissuesshowedthat21-ntsRNAswerethemost Phylogeny-basedhomologsearchusingwell-studiedflowerdevelop-
+abundantinT.grandis,contrastingtothemostabundant24-ntsRNAs ment genes32 showed sporadic distribution of these homologs in
+in angiosperms, while productions of 22-nt and 24-nt sRNAs were gymnospermsandnon-seedplants(SupplementaryData6),indicating
+tissue-specific(SupplementaryFig.4).Thispatternissimilartothat thestepwiseemergenceaccompaniedwithsecondarylossofflower
+foundinconifers13,26andWelwitschiamirabilis16.Nonetheless,further developmentgenesduringtheevolutionoflandplants,asexemplified
+extensivesamplingfromadditionaltissuesandstageswouldprovide byNOP10(requiredforfemalegametophyteformationinflowers)33
+deeper insights into the divergence of sRNA processing between andWUS(requiredforshootandfloralmeristemintegrity)34genesthat
+gymnospermsandangiosperms. emerged earlyin land plants and were subsequently lost in both T.
+grandisandT.wallichiana(SupplementaryData6).
+Ancientwhole-genomeduplication TheMADS-boxfamilygenesareaclassoftranscriptionfactors
+Whole-genomeduplications(WGDs)haveoccurredacrossthebreadth involvedintheregulationoffloralorganspecificity,floweringtime,
+ofeukaryotephylogeny27.Ingymnosperms,severalWGDshavebeen and fruitdevelopment. We identified 23 MIKCC MADS-box genes in
+recognizedalthoughsomeofthemremainincontroversy16–19,28.TheKs T.grandis,includinghomologsofgenesintheABCEmodeloffloral
+NatureCommunications|( 2023)1 4:1315 3
+
+=== Page 4 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+a
+b c
+Female Male
+AP3/PI-like
+(B function)
+AG-like AG-like
+(C function) (C function)
+AGL6-like AGL6-like
+AP1/SEP-like AP1/SEP-like
+TG8g01565
+(B clade)
+d e
+organidentity35.TheseincludedoneAP1/SEP-likegene(AorEfunc- inthemalecones,whileoneAG-likegene(TG10g01848)wasexpressed
+tion), two AP3/PI-like genes (B function) and six AG-like genes in male but upregulated by 6.6-fold in the female cones (Fig. 2b).
+(C function) (Supplementary Fig. 7). Transcriptome analysis of RecentstudiessuggestthatAGL6,memberofanancientsubfamilyof
+18 samples from vegetative and reproductive organs revealed six MADS-boxgenes,isinvolvedintheEfunctionoffloraldevelopmentin
+MADS-box genes that werehighly expressed in maleand/or female rice,maizeandwheat36,37,whileparticipatesinAfunctioninthebasal
+conesofT.grandis,amongwhichthetwotandemlyduplicatedAP3/PI- angiosperm Nymphaea colorata38. In T. grandis, the AGL6-like gene
+likegenes(TG7g01668andTG7g01669)werepredominantlyexpressed (TG2g00325) showed an expression pattern similar to that of the
+NatureCommunications|( 2023)1 4:1315 4
+
+=== Page 5 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+Fig.2|Genefamilyevolutioninplants.aGenefamilyexpansionandcontraction T.grandis.TheAP3/PI-likegenes(TG7g01668andTG7g01669)andTG8g01565were
+duringtheevolutionofgreenplants.Themaximumlikelihoodphylogenywasbuilt predominantlyexpressedinmaleandfemalecones,respectively.TheAG-like
+with219low-copyorthologousgroups.Genefamilyanalysiswasstartedwith10,345 (TG10g01848),AGL6-like(TG2g00325)andAP1/SEP-like(TG4g01441)geneswere
+orthologousgroupsthatweresharedbythemostrecentcommonancestor expressedinbothfemaleandmalecones,withthefirsttwoshowingapattern
+(MRCA)ofgreenplants.Numbersonbranchesarethesizesofexpanded(blue)and biasedtofemalecones.dMaximumlikelihoodphylogenyshowingthebacterial
+contracted(red)genefamiliesateachnode.Coloredpiesontherightrepresentthe originofT.grandisgenes.Bluepiesindicatebootstrapsupportgreaterthan80%at
+sizesofexpanded/contractedgenefamiliesaswellasgained/lostgenesforeach thecorrespondingbranches.eExpressionofputativehorizontallytransferred
+leafnodeofthetree.bExpressionofMIKCCtypeMADS-boxgenesinvegetativeand genesindifferenttissues.SourcedataareprovidedasaSourceDatafile.
+reproductivetissuesofT.grandis.cProposedreproductiveorganidentitygenesin
+C function genes, whereas the AP1/SEP-like gene (TG4g01441) was GH99(n=9),GH103(n=1),andCE4(n=1),thatwerepresentonlyin
+expressedatamoderatelyhighlevelinbothmaleandfemalecones, gymnosperms and prior lineages but not in angiosperms (Supple-
+resembling an ancestral role of E function. Interestingly, the most mentaryData8).Phylogeneticanalysisshowedthatthesefamilieswere
+highly expressed MADS-box gene (TG8g01565) was exclusively acti- of possible bacterial origin (Fig. 2d and Supplementary Fig. 10).
+vated in the female cones (Fig. 2b). This gene was phylogenetically Through systematic analysis, we identified 14 additional T. grandis
+clustered with B clade genes comprising AP3, PI and B-sister genes genesthatwerederivedfromhorizontalgenetransfers(HGTs;Sup-
+TT16andGOA(SupplementaryFig.7);however,itsexpressionpattern plementaryTable3).Mostofthesegeneswereexpressedindifferent
+wasoppositetothatoftheAP3/PI-likegenes.Inconclusion,ourfinding tissuesoftheplant(Fig.2e),reinforcingthecontributionofHGTsin
+ontheinvolvementofadditionalMADS-boxgenesinseeddevelop- theevolutionoflandplants42.
+mentofgymnospermssupportsthebasic“BC”model,wheretheC Ligninisamajorcomponentofplantsecondarycellwallandis
+function genes are generally expressed in reproductive male and derived from p-hydroxyphenyl (H), guaiacyl (G), and syringyl (S)
+femaleorgansandtheBfunctiongenesarerestrictedtomalerepro- monolignols. S-lignin is restricted to flowering plants and some
+ductiveorgans39,andsuggestsamoresophisticatedregulatorysystem lycophytes,whereasG-andH-ligninarefundamentaltoallvascular
+forreproductiveorgandevelopmentingymnosperms(Fig.2c). plants2.Consistently,twokeygenesforS-ligninbiosynthesis,F5Hand
+COMT, were found only in angiosperms but not in gymnosperms.
+Seedstorageproteins Unlike angiosperms in which vessels comprise major water-
+TheproteincontentofT.grandisseedsrangesfrom10.34%to16.43% conducting elements in xylem43, gymnosperm woods are mainly
+depending on cultivars7. Genes encoding seed storage proteins composed of tracheids2. Vessel differentiation is regulated by
+(SSPs)including2Salbumins(n=0–7),7Sglobulins(n=1–9)and11S VASCULAR-RELATED MAC-DOMAIN (VND) proteins44, while fiber
+globulins(n=2–14)wereidentifiedinT.grandisandothergymnos- developmentisassociatedwithNACSECONDARYWALLTHICKEN-
+permsbutnotintheearlierformsofplants(SupplementaryData7), ING PROMOTING FACTOR (NST)/SECONDARY WALL-ASSOCIATED
+suggesting their origin in seed plants. Transcriptome analysis NAC DOMAIN (SND) proteins45. The T. grandis genome encoded
+showed that genes encoding 2S albumins and 7S globulins were geneshomologoustoVND4/5/6,butlackedhomologsofVND1/2/3,
+expressed at an exceptionally high level (average transcripts per NST and SND1 (Supplementary Fig. 11), which, combined with the
+million (TPM)=14,125) in the kernel of T. grandis seeds and the finding of divergent regulatorynetworks of VND/NST homologs in
+expressionwasincreasedduringseeddevelopment(Supplementary conifer and flowering plants during wood formation46, suggests a
+Fig.8a).Incontrast,allSSPgenesincluding11Sglobulingenes,which close link between vessel formation and the emergence of master
+weremoderatelyexpressedinthekernel,remainedtranscriptionally NAC transcription factors as well as their regulatory networks in
+inactive in the vegetative tissues (Supplementary Fig. 8a). The 2S angiosperms.
+albumin proteins harbor numerous cysteine residues to form dis-
+ulfidebridgewithinandbetweensubunits40.Wefoundthatallthese Discoveryofkeygenesforsciadonicacidbiosynthesis
+residues were conserved in T. grandis although the whole protein Sciadonic acid (SCA) is a Δ5-olefinic fatty acid and its biosynthesis
+sequenceswereconsiderablydivergentfromtheangiospermcoun- requirestheactivityofC Δ9-elongaseandC Δ5-desaturasethatuses
+18 20
+terparts (Supplementary Fig. 8b). Homology modeling revealed a 18:2-phosphatidylcholine (PC) as the initial substrate (Fig. 3a). Δ5-
+highdegreeofproteinstructureconservationbetweenthe2Salbu- desaturasesareknownasthe‘front-end’desaturases47,whichusually
+minproteinsfromT.grandis(e.g.,TG11g02972)andsunflower,par- encodeacytochromeb5-likeheme/steroidbindingdomain(PF00173)
+ticularlyin theregion where α-helicesareformed (Supplementary andafattyaciddesaturasedomain(PF00487),whereastheΔ9-elon-
+Fig.8c).Likewise,mostofresiduesinvolvedintrimerformationand gases encode a GNS1/SUR4 family domain (PF01151) for long chain
+stabilization as well as in correct globular folding of 11S globulins fattyacidelongation.TheT.grandisgenomeencodedfourdesaturase
+fromfloweringplants41wereconservedinT.grandis(Supplementary genesandfourelongasegenesbasedonthedomainsearch.However,
+Fig.9).Overall,thegeneexpressionandstructuralanalysessuggesta only one desaturase (TgDES1) showed high similarity with the pre-
+conservative role of the major SSPs in both gymnosperms and viouslyreportedΔ5-desaturaseinAnemoneleveillei48,whiletwoelon-
+angiosperms. gaseswereconsideredasputativeΔ9-elongasesbutonlyone(TgELO1)
+washighlyexpressedinseedkernels(SupplementaryFig.12).Sincethe
+Cellwallbiosynthesisandhorizontalgenetransfer unsaturated fatty acids are abundant components of seed oils, we
+Gymnospermsaremainlywoodyplants,andtheirgenomesencodea investigated the expression of TgDES1 and TgELO1 during seed
+largesetofcarbohydrateactiveenzymes(CAZymes)whosefunctions maturation. We found that SCA was accumulated in mature seeds,
+arecloselyassociatedwithcellwallbiosynthesis.Amongthe19selec- accompaniedwiththeincreasedexpressionofTgDES1.Similartrend
+tedrepresentativeplantspecies,T.grandisharboredmoreCAZymes was observed for the expression of TgELO1 and the content of its
+thanmostothers,particularlyinthefamiliesofglycosidehydrolases putative product cis-11,14-eicosadienoic acid (Fig. 3b, c). Study of
+(e.g.,GH1,GH16,GH18,GH19,GH27,GH71,GH99,andGH152),GT61 subcellularlocalizationshowedthatbothTgELO1andTgDES1wereco-
+glycosyltransferases, and PL1 polysaccharide lyases (Supplementary localized with the marker of endoplasmic reticulum (ER) in
+Data7),manyofwhichwerealsoexpandedinothergymnosperms.In N.benthamianaleaves(Fig.3d),suggestingthattheywereboundto
+contrast to most CAZyme families that were universally present in ER membrane, consistent with the subcellular location of known
+plants,weidentifiedfourfamiliescomprising18genes,GH71(n=7), desaturasesandelongases49.Tofurtherverify their functioninSCA
+NatureCommunications|( 2023)1 4:1315 5
+
+=== Page 6 ===
+a
+Pyruvate
+PDH
+Acetyl-CoA
+TAG
+BC
+CT Oil body
+BCCP Oleosin
+Malonyl-CoA
+18:1-PC
+MCMT ACP DGAT PDAT
+FAD2
+Malonyl-ACP
+CPT FAD3
+KAS 1,2-Diacylglycerol (DAG) 18:2-PC 18:3-PC
+KAS PAP Elongase
+acyl-ACP
+1,2-Diacylglycerol-3P (PA) 20:2-PC
+16:0-ACP FATB Desaturase
+KAS 16:0 LACS 16:0-CoA LPAT
+to to
+20:3-PC
+18:0-ACP 18:1 18:1-CoA 1-Acylglycerol-3P (LPA)
+(including SCA)
+SAD
+GPAT
+FATA
+18:1-ACP
+Plastid Glycerol-3-P Endoplasmic reticulum
+b c
+d e
+biosynthesis,weoverexpressedbothTgELO1andTgDES1inA.thali- OriginandevolutionofplantΔ5-desaturasesandΔ9-elongases
+ana, which neither encodes orthologues of TgELO1 and TgDES1 Phylogenetic analysis of desaturases in green plants (Viridiplantae)
+norproducesSCAoritsprecursor20:2Δ11,14-PC.Gaschromatography showedthatTgDES1clusteredwithdesaturasesexclusivelyfromnon-
+analysis showed that SCA was successfully synthesized in seeds of angiospermorganisms,andthismonophyleticcladewasclosetothe
+the transgenic line expressing TgDES1 and TgELO1, demonstrating family containing sphingolipid desaturases including AtSLDs from
+that TgELO1 and TgDES1 are capable of synthesizing SCA in Arabidopsis(Fig.4a).Interestingly,theTgDES1cladeclearlyseparated
+T.grandis(Fig.3e). fromthegroupharboringAL10andAL21,twoproteinsthatwerefound
+loop
+CP
+20:3 5,11,14
+Standard
+GFP ER marker Merged
+18:3
+Col-0
+16:0
+18:2
+18:1
+18:2
+TgELO1& TgDES1-OX
+18:3
+16:0 18:1
+20:3 5,11,14
+20:2 11,14
+12 14 16 18 20 22
+:
+1SEDgT
+:1OLEgT
+PFG
+PFG
+Article https://doi.org/10.1038/s41467-023-37038-2
+NatureCommunications|( 2023)1 4:1315 6
+
+=== Page 7 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+Fig.3|CharacterizationofgenesresponsibleforSCAbiosynthesisinT.grandis. maturationstage(September).Differentlettersonthebarsindicatestatistical
+aOverviewofthefattyacidbiosyntheticpathway.PDHpyruvatedehydrogenase, significancebetweensamplesatα=0.05(one-wayANOVAandTukey’stest).
+CTcarboxyltransferase,BCbiotincarboxylase,BCCPbiotincarboxylcarrierpro- Measurementswereperformedinthreebiologicalreplicatesanddataarepre-
+tein,MCMTmalonyl-CoA:ACPmalonyltransferase,ACPacylcarrierprotein,KAS sentedasmean+SD.cExpressionofTgELO1andthecontentofitsproductcis-
+ketoacyl-ACPsynthase,SADstearoyl-ACPdesaturase,FATAacyl-ACPthioesterase 11,14-Eicosadienoicacidinseeds.Differentlettersonthebarsindicatestatistical
+A,FATBacyl-ACPthioesteraseB,LACSlong-chainacyl-CoAsynthetase,DGATdia- significancebetweensamplesatα=0.05(one-wayANOVAandTukey’stest).
+cylglycerolacyltransferase,PDATphospholipid:diacylglycerolacyltransferase,PAP Measurementswereperformedinthreebiologicalreplicatesanddataarepre-
+phosphatidicacidphosphatase,LPATlysophosphatidicacidacyltransferase,GPAT sentedasmean+SD.dSubcellularlocalizationofTgDES1andTgELO1inN.ben-
+glycerol-3-phosphateacyltransferase,CPTcholinephosphotransferase,FAD2ole- thamianaleaves.eDetectionofSCAanditsprecursorinArabidopsisCol-0andthe
+atedesaturase,FAD3linoleatedesaturase,PCphosphatidylcholine.bTgDES1 transgeniclineoverexpressingbothTgDES1andTgELO1.Sourcedataareprovided
+expressionandSCAcontentinseedsfromearlydevelopmentstage(May)to asaSourceDatafile.
+toberesponsibleforSCAbiosynthesisinthebasaleudicotAnemone betweengenomesizesandmCG/mCHGmethylationlevels54.mCofall
+leveillei48. Structure modeling of TgDES1, AtSLD2 and AL21 showed sequencecontextswasenrichedatcentromericandperi-centromeric
+overallsimilarstructuresbetweenTgDES1andAtSLD2,particularlyin regions, despite that both mCG and mCHG were also broadly dis-
+theregionwheretheactivecenterwasformed,whereasstructureof tributedinchromosomearms(Fig.1b).Infloweringplants,exonsof
+AL21 wasrelativelydiverged from TgDES1 (Fig. 4b).Since flowering genes are sometimes enriched with mCG but depleted with both
+plantsrarelysynthesizeSCA,ourphylogeneticandstructuralevidence mCHG and mCHH, which is referred to as gene body methylation
+suggestedthatthisispossiblyduetothelossofTgDES1cladedesa- (gbM)55.WeobservedtheenrichmentofmCGanddepletionofmCHH
+turases,whiletheabilityofSCAbiosynthesisinparticularspeciesof inT.grandisgenes;however,enrichmentofmCHGwasalsofoundin
+eudicotswaslargelyattributedtothesecondarygainoftheΔ5-desa- transcribedregions(Fig.5bandSupplementaryFig.14a,b),whichis
+turaseactivityofevolutionarilyindependentcounterparts.Similarly, similartothepatternfoundinconifers56.GbMhasbeenproposedto
+close homologs of TgELO1 were not found in flowering plants but regulategenetranscription55.WeobservedaclearenrichmentofmCG
+presentinearlylandplantsandalgae,suggestingtheco-evolutionof insteadofmCHG/mCHHonmoderatelyexpressedgenes,forwhich
+Δ5-desaturaseandΔ9-elongaseinplants(SupplementaryFig.13). the expression was positively correlated with methylation levels
+Characterization of protein sequences revealed the conserva- (Fig.5candSupplementaryFig.14c),indicatingfunctionalconserva-
+tionofanN-terminalcytochromeb5-likedomainandthreehistidine- tionofgbMinthesisterlineageofangiosperms.EvolutionofgbMis
+richboxesofTgDES1cladedesaturases(clade1)andtheirtwoclosely hypothesizedtobeassociatedwithDNAmethylationsilencingofTEs
+related groups (group 1 and group 2 of clade 2), whereas striking inproximityofgenes55.Consistently,wefoundthatLTR-RTs,which
+variationwasobservedin thefirsttwohistidine-rich boxes among were the major component of TEs in gene regions, were highly
+different groups (Fig. 4c). A previous study reported that site- methylated(Fig.5d),andthatgeneswithTEinsertionshadbothhigher
+directed substitution of histidine boxes could influence substrate expressionandCGmethylationthanthosewithoutTEs(Supplemen-
+chain-lengthspecificityandselectivity50.Thesingleaminoacidsub- taryFig.15).
+stitutionlikelydirectstheoutcomeofthedesaturationreactionby Seeddevelopmentandgerminationgenesarefrequentlyloca-
+modulatingthedistancebetweensubstratefattyacylcarbonatoms lizedwithindemethylationvalleys(DMVs),wheremethylationlevel
+andactivecentermetalions51.Totestwhethersequencevariationof waslow(e.g.,<5%)foranyofthecytosinecontexts57.Weidentified
+histidine-rich domains determined substrate specificity that led to 5099commonDMVsintheseedgenomeofthethreesamples,which
+the success of SCA biosynthesis, we replaced the histidine-rich spanned 30Mb including the largest interval extending to 144kb.
+domainofArabidopsisdesaturaseAtSLD2withthatofTgDES1,and The DMVs intersected with 4200 protein-coding genes, many of
+transiently expressed the construct in N. benthamiana leaves. whichencodedimportantclassesofseedproteins,suchasstorage
+We noted that TgELO1 was not coexpressed with the engineered proteins, transcriptional factors, and enzymes for cell wall mod-
+desaturase gene because 20:2Δ11,14-PC, the product of Δ9-elongase ification,hormonehomeostasisandfattyacidbiosynthesis(Fig.5e,
+catalysis,couldbedetectedinleavesofthewild-typetobacco.SCA f).T.grandisseediscoatedwithaspecializedoutgrowth,calledaril
+was undetectable in N. benthamiana leaves expressing wild-type (Fig.5a).Duringdevelopment,seedcoatdevelopsheavilylignified
+AtSLD2; however, switch of either of the two histidine-rich boxes secondarycellwallstoreinforcetheoutersurfaceoftheseed58,while
+from TgDES1 was sufficient to synthesize SCA in N. benthamiana preserves a softinner onethat directly surrounds theendosperm.
+leaves (Fig. 4d). Taken together, our data suggest that mutations Consistently,genesencodinglaccases(n=38),whichfunctionincell
+in these two histidine-rich motifs of desaturases have led to walllignification59,andexpansins(n=13)thatareassociatedwithcell
+thealternationofsubstratespecificityandconsequentlytheevolu- wallloosening60,werefrequentlyfoundinDMVs(Fig.5f).Notably,
+tion of specific clade for SCA biosynthesis, loss of which marks 18% of T. grandis transcription factor (TF) genes (n=370) were
+the significant metabolic diversity between gymnosperms and locatedwithinseedDMVregions,representingasignificantenrich-
+angiosperms. ment (χ2 test; P<0.0001; Supplementary Data 10). These TFs
+belongedtodiversegenefamiliesbutwereparticularlyabundantin
+DynamicsofDNAmethylationduringseeddevelopment MYB, NAC and AP2 families, which are known to regulate plant
+Seeddevelopmentingymnospermsisalongprocessspanningmul- growth and development. The methylation of mCHH varied more
+tipleyears3.TounderstandwhetherandhowDNAmethylationparti- remarkablythanthatofmCGandmCHGduringseeddevelopment
+cipatesinseeddevelopmentofT.grandis,asisevidentinflowering (Fig. 5g and Supplementary Fig. 16). We identified differentially
+plants52,weprofiledseedmethylomesatthreedevelopmentalstages methylatedregions(DMRs)foreachofthethreecytosinecontexts
+(Fig.5a;SupplementaryData9).GenesinvolvedinDNAmethylationof (SupplementaryData11–13).AmonggenesoverlappingwithDMRs,
+allthreecytosinecontexts(CG,CHG,CHH)wereidentifiedintheT. 12%ofthemweredifferentiallyexpressed,suggestingthetranslation
+grandisgenome(SupplementaryData3).Theglobalaveragemethy- of epigenetic variation to gene expression flexibility during seed
+lationlevelsofmCG,mCHG,mCHHinT.grandisseedgenomewere development (Supplementary Fig. 17). GO enrichment analysis
+83%, 69% and 4%, respectively. Both mCG and mCHG methylation showed that DMR-associated genes were mainly enriched with
+levels were higher than those in most of previously studied thoseinvolved inphotosynthesisandsecondarymetabolism(Sup-
+angiosperms53, coinciding with the proposal of positive correlation plementaryData14),inlinewiththefactthatphotosynthesisfuels
+NatureCommunications|( 2023)1 4:1315 7
+
+=== Page 8 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+a c
+d 11,14
+5,11,14
+Standard
+AtSLD2
+AtSLD2-Motif2
+AtSLD2-Motif3
+19 20 21 22 23
+b
+AtSLD2 AL21 TgDES1
+Fig.4|OriginandevolutionofplantΔ5-desaturases.aMaximumlikelihood cComparisonofconservedmotifsindifferentdesaturasegroupsshowingina.
+phylogenyofplantdesaturases.TgDES1isclusteredwithinagroup(clade1)close dDetectionofSCAanditsprecursorinN.benthamianaleavesexpressingArabi-
+toasisterclade(clade2)comprisingΔ6-andΔ8-desaturases.bStructuremodeling dopsisAtSLD2withconservedhistidine-richmotifs(motif2andmotif3)replacedby
+ofTgDES1andthedesaturasesfromArabidopsis(AtSLD2)andAnemoneleveillei thosefromTgDES1ofT.grandis.AtSLD2,AtSLD2-Motif2,andAtSLD2-Motif3are
+(AL21).ProteinstructuresweremodeledwithAlphaFold2andthebioactivecenter linesharboringArabidopsiswild-typeAtSLD2gene,AtSLD2withmotif2from
+ofeachproteincomprisingthreehistidine-richmotifsismarkedwithyellow. TgDES1,andAtSLD2withmotif3fromTgDES1,respectively.
+energy-generatingbiochemicalpathwaysbycontributingoxygento Discussion
+seedtissuesduringthedevelopmentofgreenseedsasdeveloping Gymnospermsareconsideredasatreasuretroveoflifehistoryonthe
+seeds suffer from limited penetration of oxygen, particularly into earth. Here, we assembled a chromosome-level reference genome
+innertissues61. forthegymnospermspeciesT.grandis.Thegenomesizeishugeand
+NatureCommunications|( 2023)1 4:1315 8
+
+=== Page 9 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+a b c
+2 cm
+Stage 1 Stage 2 Stage 3
+d
+e g
+f
+Fig.5|T.grandisseedmethylomes.aSampledseedsformethylomeprofiling. valleyssharedbyseedsofallthreedevelopmentalstages.GOtermswithadjustedP
+Picturesshowtheoutersideandinnerside(throughlongitudinalsection)ofthe value<0.05(two-sidedFisher’sexacttestwithBenjamini–Hochbergcorrection)
+seeds.bMethylationlevelsofexon,intronandgeneflankingregionsinseeds. areplottedandsizesofGOtermsinthewordcloudfigurecorrelatewiththeir
+cMethylationlevelsatthreecytosinecontextsonexonicregionofgenes.Genesare statisticalsignificance.fViewofmethylationlevelsofselectedgenesoverlapping
+categorizedinto20groupsbasedonorderedexpressionlevels.Foreachgroup,the withdemethylationvalleys.CEScellulosesynthase,PEpectinesterase.
+medianvalueofgeneexpressionandtheaveragemethylationlevelacrossall gComparisonofmCGandmCHGmethylationlevelsindifferentgenomicregions
+exonicregionsofgenesarerecorded.dMethylationlevelsofintactLTR-RTsinthe ofseedsatthreestages.SourcedataareprovidedasaSourceDatafile.
+T.grandisgenome.eGOtermsenrichedingenesoverlappingwithdemethylation
+muchlargerthanmostplantspecieseversequenced.Basedonthis potentiallydifferentfromangiosperms;(2)gainorlossofimportant
+assemblyandanalysisofmulti-omicsdata,weconcludethat(1)accu- genefamiliesinT.grandis,e.g.,thoseinvolvedincellwallactivitiesand
+mulation of ancient LTR-RTs contributes to the bloating of the T. paclitaxelbiosynthesis,underlyitsphenotypicdiversity,and MADS-
+grandisgenome,whereasT.grandiscounteractsTEexpansionthrough box genes associated with reproductive organ identity include not
+unequal recombination and epigenetic silencing with a mechanism only classical B- and C-function genes that are already proposed in
+NatureCommunications|( 2023)1 4:1315 9
+
+=== Page 10 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+previousstudies35–39butalsoadditionalgenes(e.g.,TG8g01565)that (v0.36) to remove adaptors and low-quality sequences. The cleaned
+showexpressionpatterndifferentfromB-andC-functiongenes;(3) readswereanalyzedbyHiCUP(https://www.bioinformatics.babraham.
+the Δ9-elongase and Δ5-desaturase are capable of synthesizing SCA, ac.uk/projects/hicup/) to identify non-duplicated valid alignments,
+andthesetwoenzymeshaveco-evolvedandhavebeenlostinflow- whichwerethenusedforscaffoldingwithALLHiC67(version0.9.8).The
+ering plants; moreover, substrate specificity of Δ5-desaturase is initialscaffoldingwasmanuallycuratedusingJuicebox(https://github.
+determinedbythetwohistidine-richboxes,mutationonwhichmay com/aidenlab/Juicebox).Completenessoftheassemblywasevaluated
+leadtothealternationofsubstraterecognition,andsubsequentlythe usingtheIlluminasequencingreads,whichweremappedtothegenome
+changeofitsproduct;(4)theseedgenomeofT.grandiscomprises assemblyusingBWA-MEM68.
+bothheavilymethylatedrepeatsequencesanddemethylationvalleys,
+latterofwhichintersectwithgenesexertingimportantseedfunctions RepeatannotationandLTRinsertiontimeestimation
+suchascellwallmodificationandfattyacidbiosynthesis,aswellas Repetitivesequenceswereidentifiedusingacombinationofhomology-
+regulationofgeneexpressionandhormonehomeostasis.Overall,our based and de novo predictions. A species-specific TE library for T.
+high-quality referencegenome coupled with comparativeand func- grandis was constructed to include LTR retrotransposons (LTR-RTs)
+tionalgenomicanalysesprovideinsightsintothegymnospermbiol- andotherTEelementsidentifiedbyLTR_Finder69andRepeatModeler70,
+ogy,particularlyinthebiosynthesisandevolutionofSCAthatfeatures respectively.ThislibrarywasthencombinedwiththeRepbaselibrary71
+metabolicversatilitybetweenthemajorlandplantlineages. forTEidentificationbyRepeatMasker72(v.4.0.7).Repetitiveelements
+werealsopredictedbyRepeatProteinMaskandthetandemrepetitive
+Methods sequenceswereidentifiedbytheTRFprogram73.ToestimateLTR-RT
+Plantmaterialsandsequencing insertiontimes,intactLTR-RTsweresearchedbyLTR_FinderandLTR-
+YoungleavesfromaplantofT.grandisgrowninShaoxing,China,were harvest74.MUSCLE75wasusedtoalignLTRsequencesofintactLTR-RTs,
+collected in March2018 and used for DNAextractionfollowingthe andthenucleotidedistance(K)betweenthemwascalculatedwiththe
+CTAB(2%)method62.Apaired-end(PE)librarywithinsertionsizeof Kimura two-parameter criterion using the distmat program in
+350bp was constructed using the Illumina Genomic DNA Sample the EMBOSS package (http://emboss.sourceforge.net). The insertion
+Preparation kit following the manufacturer’s instructions (Illumina), time(T)wascalculatedas
+andsequencedonanIlluminaNovaSeqsystemwithareadlengthof
+150bp. A PacBio SMRTbell library was constructed using SMRTbell T=K=2r ð1Þ
+ExpressTemplatePrepKit2.0andsequencedonaPacBioSequelII
+platform. The circular consensus reads (HiFi reads) were generated where the rate of nucleotide substitution (r) used for gymnosperm
+usingccssoftware(https://github.com/pacificbiosciences/unanimity/) species was 2.2×10−9 per base per year11. The putative centromeric
+withparameter‘-minPasses3’.Hi-Clibrarypreparationandsequencing repeatsweredeterminedbasedonthecopynumberandchromoso-
+were performed by Novogene (Tianjin, China) following a protocol maldistributionofthetandemrepeatsidentifiedbyTRF.
+describedelsewhere63.Briefly,librarieswerepreparedusingleaftis-
+suesfixedin2%formaldehyde.Nucleiwereextractedandpermeabi- Genepredictionandgenesetassessment
+lized,andthechromatinwasdigestedwithDpnIIrestrictionenzyme Protein-coding genes were predicted using repeat-masked genome
+(NEB). The digested chromatin was blunt-ended and labeled with sequences. For homology-based prediction, protein sequences from
+biotin.DNAligationwasperformedusingT4DNAligase(NEB),after onemoss(Physcomitrellapatens),onefern(Selaginellamoellendorffii),
+which proteinase K was added for reverse crosslinking. The DNA sevenangiosperms(Amborellatrichopoda,Arabidopsisthaliana,Oryza
+fragmentswerethenpurifiedandsequencedonanIlluminaNovaSeq sativa,Phalaenopsisequestris,Populustrichocarpa,VitisviniferaandZea
+platformwithareadlengthof2×150bp. mays),andfourgymnosperms(Ginkgobiloba,Gnetummontanum,Picea
+To assist gene prediction, transcriptome sequencing was per- abies,and Pinustaeda)werealignedtotheT.grandisgenomeusing
+formedforsamplescollectedfromleaf,root,stem,youngseed,aril, TBLASTN76withane-valuecutoffof1E−5.GenBlastA77wasthenapplied
+seedcoatandkerneltissuesofthesameplant(SupplementaryData1). toclusteradjacenthigh-scoringpairsfromthesameproteinalignments,
+Total RNA was extracted using TRIzol Reagent (Invitrogen) and andthecorrespondinggenestructureswereidentifiedwithGeneWise78
+quantified with NanoDrop ND-2000 spectrophotometer (NanoDrop (v.2.4.1).RawRNA-SeqreadswerecleanedwithTrimmomatic66(v0.36)
+Technologies). mRNA purified from total RNA with a RIN score ≥8 andmappedtotheT.grandisgenomeusingTopHat279.Subsequently,
+(Bioanalyzer 2100, Agilent Technologies) was used for library con- Cufflinks80(v.2.2.1)wasemployedtopredictgenemodels.Thecleaned
+structionwiththeNEBNextUltraIIRNALibraryPrepKitforIllumina RNA-SeqreadswerealsousedtopredictgenestructureswithTrinity81
+(NEB) following the manufacturer’s instructions. The non-stranded (v2.0.13)andPASA82(v2.2.0).Allcompletegenestructurespredictedby
+RNA-SeqlibrariesweresequencedonanIlluminaNovaSeqplatform thePASApipelinewereusedforgenemodeltrainingforAUGUSTUS83,
+under2×150-bpmode.ForPacBioIso-seq,totalRNAfromleaf,root, GlimmerHMM84,andSNAP85.Thesethreepredictorsaswellasgeneid86
+stem,arilandkerneltissueswerepooledequallyandcDNAwassyn- andGENSCAN87were used for abinitiogeneprediction with default
+thesizedusingtheSMARTerPCRcDNASynthesisKit(Clontech).Size parameters except that ‘-noInFrameStop=true -genemodel=complete’
+fractionation and selection (1–2, 2–3 and 3–6kb) were performed wasappliedtoAUGUSTUS.Finally,allgenemodelspredictedwithdif-
+usingtheBluePippinSizeSelectionSystem(SageScience).TheSMRT ferentapproacheswereintegratedtogenerateahigh-confidencegene
+libraries were generated using the SMRTbell Template Prep Kit 1.0 set using EVidenceModeler88 with the following weight score matrix:
+(PacificBiosciences)andsequencedonthePacBioRSIIplatform. PASA,100;GeneWise,20;Cufflinks,20;AUGUSTUS,5;otherabinitio
+predictors,1.
+Genomeassemblyandqualityassessment To evaluate the accuracy ofpredicted genes, we examined the
+TheHiFireadswereassembledusinghifiasm64(version0.8-dirty-r280) coverageofhighlyconservedgenesusingBUSCO19.Wefurtherper-
+with default parameters and the assembled contigs were further formedfunctionalannotationoftheT.grandispredictedgenemodels
+polished by Racon (https://github.com/lbcb-sci/racon; v1.4.13) with bysearchingagainstthedatabasesKyotoEncyclopediaofGenesand
+Illuminareads.PurgeHaplotigs65(versionv1.1.0)wasusedtofilterout Genomes (KEGG; https://www.genome.jp/kegg/)89, SwissProt and
+redundantsequencesintheassemblywithparameters‘-l15-m70-h125’ TrEMBL (https://www.uniprot.org/) using BLASTP with an e-value
+forthe‘contigcov’subcommandand‘-a55’forthe‘purge’subcommand. cutoff of 1E-5, and the best alignment hits were used to assign
+IlluminareadsfromHi-ClibrarieswereprocessedwithTrimmomatic66 homology-based gene functions. GO (http://geneontology.org/)
+NatureCommunications|( 2023)1 4:1315 10
+
+=== Page 11 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+categoriesandInterPro(https://www.ebi.ac.uk/interpro/)entrieswere as count(mC)/(count(mC)+count(umC)). Differentially methylated
+obtainedviaInterProScan90. regions(DMRs)wereidentifiedusingtheDSSsoftware98undertheP
+valuethresholdof0.05.DMRswerecatalogedbasedonwhetherand
+Genefamilyevolution howtheyoverlappedwithgenes.Continuouscytosinesitesacrossthe
+The longesttranscript of each of the protein-coding genes from 18 T.grandisgenomewithmethylation level <5%in anycontexts were
+representative species (Taxus wallichiana, Amborella trichopoda, mergedanddefinedasdemethylationvalleys.
+Arabidopsisthaliana,Ginkgobiloba,Gnetummontanum,Welwitschia
+mirabilis,Oryzasativa,Solanumlycopersicum,Physcomitrellapatens, Transcriptomesequencinganddifferentialgeneexpression
+Pinus tabuliformis, Selaginella moellendorffii, Vitis vinifera, Sequoia- analysis
+dendron giganteum, Azolla filiculoides, Klebsormidium flaccidum, MaleconeswerecollectedfromtheT.grandistreeateightdifferent
+Chara braunii, Marchantia polymorpha and Penium margaritaceum) stagesduringFebruaryandAprilof2021withatimeintervalof7days,
+andT.grandiswereselectedtoconstructgenefamiliesbasedonall- andfemaleconeswerecollectedatsixdifferentstagesduringJanuary
+against-allBLASTPalignmentsusingOrthoFinder91.Phylogeneticana- and April of 2021 with a time interval of 16 days. Other samples
+lyseswereconductedusingIQ-TREE92(v.2.1.3).BasedonMRCAana- includingkernel,leaf,root,andstemwerecollectedfromthesame
+lysis using CAFE93 (v.4.2.1), we determined the expansion and tree. Each sampling was performed with three biological replicates.
+contraction of gene families between extant species and their last TotalRNAwasextractedusingTRIzolReagent(Invitrogen).RNA-Seq
+commonancestors. librarieswereconstructedwiththeNEBNextUltraIIRNALibraryPrep
+KitforIllumina(NEB)followingthemanufacturer’sinstructionsand
+AnalysisofWGDeventsintheT.grandisgenome sequencedonanIlluminaNovaSeqplatformunder2×150-bpmode.
+All-against-allBLASTPsearchwasperformedwithane-valuecutoffof RawRNA-SeqreadswerecleanedusingTrimmomatic66(v0.36).The
+1E-5.Thetopfivealignmentswereselectedforeachgeneandused cleaned reads were mapped to the genome using STAR aligner99
+to detect syntenic gene pairs located in collinear blocks with (v2.7.10a). The alignments were counted using HTSeq-count100 and
+MCScanX94. Paralogous gene pairs were determined by the best differentially expressed genes were identified with DESeq2 (ref. 101)
+reciprocal BLASTP alignments. Ks of each syntenic or paralogous underthecutoffofadjustedP≤0.01andfoldchange≥2.
+genepairwascalculatedusingYN00inthepackagePAML4.8a95with
+defaultparameters.PhylogenybasedinferenceofWGDwascarried HGTidentification
+out based on the reconciliation of each gene tree and the PotentialHGTswereidentifiedbasedonhomologyscoresandphy-
+speciestree. logeny signals102. Briefly, we created three customized databases,
+namely an out-group database comprising all protein sequences
+SmallRNAsequencing from archaea, bacteria and fungi, an in-group database including
+TotalRNA(3μg)fromleaveswasisolatedforsmallRNAlibrarycon- protein sequences from 10 published gymnosperm species, and a
+structionusingNEBNext®MultiplexSmallRNALibraryPrepSetfor mid-group database consisting of sequences from all published
+Illumina® (NEB, USA) following manufacturer’s recommendations. plantsexcludinggymnosperms.ProteinsequencesofT.grandiswere
+DNA fragments in the constructed library within the range of blasted against the three customized databases separately with
+140~160bpwererecoveredandthelibrarywasassessedonanAgilent ane-valuecutoffof1E-5.Foreachqueryproteinsequence,wepre-
+Bioanalyzer2100systemandsubsequentlysequencedonanIllumina served no more than 100 blast hits (one hit per species) for each
+HiSeq2500platform.RawreadsofsmallRNAlibrarywereprocessed database and calculated the average bit-score value (ABV) of the
+withTrimmomatic66(v0.36)toremoveadaptersandthenalignedto alignments. Query proteins with the ABV of out-group larger than
+thereferencegenomeusingBowtie96withnomismatchallowed. thatofmid-groupwereretained.Weperformedrigorousphyloge-
+netic analyses for each of remaining query proteins and manually
+Whole-genomebisulfitesequencing inspected thetopology ofthetree.T.grandisgenes supportedby
+T.grandisseedswerecollectedfromasingletreeonMarch8(stage1), bothABVandphylogenywereconsideredaspotentialhorizontally
+March24(stage2)andApril8(stage3)oftheyear2021forbisulfite transferredgenes.
+and transcriptome sequencing. About 100ng high-quality genomic
+DNAspikedwith0.5nglambdaDNAweresonicatedwithCovarisS220 Fattyaciddetermination
+(parameters:PIP,50W;dutyfactor,20;cyclesperburst,200;treat- About0.5gdriedsamplesweremixedwith9mL10%H SO -CH OH
+2 4 3
+ment time, 110s; temperature, 20°C; sample volume, 52μL). The solutionatroomtemperaturefor10h.Thefattyacidmethylesters
+fragmented DNA (200–300bp) were treated with bisulfite using EZ werefilteredandthenextractedwith30mLdistilledwaterand30mL
+DNA Methylation-GoldTM Kit (Zymo Research), and the library was dichloromethane. The organic phase was dried with anhydrous
+qualityassessedandsequencedontheIlluminaNovaSeqplatformwith sodium sulfate and concentrated to about 1ml with a nitrogen
+thepaired-endmode. blower.Theconcentratedextractwasusedforfattyacidanalysisby
+RawreadswerecleanedwithTrimmomatic66(v0.36)toremove gaschromatography(GC;ThermoScientificTRACE-1300,Italy)with
+adaptorsandlow-qualitysequences.Toalignthecleanedreads,both the methyl fatty acid used as an internal standard. GC separation
+thereferencegenomeandreadsweretransformed(C-to-TandG-to-A) was performed using an Agilent DB-WAX capillary GC column
+andthenalignedwithBismark97(version0.16.3)withparameters“-X (30m×0.25mmand0.25μmfilmthickness),and1μlofeachsample
+700–dovetail”.Readsthatproducedauniquebestalignmentagainst was injected in split mode witha 1:20 ratio. Ultrapure helium was
+both“Watson”and“Crick”strandsofthegenomewerekeptandthe usedasthecarriergas.Theinjectionportanddetectortemperatures
+methylation state of all cytosine nucleotides were inferred. The weresetat220°Cand240°C,respectively.Thecolumntemperature
+sodium bisulfite conversion rate was estimated based on the read programmingstartedat140°Cheldfor1minandheatedupto250°C
+alignments tothe lambda genome. Methylated sites wereidentified at a rate of 4°C/min. The column temperature was held for 2min
+withabinomialtestusingthemethylatedcounts(mC),totalcounts at250°C.
+(mC+umC) and the conversion rate (r). Sites with FDR-corrected
+P value < 0.05 were considered as methylated sites. To calculate Subcellularlocalization
+whole-genomemethylationlevel,wedividedthegenomeinto10-kb TheCDSofeachgene,withoutstopcodon,wasclonedandfusedto
+bins, and the methylation level of each window was calculated theN-terminusoftheGFPgeneofthepCAMBIA1300-GFPvector.The
+NatureCommunications|( 2023)1 4:1315 11
+
+=== Page 12 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+resultant plasmid was introduced into Agrobacterium tumefaciens 4. Chen,X.&Jin,H.ReviewofcultivationanddevelopmentofChi-
+GV3101.PositivecloneswereincubatedtoanOD of0.6,andthen nesetorreyainChina.TreesLivelihoods28,68–78(2019).
+600
+centrifugedat8000rpmfor6min.Collectedcellswereresuspended 5. Wang,H.,Guo,T.&Ying,G.Q.Advancesinstudiesonactive
+with infiltration buffer (10mM MgCl , 0.2mM acetosyringone, and constituentsandtheirpharmacologicalactivitiesforplantsof
+2
+10mM MES at pH 5.6), which was then injected into the leaves of TorreyaArn.Chin.Tradit.Herb.Drugs38,1748–1750(2007).
+Nicotianabenthamiana.After3-dofculture,GFPfluorescencesignal 6. Wu,J.etal.DenovotranscriptomesequencingofTorreyagrandis
+from the leaves was observed and captured using confocal laser revealsgeneregulationinsciadonicacidbiosynthesispathway.
+scanningmicroscopy(LSM510:KarlZeiss). Ind.CropsProd.120,47–60(2018).
+7. He,Z.etal.Chemicalcomponentsofcoldpressedkerneloilsfrom
+Quantitativereal-timePCRanalysis differentTorreyagrandiscultivars.FoodChem.209,
+TotalRNAwasextractedusingtheRNApreppurePlantKit(TIANGEN). 196–202(2016).
+First-strandcDNAwassynthesizedfrom1μgoftotalRNAusingthe 8. Berger,A.etal.Epidermalanti-inflammatorypropertiesof5,11,14
+PrimeScriptTMRTMasterMixKit(Takara).SYBRPremixExTaq™kit 20:3:effectsonmouseearedema,PGE2levelsinculturedkera-
+(Takara)wasusedtoperformquantitativereal-timePCR.Expression tinocytes,andPPARactivation.LipidsHealthDis.1,5(2002).
+data of target genes were corrected with the expression of actin 9. Pédrono,F.etal.Sciadonicacidderivedfrompinenutsasafood
+encodinggene.Thereactionconditionswere95°Cfor10s,55°Cfor componenttoreduceplasmatriglyceridesbyinhibitingtherat
+10s,72°Cfor20s,45cycles.Therelativeexpressionwascalculated hepaticΔ9-desaturase.Sci.Rep.10,6223(2020).
+using2-ΔΔCtmethod. 10. Endo,Y.,Osada,Y.,Kimura,F.&Fujimoto,K.EffectsofJapanese
+torreya(Torreyanucifera)seedoilonlipidmetabolisminrats.
+HeterologoussynthesisofSCAinArabidopsisseedsand Nutrition22,553–558(2006).
+N.benthamianaleaves 11. Song,L.etal.Advancesondelta5-unsaturated-polymethylene-
+Coding regions of TgEOL1, TgDES1, AtSLD2 (AT2G46210) and two interruptedfattyacids:resources,biosynthesis,andbenefits.Crit.
+recombinantgenes(AtSLD2-Motif2andAtSLD2-Motif3)wereinserted Rev.FoodSci.Nutr.63,767–789(2023).
+into the downstream of the 35S promoter of the binary vector 12. Aitzetmüller,K.AnunusualfattyacidpatterninEranthisseedoil.
+(pCAMBIA1300),respectively.Eachoftheresultingconstructswas Lipids31,201–205(1996).
+transformedintoAgrobactriumtumefaciensstrainGV3101,whichwas 13. Niu,S.etal.TheChinesepinegenomeandmethylomeunveilkey
+then grown at 28°C in LB medium supplemented with kanamycin featuresofconiferevolution.Cell185,204–217.e14(2022).
+(50mg/L)andrifampicillin(50mg/L)untilOD reaching0.6.For 14. Nystedt,B.etal.TheNorwaysprucegenomesequenceand
+600
+transient expression of AtSLD2 and two recombinant genes in conifergenomeevolution.Nature497,579–584(2013).
+N. benthamiana leaves, cells were harvested and resuspended in 15. Liu,H.etal.ThenearlycompletegenomeofGinkgobilobaillu-
+10mMMESbuffer(containing10mMMgCl and0.1mMacetosyr- minatesgymnospermevolution.Nat.Plants7,748–756(2021).
+2
+ingone)toafinalOD600of1.0.Thecellsofeachstrainwereinfil- 16. Wan,T.etal.TheWelwitschiagenomerevealsauniquebiology
+tratedintotheyoungleavesoffive-week-oldN.benthamianaplants underpinningextremelongevityindeserts.Nat.Commun.12,
+using a needleless syringe, which were harvested 5 days later for 4247(2021).
+measurementofSCAcontent.ForgenerationofTgDES1andTgELO1 17. Liu,Y.etal.TheCycasgenomeandtheearlyevolutionofseed
+overexpressed Arabidopsis, the pCAMBIA1300-TgELO1 and pCAM- plants.Nat.Plants8,389–401(2022).
+BIA1300-TgELO1constructsweretransformedintoArabidopsisviaA. 18. Cheng,J.etal.Chromosome-levelgenomeofHimalayanyew
+tumefaciens-mediated floral dip method. Hygromycin-resistant T1 providesinsightsintotheoriginandevolutionofthepaclitaxel
+plantswereplantedforseedharvesting,andT2seedswithahygro- biosyntheticpathway.Mol.Plant14,1199–1209(2021).
+mycin resistance ratio of 3:1 were selected to collect T3 seeds. 19. Xiong,X.etal.TheTaxusgenomeprovidesinsightsintopaclitaxel
+T3seedswith100%resistancetohygromycinwereusedfordeter- biosynthesis.Nat.Plants7,1026–1036(2021).
+minationofSCAcontent. 20. Rhie,A.,Walenz,B.P.,Koren,S.&Phillippy,A.M.Merqury:
+reference-freequality,completeness,andphasingassessmentfor
+Reportingsummary genomeassemblies.GenomeBiol.21,245(2020).
+Further information on research design is available in the Nature 21. Manni,M.,Berkeley,M.R.,Seppey,M.,Simão,F.A.&Zdobnov,E.
+PortfolioReportingSummarylinkedtothisarticle. M.BUSCOupdate:novelandstreamlinedworkflowsalongwith
+broaderanddeeperphylogeneticcoverageforscoringofeukar-
+Dataavailability yotic,prokaryotic,andviralgenomes.Mol.Biol.Evol.38,
+Genome assembly and raw reads for genome, transcriptome and 4647–4654(2021).
+methylomesequencinghavebeendepositedintheNationalCenterfor 22. Ou,S.,Chen,J.&Jiang,N.Assessinggenomeassemblyquality
+Biotechnology Information BioProject database under accession usingtheLTRassemblyindex(LAI).NucleicAcidsRes46,
+PRJNA938254 and the CNGB Sequence Archive (CNSA) of China e126(2018).
+National GeneBank DataBase (CNGBdb) under accession 23. Steinthorsdottir,M.etal.TheMiocene:thefutureofthepast.
+CNP0003453.Genomeassemblyandannotationarealsoavailableat Paleoceanogr.Paleoclimatol.36,e2020PA004037(2021).
+Figshare[https://doi.org/10.6084/m9.figshare.21089869].Sourcedata 24. ElBaidouri,M.&Panaud,O.Comparativegenomicpaleontology
+areprovidedwiththispaper. acrossplantkingdomrevealsthedynamicsofTE-drivengenome
+evolution.GenomeBiol.Evol.5,954–965(2013).
+References 25. Matzke,M.A.&Mosher,R.A.RNA-directedDNAmethylation:an
+1. Li,H.T.etal.OriginofangiospermsandthepuzzleoftheJurassic epigeneticpathwayofincreasingcomplexity.Nat.Rev.Genet.15,
+gap.Nat.Plants5,461–470(2019). 394–408(2014).
+2. DeLaTorre,A.R.etal.Functionalandmorphologicalevolutionin 26. Nakamura,M.,Köhler,C.&Hennig,L.Tissue-specifictransposon-
+gymnosperms:Aportraitofimplicatedgenefamilies.Evol.Appl associatedsmallRNAsinthegymnospermtree,Norwayspruce.
+13,210–227(2020). BMCGenom.20,997(2019).
+3. Linkies,A.,Graeber,K.,Knight,C.&Leubner-Metzger,G.The 27. VandePeer,Y.,Mizrachi,E.&Marchal,K.Theevolutionarysig-
+evolutionofseeds.N.Phytol.186,817–831(2010). nificanceofpolyploidy.Nat.Rev.Genet.18,411–424(2017).
+NatureCommunications|( 2023)1 4:1315 12
+
+=== Page 13 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+28. Leebens-Mack,J.H.etal.Onethousandplanttranscriptomesand 49. Xue,J.A.etal.Expressionofyeastacyl-CoA-Δ9desaturaseleads
+thephylogenomicsofgreenplants.Nature574,679–685(2019). toaccumulationofunusualmonounsaturatedfattyacidsinsoy-
+29. Sun,X.etal.Genomeandevolutionofthearbuscularmycorrhizal beanseeds.Biotechnol.Lett.35,951–959(2013).
+fungusDiversisporaepigaea(formerlyGlomusversiforme)andits 50. Lim,Z.L.,Senger,T.&Vrinten,P.Fouraminoacidresiduesinflu-
+bacterialendosymbionts.N.Phytol.221,1556–1573(2019). encethesubstratechain-lengthandregioselectivityofSiganus
+30. Jiao,C.etal.ThePeniummargaritaceumgenome:hallmarksofthe canaliculatusΔ4andΔ5/6desaturases.Lipids49,357–367(2014).
+originsoflandplants.Cell181,1097–1111.e12(2020). 51. Buček,A.,Vazdar,M.,Tupec,M.,Svatoš,A.&Pichová,I.Desa-
+31. Bowman,J.L.etal.Insightsintolandplantevolutiongarnered turasespecificityiscontrolledbythephysicochemicalproperties
+fromtheMarchantiapolymorphagenome.Cell171, ofasingleaminoacidresidueinthesubstratebindingtunnel.
+287–304.e15(2017). Comput.Struct.Biotechnol.J.18,1202–1209(2020).
+32. Bouché,F.,Lobet,G.,Tocquin,P.&Périlleux,C.FLOR-ID:an 52. Chen,M.etal.Seedgenomehypomethylatedregionsareenri-
+interactivedatabaseofflowering-timegenenetworksinArabi- chedintranscriptionfactorgenes.Proc.NatlAcad.Sci.USA115,
+dopsisthaliana.NucleicAcidsRes.44,D1167–D1171(2016). E8315–E8322(2018).
+33. Li,L.X.etal.ArabidopsisthalianaNOP10isrequiredforgameto- 53. Niederhuth,C.E.etal.WidespreadnaturalvariationofDNA
+phyteformation.J.Integr.PlantBiol.60,723–736(2018). methylationwithinangiosperms.GenomeBiol.17,194(2016).
+34. Schoof,H.etal.ThestemcellpopulationofArabidopsisshoot 54. Ausin,I.etal.DNAmethylomeofthe20-gigabaseNorwayspruce
+meristemsinmaintainedbyaregulatoryloopbetweentheCLA- genome.Proc.NatlAcad.Sci.USA113,E8106–E8113(2016).
+VATAandWUSCHELgenes.Cell100,635–644(2000). 55. Bewick,A.J.&Schmitz,R.J.GenebodyDNAmethylationinplants.
+35. Soltis,D.E.,Chanderbali,A.S.,Kim,S.,Buzgo,M.&Soltis,P.S.The Curr.Opin.PlantBiol.36,103–110(2017).
+ABCmodelanditsapplicabilitytobasalangiosperms.Ann.Bot. 56. Takuno,S.,Ran,J.H.&Gaut,B.S.Evolutionarypatternsofgenic
+100,155–163(2007). DNAmethylationvaryacrosslandplants.Nat.Plants2,
+36. Dreni,L.&Zhang,D.Flowerdevelopment:theevolutionaryhistory 15222(2016).
+andfunctionsoftheAGL6subfamilyMADS-boxgenes.J.Exp.Bot. 57. Lin,J.Y.etal.SimilaritybetweensoybeanandArabidopsisseed
+67,1625–1638(2016). methylomesandlossofnon-CGmethylationdoesnotaffectseed
+37. Kong,X.etal.ThewheatAGL6‐likeMADS‐boxgeneisamaster development.Proc.NatlAcad.Sci.USA114,E9730–E9739(2017).
+regulatorforfloralorganidentityandatargetforspikeletmer- 58. Chen,F.,Tobimatsu,Y.,Havkin-Frenkel,D.,Dixon,R.A.&Ralph,J.
+istemdevelopmentmanipulation.PlantBiotechnol.J.20, Apolymerofcaffeylalcoholinplantseeds.Proc.NatlAcad.Sci.
+75–88(2022). USA109,1772–1777(2012).
+38. Zhang,L.etal.Thewaterlilygenomeandtheearlyevolutionof 59. Hiraide,H.etal.Localisedlaccaseactivitymodulatesdistribution
+floweringplants.Nature577,79–84(2020). ofligninpolymersingymnospermcompressionwood.N.Phytol.
+39. Chanderbali,A.S.etal.Conservationandcanalizationofgene 230,2186–2199(2021).
+expressionduringangiospermdiversificationaccompanythe 60. Cosgrove,D.J.Looseningofplantcellwallsbyexpansins.Nature
+originandevolutionoftheflower.Proc.NatlAcad.Sci.USA107, 407,321–326(2000).
+22570–22575(2010). 61. Vigeolas,H.,vanDongen,J.T.,Waldeck,P.,Huhn,D.&Geigen-
+40. Souza,P.F.N.Theforgotten2Salbuminproteins:importance, berger,P.Lipidstoragemetabolismislimitedbytheprevailinglow
+structure,andbiotechnologicalapplicationinagricultureand oxygenconcentrationswithindevelopingseedsofoilseedrape.
+humanhealth.Int.J.Biol.Macromol.164,4638–4649(2020). PlantPhysiol.133,2048–2060(2003).
+41. Tandang-Silvas,M.R.etal.Conservationanddivergenceonplant 62. Murray,M.G.&Thompson,W.F.Rapidisolationofhighmolecular
+seed11Sglobulinsbasedoncrystalstructures.Biochim.Biophys. weightplantDNA.NucleicAcidsRes.8,4321–4325(1980).
+Acta1804,1432–1442(2010). 63. Zhu,W.etal.Alteredchromatincompactionandhistonemethy-
+42. Cheng,S.etal.GenomesofsubaerialZygnematophyceaepro- lationdrivenon-additivegeneexpressioninaninterspecificAra-
+videinsightsintolandplantevolution.Cell179,1057–1067.e14 bidopsishybrid.GenomeBiol.18,157(2017).
+(2019). 64. Cheng,H.,Concepcion,G.T.,Feng,X.,Zhang,H.&Li,H.
+43. Weng,J.K.&Chapple,C.Theoriginandevolutionofligninbio- Haplotype-resolveddenovoassemblyusingphasedassembly
+synthesis.N.Phytol.187,273–285(2010). graphswithhifiasm.Nat.Methods18,170–175(2021).
+44. Yamaguchi,M.etal.VASCULAR-RELATEDNAC-DOMAIN6and 65. Roach,M.J.,Schmidt,S.&Borneman,A.R.PurgeHaplotigs:
+VASCULAR-RELATEDNAC-DOMAIN7effectivelyinducetransdif- syntenyreductionforthird-gendiploidgenomeassemblies.BMC
+ferentiationintoxylemvesselelementsundercontrolofan Bioinforma.19,460(2018).
+inductionsystem.PlantPhysiol.153,906–914(2010). 66. Bolger,A.M.,Lohse,M.&Usadel,B.Trimmomatic:aflexible
+45. Zhong,R.,Richardson,E.A.&Ye,Z.H.TwoNACdomaintran- trimmerforIlluminasequencedata.Bioinformatics30,
+scriptionfactors,SND1andNST1,functionredundantlyinregula- 2114–2120(2014).
+tionofsecondarywallsynthesisinfibersofArabidopsis.Planta 67. Zhang,X.,Zhang,S.,Zhao,Q.,Ming,R.&Tang,H.Assemblyof
+225,1603–1611(2007). allele-aware,chromosomal-scaleautopolyploidgenomesbased
+46. Jokipii-Lukkari,S.etal.NorWood:ageneexpressionresourcefor onHi-Cdata.Nat.Plants5,833–845(2019).
+evo-devostudiesofconiferwooddevelopment.N.Phytol.216, 68. Li,H.&Durbin,R.Fastandaccurateshortreadalignmentwith
+482–494(2017). Burrows-Wheelertransform.Bioinformatics25,1754–1760(2009).
+47. Meesapyodsuk,D.&Qiu,X.Thefront-enddesaturase:structure, 69. Xu,Z.&Wang,H.LTR_FINDER:anefficienttoolfortheprediction
+function,evolutionandbiotechnologicaluse.Lipids47, offull-lengthLTRretrotransposons.NucleicAcidsRes.35,
+227–237(2012). W265–W268(2007).
+48. Sayanova,O.,Haslam,R.,VenegasCaleron,M.&Napier,J.A. 70. Flynn,J.M.etal.RepeatModeler2forautomatedgenomicdis-
+Cloningandcharacterizationofunusualfattyaciddesaturases coveryoftransposableelementfamilies.Proc.NatlAcad.Sci.USA
+fromAnemoneleveillei:identificationofanacyl-coenzymeAC 117,9451–9457(2020).
+20
+Δ5-desaturaseresponsibleforthesynthesisofsciadonicacid. 71. Bao,W.,Kojima,K.K.&Kohany,O.RepbaseUpdate,adatabaseof
+PlantPhysiol.144,455–467(2007). repetitiveelementsineukaryoticgenomes.Mob.DNA6,11(2015).
+NatureCommunications|( 2023)1 4:1315 13
+
+=== Page 14 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+72. Tarailo-Graovac,M.&Chen,N.UsingRepeatMaskertoidentify 95. Yang,Z.PAML4:phylogeneticanalysisbymaximumlikelihood.
+repetitiveelementsingenomicsequences.Curr.Protoc.Bioin- Mol.Biol.Evol.24,1586–1591(2007).
+forma.25,Chapter4:Unit4.10(2009). 96. Langmead,B.,Trapnell,C.,Pop,M.&Salzberg,S.L.Ultrafastand
+73. Benson,G.Tandemrepeatsfinder:aprogramtoanalyzeDNA memory-efficientalignmentofshortDNAsequencestothe
+sequences.NucleicAcidsRes.27,573–580(1999). humangenome.GenomeBiol.10,R25(2009).
+74. Ellinghaus,D.,Kurtz,S.&Willhoeft,U.LTRharvest,anefficientand 97. Krueger,F.&Andrews,S.R.Bismark:aflexiblealignerand
+flexiblesoftwarefordenovodetectionofLTRretrotransposons. methylationcallerforBisulfite-Seqapplications.Bioinformatics
+BMCBioinforma.9,18(2008). 27,1571–1572(2011).
+75. Edgar,R.C.MUSCLE:multiplesequencealignmentwithhigh 98. Park,Y.&Wu,H.DifferentialmethylationanalysisforBS-seqdata
+accuracyandhighthroughput.NucleicAcidsRes.32, undergeneralexperimentaldesign.Bioinformatics32,
+1792–1797(2004). 1446–1453(2016).
+76. Altschul,S.F.,Gish,W.,Miller,W.,Myers,E.W.&Lipman,D.J. 99. Dobin,A.etal.STAR:ultrafastuniversalRNA-seqaligner.Bioin-
+Basiclocalalignmentsearchtool.J.Mol.Biol.215, formatics29,15–21(2013).
+403–410(1990). 100. Anders,S.,Pyl,P.T.&Huber,W.HTSeq-aPythonframeworkto
+77. She,R.,Chu,J.S.,Wang,K.,Pei,J.&Chen,N.GenBlastA:enabling workwithhigh-throughputsequencingdata.Bioinformatics31,
+BLASTtoidentifyhomologousgenesequences.GenomeRes.19, 166–169(2015).
+143–149(2009). 101. Love,M.I.,Huber,W.&Anders,S.Moderatedestimationoffold
+78. Birney,E.,Clamp,M.&Durbin,R.GeneWiseandgenomewise. changeanddispersionforRNA-seqdatawithDESeq2.Genome
+GenomeRes.14,988–995(2004). Biol.15,550(2014).
+79. Trapnell,C.,Pachter,L.&Salzberg,S.L.TopHat:discovering 102. Li,Y.etal.HGTiswidespreadininsectsandcontributes
+splicejunctionswithRNA-Seq.Bioinformatics25, tomalecourtshipinlepidopterans.Cell185,2975–2987.e10
+1105–1111(2009). (2022).
+80. Roberts,A.,Pimentel,H.,Trapnell,C.&Pachter,L.Identificationof
+noveltranscriptsinannotatedgenomesusingRNA-Seq.Bioin- Acknowledgements
+formatics27,2325–2329(2011). ThisresearchwassupportedbygrantsfromtheNationalNaturalSci-
+81. Grabherr,M.G.etal.Full-lengthtranscriptomeassemblyfrom enceFoundationofChina(NSFC)toJ.W.(grantno.U20A2049),L.S.
+RNA-Seqdatawithoutareferencegenome.Nat.Biotechnol.29, (grantno.31971699),X.S.(grantno.32102318),theKeyResearchand
+644–652(2011). DevelopmentProgramofZhejiangProvincetoH.L.(grantno.
+82. Haas,B.J.etal.ImprovingtheArabidopsisgenomeannotation 2021C02001),theScientificResearchStartupFundProjectofZhejiang
+usingmaximaltranscriptalignmentassemblies.NucleicAcids A&FUniversitytoH.L.(grantno.2018FR028),andtheStateKey
+Res.31,5654–5666(2003). LaboratoryofSubtropicalSilviculturegranttoJ.W.(grantno.
+83. Stanke,M.etal.AUGUSTUS:abinitiopredictionof ZY20180312andZY20180209).TheauthorsthankDr.EmilyE.D.Coffey
+alternativetranscripts.NucleicAcidsRes.34,W435–W439 fromAtlantaBotanicalGarden(USA)andProf.MarkW.Schwartzfrom
+(2006). UniversityofCalifornia,Davisforprovidingplantsamples.
+84. Pertea,M.,Salzberg,S.L.&Majoros,W.H.TigrScanandGlim-
+merHMM:twoopensourceabinitioeukaryoticgene-finders. Authorcontributions
+Bioinformatics20,2878–2879(2004). J.W.,X.S.,H.L.andL.S.conceivedandsupervisedtheproject.W.C.,Y.G.
+85. Korf,I.Genefindinginnovelgenomes.BMCBioinforma.5, andS.Z.collectedsamplesandperformedtransgenicexperiments.X.S.,
+59(2004). X.L.andH.Z.constructedlibrariesandperformedbioinformaticsana-
+86. Alioto,T.,Blanco,E.,Parra,G.&Guigó,R.Usinggeneidtoidentify lysis.X.S.andH.Lwrotethemanuscript.Z.F.andJ.W.revisedthe
+genes.Curr.Protoc.Bioinforma.64,e56(2018). manuscript.
+87. Burge,C.&Karlin,S.Predictionofcompletegenestructuresin
+humangenomicDNA.J.Mol.Biol.268,78–94(1997). Competinginterests
+88. Haas,B.J.etal.Automatedeukaryoticgenestructureannotation Theauthorsdeclarenocompetinginterests.
+usingEVidenceModelerandtheProgramtoAssembleSpliced
+Alignments.GenomeBiol.9,R7(2008). Additionalinformation
+89. Morishima,K.,Tanabe,M.,Furumichi,M.,Kanehisa,M.&Sato,Y. SupplementaryinformationTheonlineversioncontains
+KEGG:newperspectivesongenomes,pathways,diseasesand supplementarymaterialavailableat
+drugs.NucleicAcidsRes.45,353–361(2016). https://doi.org/10.1038/s41467-023-37038-2.
+90. Mitchell,A.etal.InterProScan5:genome-scaleproteinfunction
+classification.Bioinformatics30,1236–1240(2014). Correspondenceandrequestsformaterialsshouldbeaddressedto
+91. Emms,D.M.&Kelly,S.OrthoFinder:phylogeneticorthology ZhangjunFei,XuepengSunorJiashengWu.
+inferenceforcomparativegenomics.GenomeBiol.20,
+238(2019). PeerreviewinformationNatureCommunicationsthanksAmandaDeLa
+92. Nguyen,L.T.,Schmidt,H.A.,vonHaeseler,A.&Minh,B.Q.IQ- Torre,LiangGuo,NathanielStreetandHaifengWangfortheircon-
+TREE:afastandeffectivestochasticalgorithmforestimating tributiontothepeerreviewofthiswork.Peerreviewerreportsare
+maximum-likelihoodphylogenies.Mol.Biol.Evol.32, available.
+268–274(2015).
+93. DeBie,T.,Cristianini,N.,Demuth,J.P.&Hahn,M.W.CAFE:a Reprintsandpermissionsinformationisavailableat
+computationaltoolforthestudyofgenefamilyevolution.Bioin- http://www.nature.com/reprints
+formatics22,1269–1271(2006).
+94. Wang,Y.etal.MCScanX:atoolkitfordetectionandevolutionary Publisher’snoteSpringerNatureremainsneutralwithregardtojur-
+analysisofgenesyntenyandcollinearity.NucleicAcidsRes.40, isdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+49(2012).
+NatureCommunications|( 2023)1 4:1315 14
+
+=== Page 15 ===
+Article https://doi.org/10.1038/s41467-023-37038-2
+OpenAccessThisarticleislicensedunderaCreativeCommons
+Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+adaptation,distributionandreproductioninanymediumorformat,as
+longasyougiveappropriatecredittotheoriginalauthor(s)andthe
+source,providealinktotheCreativeCommonslicense,andindicateif
+changesweremade.Theimagesorotherthirdpartymaterialinthis
+articleareincludedinthearticle’sCreativeCommonslicense,unless
+indicatedotherwiseinacreditlinetothematerial.Ifmaterialisnot
+includedinthearticle’sCreativeCommonslicenseandyourintended
+useisnotpermittedbystatutoryregulationorexceedsthepermitted
+use,youwillneedtoobtainpermissiondirectlyfromthecopyright
+holder.Toviewacopyofthislicense,visithttp://creativecommons.org/
+licenses/by/4.0/.
+©TheAuthor(s)2023
+NatureCommunications|( 2023)1 4:1315 15

@@ -1,0 +1,799 @@
+The analysis with regards to the expression level of TEs and the enrichment levels of H3K9me2 is similarly flawed. The
+authors investigate the enrichment levels of H3K9me2 of putative OsINO80 “targets”, In addition to the identification of
+“targets” of OsINO80 being unsupported by the data, the selection of the control genes for this analysis is extremely
+problematic in light of the fact that those genes are not H3K9me2 enriched in wild-type plants. The presented data are
+instead consistent with an alternative model in which reduced H3K9me2 levels occur independently of the absence of
+OsINO80 at a particular locus, i.e. an “indirect” effect of the loss of OsINO80. It is also noteworthy that the authors specifically
+emphasize overrepresentation of upregulated TEs, despite the observation that there are 1648 TEs that exhibit decreased
+transcript levels. These data thus suggest a potential role of OsINO80 in derepression of TEs at the heterochromatin regions
+as well as repression – which is easily understood if the observed molecular phenotypes are the result of an indirect effect. 
+The authors also have not provided a sufficient description of their bioinformatic approaches, which results in further
+difficulties in assessing their data. This description needs to be substantially improved both to be able to reproduce their
+data as well as to be able to interpret their findings. For example, insufficient description of the selection criteria of random
+genes and of the selection criteria of significantly differential enriched between controls and OsINO80 targets in each
+pairwise comparison throughout the entire manuscript leads to substantial challenges in interpretation of the data. 
+Additional Comments: 
+1. In line 39, more recent references with regards to the role of chromatin remodelers in eukaryotes should be included. 
+2. In line 43, Willhoft, O. and D. B. Wigley. 2020 reference should be added. 
+3. In line 81, a reference regarding the statement that TEs are ubiquitous in eukaryotes should be provided. 
+4. In the method section, the number of replicates of the ChIP-seq experiment should be specified. 
+5. For the metagene plots, the necessary statistical analysis should be included. 
+6. Bioinformatic pipelines: For all bioinformatic packages, such as ChIPseeker and ChIPpeakAnno as noted in line 441 and
+442, the version number of the packages need to be provided. Given the rapid evolution of bioinformatic packages, missing
+a version number of packages greatly impairs the possibility of reproducing their findings. 
+Reviewer #2 
+(Remarks to the Author) 
+Reviewer report for NCOMMS-23-12834 
+The manuscript submitted by Du, Xie, and Yin et al. presents a thorough characterization of the chromatin remodeler INO80
+in rice. The study reveals that the chromatin localization of rice INO80 can be categorized into three distinct types, each
+enriched with different chromatin features. The authors' investigation into the loss of INO80 highlights an interesting finding;
+despite previous research suggesting a link between INO80 and the histone variant H2A.Z, the authors report that loss of
+INO80 did not result in changes to H2A.Z levels. Instead, the authors observed a decrease in repressive histone marks
+H3K9me2 and H3K27me3, as well as an increase in transposable element (TE) expression. These results suggest that
+INO80 plays a crucial role in suppressing TE transcription and transposition through the promotion of H3K27me3 and
+H3K9me2. 
+Overall, the authors' discovery of the connection between INO80 and repressive histone marks provides novel insights into
+the regulation of TE activity. However, further evidence is necessary to clarify whether INO80 is indeed involved in H2A.Z
+deposition or H2A-H2A.Z exchange. 
+Major points: 
+1. In a previous paper published by the same lab (Li, 2017, JIPB), it was reported that OsINO80 affects H2A.Z enrichment at
+GA biosynthesis genes. Although the previous study was based on Western blot analysis, it is unclear whether these genes
+showed any H2A.Z changes in the ChIP-seq dataset presented in this current study. The authors stated in line 142 that the
+loss of INO80 did not affect H2A.Z deposition. However, in this section, the authors reported 3,034 peaks with increased
+H2A.Z deposition and 2,685 peaks with decreased H2A.Z deposition. So the title of this subsection, "OsINO80 does not
+affect the deposition of H2A.Z," is not accurate. Furthermore, the clear enrichment of INO80 over H2A.Z regions (T1 and T3,
+Fig. 1a) suggests that INO80 is still closely related to H2A.Z in rice. Therefore, it is necessary to further investigate the
+relationship between INO80 and H2A.Z deposition in rice to confirm whether H2A.Z is affected by OsINO80. 
+2. In lines 156-166, current data cannot rule out the possibility that OsINO80 affects gene expression by regulating H2A.Z
+deposition. It is likely that INO80 regulates some genes that have H2A.Z deposition, and that these genes, in turn, regulate
+the expression of other genes that do not have H2A.Z deposition. To test this hypothesis, the authors should first identify
+genes directly bound by INO80, analyze H2A-H2A.Z exchanges at these genes, and investigate any resulting changes in
+gene expression. 
+3. As mentioned in the Introduction, the incorporation or eviction of H2A.Z is influenced by various environmental stimuli,
+particularly by changes in light and temperature. It is possible that the authors did not observe significant changes in H2A.Z
+deposition because INO80-mediated eviction of H2A.Z occurs primarily under stressful conditions, whereas the ChIP-seq
+data used in this study were obtained under normal conditions. Therefore, additional studies should investigate the effects of
+INO80 on H2A.Z deposition under different environmental stresses to fully elucidate the mechanisms of INO80's regulation
+of chromatin dynamics in rice. 
+4. Furthermore, as H2A.Z and H2A are closely related, it would be essential to include data on H2A levels in the osino80
+mutant. These two markers are known to exchange with each other. It would be worthwhile to investigate the effects of
+INO80 on H2A and H2A.Z deposition under different environmental conditions to gain a more comprehensive
+understanding. 
+5. Moreover, the mechanism by which INO80 regulates H3K9me2 deposition remains unclear. As H3K9me2 and
+H3K27me3 are epigenetic marks on H3, it is possible that INO80-mediated H2A-H2A.Z exchange may influence H3 variant
+exchange, leading to alterations in H3 modifications. This possibility should be investigated in this study or discussed further
+in this paper to provide a more comprehensive understanding of the relationship between INO80 and H3K9me2 deposition.
+Additionally, previous studies of Arabidopsis NRP1 proteins also reported the localization of NRP1 over heterochromatin
+regions to avoid the over-accumulation of H2A.Z, which could be another possibility that links INO80 with heterochromatin. 
+Minor points: 
+1. Fig. 1b needs CHG and CHH frequency as well, probably could be put in the supplementary figures. Antagonism between
+CG methylation and H2A.Z has been reported in both animals and plants, and could be used to explain what has been
+observed in T1. 
+2. What is the DNA methylation level changes over T2 peaks? 
+3. L282, please clarify two out of how many TE transpositions were detected. 
+4. What was used as the input control for OsINO80-YFP? Using an empty YFP control instead of DNA input would be more
+appropriate, as antibodies may exhibit non-specific binding. 
+5. Fig. 2a, b, please give the number of genes in the line plot. 
+6. Fig. 2c, please provide line plot of the heatmap to better illustrate the changes in H2A.Z levels. It appears that the center
+regions of the T1 peaks show more white (indicating higher or lower levels of H2A.Z) than the flanking regions in the Log2
+(osino80-2/WT), and this change is not observed in the random control. 
+Version 1: 
+Reviewer comments: 
+Reviewer #1 
+(Remarks to the Author) 
+The authors have included additional data and revised language to address a number of previous concerns in the revised
+manuscript. In particular, inclusion of expression levels of genes linked to H3K27me3 homeostasis is helpful regarding to
+previously proposed alternative hypotheses. In addition, the expanded information regarding statistical methods and the
+bioinformatics pipeline is also useful regarding interpretation and subsequent reproducibility of the results. Despite these
+modifications, the revised manuscript has a number of issues, including the starting biological material and the ensuring
+analysis of the data, that results in the failure to adequately test robust alternative models and thereby leads to substantial
+uncertainty regarding interpretation of presented data. 
+In their response, the authors now include findings regarding the ability of the OsINO80-YFP transgene (overexpressed via a
+ubiquitin promoter) to rescue the phenotype of osino80-/- plants. These data reveal that pUBI-OsINO80-YFP can partially,
+but not fully, rescue growth phenotype of osino80-/- plants (at least as indicated by height of the plant). Given that the
+heterozygous osino80/+ line exhibits several altered growth phenotypes, including internode length, cell length, and
+heading date (Ref 22 Figure 1G, H, and I), the implication is that rice is responsive the level of expression of OsINO80. Yet
+the authors are clearly overexpressing OsINO80 in their transgenic line (a transcript and western analysis would be helpful
+to assess the extent of overexpression). Partial rescue is indeed evidence of some degree of function, but leaves open the
+possibility that any given molecular phenotype may result from inappropriate expression, incomplete function of fusion
+protein, and/or extraneous targeting of overexpressed protein. As a result, the concern previously expressed regarding
+putative “targets” of OsINO80 that are identified in this manuscript still remains, as are the concerns expressed regarding
+many of the “indirect” effects described in the revised manuscript. 
+Although the authors have provided additional data such as specification of “random” gene sets, the analysis of patterns of
+mark enrichments is still problematic. It is instructive in this case to focus on H2A.Z, although similar concerns can be raised
+about other features. There are two classes of H2A.Z enrichment that have been described in plants: enrichment at the +1
+nucleosome that is observed in animals and yeast and enrichment throughout the gene body that is commonly observed in
+plants. The pattern of H2A.Z in class I INO80 enriched genes is reminiscent of H2A.Z enrichment of genes that exhibit
+enrichment of the gene body. Given that genes that exhibit enrichment of H2A.Z at the +1 nucleosome outnumber those that
+exhibit enrichment in the gene body (at least in Arabidopsis), a “random” set of “H2A.Z-enriched” genes is predicted to
+exhibit a distinctly different pattern of H2A.Z enrichment then a set of “random” genes that exhibit H2A.Z-enrichment in gene
+body. In fact, visual analysis of average H2A.Z enrichment in putative INO80 class I targets versus average H2A.Z
+enrichment in “random” targets (Figure 2b and supplementary Figure 2b versus 2c) reveals just such a skew: the “random”
+genes exhibit much greater enrichment of H2A.Z in the 5’ end of the gene, which tend to have different types of properties
+(e.g. lack of H3K27me3, which is another focus of this manuscript). This type of analysis can be challenging to succinctly
+describe, but the bottom line is that existing precedents of previous characterized behavior/relationships of chromatin
+features are not robustly incorporated in this manuscript, with the consequence that it is quite unclear how to interpret the
+observed correlations. It is also particularly striking that the authors do not examine the intersection between altered
+transcript levels and altered H3K27me3 and altered H3K9me2 at specific loci, as these marks are known to be
+anticorrelated with expression. Observation of anticorrelation of these features (H3K27me3/H3K9me3 and transcript level)
+would be consistent with two possibilities: a role for INO80 in the level of the corresponding mark or a role for INO80 in gene
+expression. Those possibilities cannot be distinguished by the current analysis. 
+In short, although additional data has been presented in this revised manuscript, the concerns raised above still impair
+interpretation of the presented observations to the extent that the robustness of these observations is uncertain at best. 
+Additional issues that should be addressed:: 
+1. Line 172-173: The unchanged average enrichment level of H2A.Z at differentially expressed genes is not sufficient to
+conclude that the transcriptional change of DEGs were not caused by the changes of H2A.Z. The correlation between H2A.Z
+enrichment and transcript level at individual locus is required to make such a conclusion. 
+2. Line 402: The amount of starting biological materials for each RNA-seq sample needs to be specified. 
+3. Line 420: The amount of starting biological materials for each ChIP-seq sample needs to be specified. 
+4. Figure 3a: The average read density of all identified peaks of each chromatin feature should be examined to test the
+global level change of selected chromatin features in addition to the examination of OsINO80 targets. 
+Reviewer #2 
+(Remarks to the Author) 
+The resubmitted manuscript by Du et al have adequately addressed most of my comments. I only have few more minor
+comments that may help the clarity of the paper. 
+Line 115, could you specify the number of INO80 homologous genes present in rice? 
+Line 189, perhaps change to "may not be required for"? 
+Lines 309-321: Is there any reported redundancy of INO80 functions in other organisms? 
+Lines 351-352: Are there any interactors involved in H3K27me3 deposition? Or any other studies reporting interaction of
+INO80 with H3K27me3 related proteins? 
+Version 2: 
+Reviewer comments: 
+Reviewer #1 
+(Remarks to the Author) 
+In this revised manuscript, the authors have provided additional information regarding their characterization of OsINO80.
+Although this additional information is welcome, there are still substantial caveats regarding their findings that warrant
+additional clarification in their manuscript. 
+The authors now share data that the transgenic lines overexpress OsINO80 five-fold based on transcript analysis. These
+data must be included in the manuscript so that the reader is aware. Further, the authors now share that at first transgenic
+osino80 lines are not rescued by the OsINO80 transgene (despite being ovexpressed – contrary to their rebuttal statement
+that “less OsINO80 in heterozygous osino80/+ does affect rice growth”). It is unclear how overexpression leads to less
+expression, unless the transgene is expressed in wrong tissues, in which case mistargeting concerns are still relevant. The
+authors are also conflating a wild-type phenotype for transgenic wild-type plants with the absence of mistargeting. They are
+overexpressing a factor that is targeted to chromatin. They have not provided evidence that other factors in the complex are
+limiting with regards to targeting of this overexpressed factor. It is readily conceivable that such mistargeting could lead to a
+chromatin and transcript phenotype that does not perturb the shoot phenotype of the plant. The failure to robustly address
+this caveat in the text continues to be a major concern. In this regard, the authors continue to cite reference 22 as if there are
+data there that establish robust rescue of mutant phenotypes, when such is not the case. This sentence must be deleted and
+a full disclosure of overexpression and generational delay in rescue must be made to the reader. 
+Given the caveats stated above, much of the presented data that follows in the manuscript is suspect, and there are still
+concerns regarding the interpretation of those data. Some major remaining concerns are described below. 
+The supplementary figure 9 does not address the concern that was raised previously. The authors are still not comparing
+like to like. Supplementary Figure 9 should include HH, MH, and etc for non-OsINO80 enriched genes as a comparative
+control (specifically osino80/wt for H2A.Z and H3K27me3). Further, inclusion of this figure does not address the previously
+raised concern that their “random” genes in Figure 2 and elsewhere are in fact not relevant controls. These controls must be
+altered to address the concern regarding relative Z enrichment in putative OsINO80 targets and how they are generated
+must be explicitly stated. 
+In their response, the authors state that “there was average 20-30% decrease of H3K27me3 and H3K9me2 in the osino80-2
+mutant compared to WT, which may not cause significant activation of most of OsINO80 targets”. This response does not
+address the concern that was raised. The concern is that transcript phenotypes are driving chromatin phenotypes. A simple
+intersection of the distinct sets (down in H3K27me3 versus up in transcript as well as down in H3K9me2 versus up in
+transcript) will address this point, and the analysis needs to be presented. The authors should then explicitly address the
+implications of this analysis. On a somewhat related note, an average decrease of 20-30% for which there are not
+appropriate controls (as detailed above) is a bit concerning with regards to interpretation of nature of impact. 
+There are also concerns regarding to the authors’ interpretation of the correlation analysis of altered H2A.Z enrichment and
+altered transcript levels in osino80 plants. A correlation plot as presented is not suitable for the examination of a potential
+non-linear correlation between H2A.Z and transcript levels. Thus as with H3K27me3 and H3K9me3, an intersection
+analysis between altered H2A.Z levels and altered transcript levels in osino80 plants is still very much needed to address
+this point. 
+Reviewer #3 
+(Remarks to the Author) 
+I co-reviewed this manuscript with one of the reviewers who provided the listed reports. This is part of the Nature
+Communications initiative to facilitate training in peer review and to provide appropriate recognition for Early Career
+Researchers who co-review manuscripts. 
+Open Access This Peer Review File is licensed under a Creative Commons Attribution 4.0 International License, which
+permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate
+credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were
+made.
+In cases where reviewers are anonymous, credit should be given to 'Anonymous Referee' and the source.
+The images or other third party material in this Peer Review File are included in the article’s Creative Commons license,
+unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons
+license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain
+permission directly from the copyright holder.
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
+AUTHOR RESPONSES to REVIEWER COMMENTS 
+Reviewer #1 (Remarks to the Author): 
+This manuscript examines the contribution of OsINO80 to the status of several 
+epigenetic marks including H2A.Z, H3K27me3, and H3K9me2 in rice. INO80 is a 
+conserved ATP-dependent chromatin remodeler that plays a critical role in the 
+exchange of H2A.Z in eukaryotes. Numerous studies have shown that H2A.Z plays a 
+critical role in various biological pathways including regulating gene expression via 
+chromatin-based mechanisms. Here, the authors carried out a number of genome-wide 
+analyses including RNA-seq, ChIP-seq, and BS-seq to characterize the contribution of 
+OsINO80 to chromatin-associated features in rice. Although some the results of these 
+analyses are of interest, flaws in both the experimental design and in data analysis 
+substantially cloud interpretation of the resulting findings and fail to preclude simple 
+robust alternative models. 
+Response: We thank Reviewer 1 for helpful comments that have improved our 
+manuscript and led to the inclusion of new data. We have addressed the reviewer's 
+specific comments as presented below.
+The authors attempt to identify the targets of OsINO80 by undertaking ChIP-seq with 
+a transgenic line that overexpresses INO80 fused to YFP. Although a paper describing 
+this construct has previously been published, in neither that paper nor this manuscript 
+are any data presented that this OsINO80 transgene rescues phenotypes associated 
+with loss of INO80 and thus that it is active. As a result, there are no data to directly 
+support the contention that the identified location of this transgene realistically 
+reflects targeting of the endogenous protein. As a result, all putative “targets” of
+OsINO80 identified in this manuscript are highly suspect, which is particularly 
+troubling when coupled with many of the indirect effects observed as described 
+below. 
+Response: In our previously published work (Ref 22), the same construct of 
+PUBI::OsINO80-YFP was introduced into the heterozygous osino80/+ mutant plants, 
+beacause the homozygous osino80-/- mutant, a T-DNA insertion line in the 
+background of japonica-type cultivar “Hwayoung”, is lethal. The transgenic lines
+over-expressing OsINO80-YFP in the homozygous osino80-/- background are liable 
+and display largely normal phenotypes compared to the heterozygous osino80/+, 
+confirming that the expression of OsINO80-YFP can rescue the defects of 
+homozygous osino80-/- and heterozygous osino80/+ mutant plants, thus proving that 
+the YFP-tagged OsINO80 protein is functional as the endogenous protein in planta. 
+We emphasized that YFP-OsINO80 functions as the endogenous OsINO80 protein in 
+our revised manuscript (Lines 115-118, Page 6). For your convenience, we have 
+presented the rescue data (Figure S3 in Li et al., 2016) below (Figure R1). 
+In addition, we have identified new transgenic lines of pUbi::OsINO80-YFP to 
+repeat the OsINO80 ChIP-seq analysis by using the pUbi::YFP transgenic and WT 
+plants as negative controls, and obtained consistent results (Figure 1 and 
+Supplementary figure 1). Thus, the targets of OsINO80 that we identified are reliable 
+by repeatable ChIP-seq analysis using independent PUBI::OsINO80-YFP transgenic 
+lines. 
+Figure R1. Introduction of pUBI::OsINO80-YFP into homozygous osino80-/- largely rescued 
+the defects of osino80-/- and heterozygous osino80/+ mutant rice plants. 
+(A) PCR amplifications from genomic DNA of the indicated genotypes (top) using the 
+indicated primer pairs (right); (B) Overall morphologies of the wild-type ‘Hwayoung’,
+heterozygous osino80/+, and pUBI::OsINO80-YFP/osino80-/-. Bar = 15 cm. 
+With regards to the characterization of the role of OsINO80 in the enrichment levels 
+of histone marks, the authors examine the average enrichment levels for histone 
+marks of interest. In this regard, the authors note the absence of global directional 
+alteration (e.g. gain or loss) of certain epigenetic marks in the absence of OsINO80. 
+Such an observation, however, does not demonstrate that OsINO80 doesn’t contribute
+to the epigenetic feature of interest at individual loci. In particular, there are over 5000 
+genes identified by the authors with altered H2A.Z levels in the absence of OsINO80. 
+As a result, the current bioinformatic analysis suggests a substantial perturbation of 
+H2A.Z homeostasis at numerous loci, albeit not in a preferred direction (increased 
+versus decreased). In addition, due to the previously discussed caveats in 
+identification of OsINO80 “targets”, it is very difficult to conclude if a specific
+observed alteration at a particular locus is a “direct” effect or “indirect” effect of
+OsINO80. These caveats render the authors’ claims on minimal impact of INO80 on
+H2A.Z homeostasis as well as discernment of direct versus indirect roles for INO80 
+extremely suspect. 
+Response: Different from the identical function of SWR1, another member of INO80 
+family chromatin remodeling complexes, in promoting H2A.Z deposition in yeast, 
+animals and plants, the function of INO80 related to H2A.Z is contradictory. Yeast 
+INO80 complex promotes H2A.Z replacement by H2A in vitro, supporting that it 
+promotes H2A.Z eviction (Ref 9). On the contrary, the deletion of INO80 in animal 
+cells and plants results in decrease but not increase in H2A.Z distribution along the 
+genome (Refs 15, 16, 19). Therefore, searching for INO80 target chromatin regions 
+and analyzing H2A.Z change within the INO80 targets are crucial and direct to clarify 
+the role of INO80 related to H2A.Z. In this study, we have a chance to clarify the 
+function of OsIN80 in H2A.Z distribution. We found that the loss of OsINO80 failed 
+to cause a genome-wide change in H2A.Z distribution, and most importantly, the 
+H2A.Z enrichment within OsIN80 targets did not change in the OsINO80 knockdown 
+mutant compared to the WT plants (Figure 2), suggesting that OsIN80 should not 
+function in H2A.Z deposition or eviction in rice. 
+As to the H2A.Z changes at some loci, it could come from the transcriptional 
+changes due to the loss of OsINO80, because the change of transcription itself can 
+affect H2A.Z enrichment, for example, transcription activation is enough to promote 
+H2A.Z eviction (Ref 12). We agree with you that the absence of OsINO80 disrupts 
+H2AZ homeostasis at a set of loci, and we should be careful to make conclusions with 
+“direct” or “indirect”. We have deleted the word “directly” in the conclusion in our 
+revised manuscript (Lines 105-106, Page 6). 
+There are similar concerns regarding the contribution of OsINO80 to H3K27me3 
+homeostasis. In addition to concerns regarding determination of direct versus indirect 
+effects described above, the authors appear to have only considered the alternate 
+hypothesis that the observed general decrease in the enrichment level of H3K27me3 is 
+a result of decreased expression PRC2 components rather than considering the equally 
+robust alternative hypothesis of altered expression other factors linked to H3K27me3 
+homeostasis 
+such 
+as 
+PRC1, 
+LHP1, 
+histone 
+demethylases, 
+and 
+other 
+chromatin-associated factors contributing to the observed H3K27me3 enrichment 
+phenotype. The authors are strongly advised to examine the expression of all of these 
+genes prior to drawing conclusions regarding the “direct” role of OsINO80 (which, as
+has been noted, is not possible with the current data). As a result, the conclusion that 
+“the loss of OsINO80 directly led to a decrease in H3K27me3 deposition” remains
+largely unsupported. 
+Response: Following the reviewer’s suggestion, we examined the transcript levels of
+genes encoding PRC1 subunits (OsLHP1, OsBMI1A, OsBMI1B, OsRING1A.1 and 
+OsRING1A.2), and histone H3K27me3 demethylase JMJ705, the only protein with 
+H3K27me3 demethylation activity in rice, and have added them in the revised 
+Supplementary figure 9a. We found that the transcript levels of the above genes were 
+not significantly changed in the OsINO80 knockdown mutant compared to the WT 
+plants (Supplementary figure 9a). In addition, if the decrease of H3K27me3 in the 
+OsINO80 knockdown mutant was caused by some genes related to H3K27me3 
+establishment, which were misregulated by the loss of OsINO80, the decrease of 
+H3K27me3 should be universal along the genome but not be highly compatible with 
+OsINO80 enrichment.  
+  We have deleted the conclusion“the loss of OsINO80 directly led to a decrease in 
+H3K27me3 deposition” in our revised manuscript (Lines 218-221, Page 11). 
+The analysis with regards to the expression level of TEs and the enrichment levels of 
+H3K9me2 is similarly flawed. The authors investigate the enrichment levels of 
+H3K9me2 of putative OsINO80 “targets”, In addition to the identification of “targets”
+of OsINO80 being unsupported by the data, the selection of the control genes for this 
+analysis is extremely problematic in light of the fact that those genes are not 
+H3K9me2 enriched in wild-type plants. The presented data are instead consistent with 
+an alternative model in which reduced H3K9me2 levels occur independently of the 
+absence of OsINO80 at a particular locus, i.e. an “indirect” effect of the loss of
+OsINO80. It is also noteworthy that the authors specifically emphasize 
+overrepresentation of upregulated TEs, despite the observation that there are 1648 
+TEs that exhibit decreased transcript levels. These data thus suggest a potential role of 
+OsINO80 in derepression of TEs at the heterochromatin regions as well as repression 
+– which is easily understood if the observed molecular phenotypes are the result of an 
+indirect effect. 
+Response: The random peaks selected as control were exactly enriched of H3K9me2 
+but not OsINO80 in the wild-type plants. To confirm our conclusions, we have 
+repeated all the data with different alleles including OsINO80 overexpression and 
+knockdown transgenic lines. Because we keep improving our technology in library 
+construction, we have obtained better data from the repeat experiments. As shown in 
+the revised Figure 4b, and 4d-e, loss of OsINO80 caused a significant decrease of 
+H3K9me2 in peaks enriched of both OsINO80 and H3K9me2, but not in the random 
+peaks enriched of H3K9me2 without OsINO80. 
+We agree with you that the loss of OsINO80 resulted in not only upregulated TEs, 
+but also downregulated TEs. Although TEs can be regulated by different epigenetic 
+mechanisms, many publications support the function of H3K9me2 in TE silencing 
+(Refs 32, 34). Because loss of OsIN80 resulted in H3K9me2 decrease, therefore, we 
+focused on the activated TEs to analyze as a consequence of H3K9me2 decrease. In 
+addition, we found that the upregulated TEs are associated with higher OsINO80 
+enrichment than the downregulated TEs (Figure R2). 
+Figure R2. The upregulated DETs (differentially expressed TEs) with higher OsINO80 
+enrichment than the downregulated ones in the osino80-2 mutant compared to WT.
+The authors also have not provided a sufficient description of their bioinformatic 
+approaches, which results in further difficulties in assessing their data. This 
+description needs to be substantially improved both to be able to reproduce their data 
+as well as to be able to interpret their findings. For example, insufficient description 
+of the selection criteria of random genes and of the selection criteria of significantly 
+differential enriched between controls and OsINO80 targets in each pairwise 
+comparison throughout the entire manuscript leads to substantial challenges in 
+interpretation of the data. 
+Response: We have provided a detailed description of bioinformatic approaches in our 
+revised Methods section to make sure that the readers can easily reproduce our data. We 
+have also described the selection criteria of random genes and the selection criteria of 
+significantly differential enrichment between controls and OsINO80 targets in each 
+pairwise comparison throughout the manuscript. 
+Additional Comments: 
+1. In line 39, more recent references with regards to the role of chromatin remodelers 
+in eukaryotes should be included. 
+Response: More recent references have been included in our revised manuscript (Refs 
+2-4, Lines 39-40, Page 3). 
+2. In line 43, Willhoft, O. and D. B. Wigley. 2020 reference should be added. 
+Response: We have added the reference in our revised manuscript (Lines 44, Page 3).
+3. In line 81, a reference regarding the statement that TEs are ubiquitous in eukaryotes 
+should be provided. 
+Response: We have added the related references in our revised manuscript (Refs 29-30, 
+Lines 82, Page 5).
+4. In the method section, the number of replicates of the ChIP-seq experiment should 
+be specified. 
+Response: The numbers of replicates for different ChIP-seq have been described in our 
+revised method section (Lines 450-454, Page 21-22).
+5. For the metagene plots, the necessary statistical analysis should be included. 
+Response: Done.
+6. Bioinformatic pipelines: For all bioinformatic packages, such as ChIPseeker and 
+ChIPpeakAnno as noted in line 441 and 442, the version number of the packages need 
+to be provided. Given the rapid evolution of bioinformatic packages, missing a 
+version number of packages greatly impairs the possibility of reproducing their 
+findings. 
+Response: Done.
+Reviewer #2 (Remarks to the Author): 
+Reviewer report for NCOMMS-23-12834 
+The manuscript submitted by Du, Xie, and Yin et al. presents a thorough 
+characterization of the chromatin remodeler INO80 in rice. The study reveals that the 
+chromatin localization of rice INO80 can be categorized into three distinct types, each 
+enriched with different chromatin features. The authors' investigation into the loss of 
+INO80 highlights an interesting finding; despite previous research suggesting a link 
+between INO80 and the histone variant H2A.Z, the authors report that loss of INO80 
+did not result in changes to H2A.Z levels. Instead, the authors observed a decrease in 
+repressive histone marks H3K9me2 and H3K27me3, as well as an increase in 
+transposable element (TE) expression. These results suggest that INO80 plays a 
+crucial role in suppressing TE transcription and transposition through the promotion 
+of H3K27me3 and H3K9me2. 
+Overall, the authors' discovery of the connection between INO80 and repressive 
+histone marks provides novel insights into the regulation of TE activity. However, 
+further evidence is necessary to clarify whether INO80 is indeed involved in H2A.Z 
+deposition or H2A-H2A.Z exchange. 
+Response: We thank Reviewer 2 for helpful comments that have improved our 
+manuscript and led to the inclusion of new data. We have addressed the reviewer's 
+specific comments as presented below. 
+Major points: 
+1. In a previous paper published by the same lab (Li, 2017, JIPB), it was reported that 
+OsINO80 affects H2A.Z enrichment at GA biosynthesis genes. Although the previous 
+study was based on Western blot analysis, it is unclear whether these genes showed 
+any H2A.Z changes in the ChIP-seq dataset presented in this current study. The 
+authors stated in line 142 that the loss of INO80 did not affect H2A.Z deposition. 
+However, in this section, the authors reported 3,034 peaks with increased H2A.Z 
+deposition and 2,685 peaks with decreased H2A.Z deposition. So the title of this 
+subsection, "OsINO80 does not affect the deposition of H2A.Z," is not accurate. 
+Furthermore, the clear enrichment of INO80 over H2A.Z regions (T1 and T3, Fig. 1a) 
+suggests that INO80 is still closely related to H2A.Z in rice. Therefore, it is necessary 
+to further investigate the relationship between INO80 and H2A.Z deposition in rice to 
+confirm whether H2A.Z is affected by OsINO80. 
+Response: In our previous work (Li, 2017, JIPB), the ChIP-qPCR analysis showed that 
+H2A.Z enrichments at the chromatin of GA biosynthesis genes CPS1 and GA3ox2 were 
+decreased in the osino80-2 mutant compared to WT, which is consistent with the 
+ChIP-seq data in this current study (Figure R3). 
+We agree with you that the subtitle of "OsINO80 does not affect the deposition of 
+H2A.Z" is not accurate, and we have modified the sentence as “Loss of OsINO80 does 
+not affect the global distribution of H2A.Z” in our revised manuscript (Line 148, Page 
+8). OsINO80 enrichment is indeed compatible with H2A.Z enrichment in rice, but the 
+loss of OsINO80 failed to cause H2A.Z change within OsINO80 targets (revised 
+Figure 2), supporting that OsINO80 does not function in H2A.Z deposition or eviction. 
+And following the reviewer’s suggestion, we further investigated the H2A-H2A.Z 
+exchange within OsINO80 targets.
+Figure R3. ChIP-seq data showing the H2A.Z enrichment at CPS1 and GA3ox2 chromatin in 
+the osino80-2 mutant compared to WT. The dashed lines mark the same levels of H2A.Z 
+enrichment in the two genes.
+2. In lines 156-166, current data cannot rule out the possibility that OsINO80 affects 
+gene expression by regulating H2A.Z deposition. It is likely that INO80 regulates 
+some genes that have H2A.Z deposition, and that these genes, in turn, regulate the 
+expression of other genes that do not have H2A.Z deposition. To test this hypothesis, 
+the authors should first identify genes directly bound by INO80, analyze H2A-H2A.Z 
+exchanges at these genes, and investigate any resulting changes in gene expression. 
+Response: Following the reviewer’s suggestion, we performed H2A ChIP-seq and 
+analyzed the changes of H2A/H2A.Z enrichment at OsINO80-target genes together 
+with their transcript changes in the osino80-2 mutant compared to WT. As shown in the 
+revised Supplementary figure 7 and Figure R4 below, no significant changes in 
+H2A/H2A.Z enrichment and transcript level were found at the genes bound by 
+OsINO80. Instead, we observed a positive correlation between the upregulated genes 
+and the H3K27me3 decrease within the OsINO80 targets (revised Supplementary 
+figure 11c), indicating that OsINO80 is likely to affect gene transcription by 
+H3K27me3 change but not H2A-H2A.Z exchange (Lines 221-225, Page 11). 
+Figure R4. The effect of OsINO80 loss on H2A-H2A.Z exchange and gene transcription. 
+Heatmap showing the changes in H2A/H2A.Z enrichment and gene transcription at OsINO80 
+binding genes in the osino80-2 mutant compared to WT. 
+3. As mentioned in the Introduction, the incorporation or eviction of H2A.Z is 
+influenced by various environmental stimuli, particularly by changes in light and 
+temperature. It is possible that the authors did not observe significant changes in 
+H2A.Z deposition because INO80-mediated eviction of H2A.Z occurs primarily 
+under stressful conditions, whereas the ChIP-seq data used in this study were obtained 
+under normal conditions. Therefore, additional studies should investigate the effects 
+of INO80 on H2A.Z deposition under different environmental stresses to fully 
+elucidate the mechanisms of INO80's regulation of chromatin dynamics in rice.  
+Response: Following the
+reviewer’s
+suggestion,
+we
+further
+investigated
+the
+H2A.Z/H2A distributions under PEG-induced drought stress condition in the 
+osino80-2 mutant and WT rice plants. We found that under drought stress, the loss of 
+OsINO80 did not cause significant changes in H2A.Z/H2A enrichment at the genes 
+bound by OsINO80 as shown in the figure below (Figure R5). We have discussed that 
+further study is required to investigate the function of OsINO80 on H2A.Z deposition 
+under different environmental stresses in the future in our revised discussion (Lines 
+323-324, Page 16). 
+Figure R5. The effect of OsINO80 loss on H2A.Z/H2A enrichment at OsINO80 binding 
+genes and random control genes (n = 3,000) in the osino80-2 mutant compared to WT under 
+drought stress condition.  
+4. Furthermore, as H2A.Z and H2A are closely related, it would be essential to 
+include data on H2A levels in the osino80 mutant. These two markers are known to 
+exchange with each other. It would be worthwhile to investigate the effects of INO80 
+on H2A and H2A.Z deposition under different environmental conditions to gain a 
+more comprehensive understanding. 
+Response: As shown in the above Figures R4 and R5, the ChIP-seq analysis showed 
+that the loss of OsINO80 did not cause significant changes in H2A.Z/H2A enrichment
+at the genes bound by OsINO80 under both normal and drought conditions. Following 
+your suggestion, we have included the ChIP-seq data of H2A distributions in the 
+osino80-2 mutant and WT rice plants in the revised Supplementary figure 7 (Lines 
+182-186, Page 9). 
+5. Moreover, the mechanism by which INO80 regulates H3K9me2 deposition remains 
+unclear. As H3K9me2 and H3K27me3 are epigenetic marks on H3, it is possible that 
+INO80-mediated H2A-H2A.Z exchange may influence H3 variant exchange, leading 
+to alterations in H3 modifications. This possibility should be investigated in this study 
+or discussed further in this paper to provide a more comprehensive understanding of 
+the relationship between INO80 and H3K9me2 deposition. Additionally, previous 
+studies of Arabidopsis NRP1 proteins also reported the localization of NRP1 over 
+heterochromatin regions to avoid the over-accumulation of H2A.Z, which could be 
+another possibility that links INO80 with heterochromatin.  
+Response: As shown in Figure 1a and Figure R6 below, H2A.Z did not enrich within 
+the H3K9me2-enriched OsINO80 targets (T2 peaks), excluding the possibility that 
+OsNO80-mediated H2A.Z change may influence H3K9me2 change. As the 
+relationship between NRP1 and H3K9me2 deposition is not known, we think further 
+investigation is required to discuss the link between NRP1 and INO80.  
+Figure R6. The H2A.Z distributions within H3K9me2-enriched T2 peaks in the osino80-2
+mutant and WT. 
+Minor points: 
+1. Fig. 1b needs CHG and CHH frequency as well, probably could be put in the 
+supplementary figures. Antagonism between CG methylation and H2A.Z has been 
+reported in both animals and plants, and could be used to explain what has been 
+observed in T1. 
+Response: Figure 1b represented the frequency of C or G within the OsINO80 target 
+regions (T1, T2 and T3), but not the frequencies of CG, CHG and CHH. We thank 
+your nice suggestion and have added “which is in line with the anti-correlation 
+between H2A.Z and DNA methylation” in our revised manuscript (Lines 140-141, 
+Page 7). 
+2. What is the DNA methylation level changes over T2 peaks? 
+Response: As shown in the revised Supplementary figure 12b, the DNA methylation 
+levels over T2 peaks did not change significantly in the osino80 mutant compared to 
+WT. 
+3. L282, please clarify two out of how many TE transpositions were detected. 
+Response: We have repeated the DNA-seq and RNA-seq experiments and updated the 
+data in Figure 4. In the revised Figure 4f-g, we have clarified that one out of twelve 
+TE transpositions were detected in our revised manuscript (Line 292, Page 14). 
+4. What was used as the input control for OsINO80-YFP? Using an empty YFP 
+control instead of DNA input would be more appropriate, as antibodies may exhibit 
+non-specific binding. 
+Response: We agree with you! We have used the pUbi::YFP transgenic and WT plants 
+as the controls for OsINO80-YFP ChIP-seq analysis to avoid the non-specific binding 
+of YFP-tag and antibodies (Line 120, Page 6). 
+5. Fig. 2a, b, please give the number of genes in the line plot. 
+Response: Done. 
+6. Fig. 2c, please provide line plot of the heatmap to better illustrate the changes in 
+H2A.Z levels. It appears that the center regions of the T1 peaks show more white 
+(indicating higher or lower levels of H2A.Z) than the flanking regions in the Log2 
+(osino80-2/WT), and this change is not observed in the random control. 
+Response: For Figure 2c, done. We have repeated the H2A.Z ChIP-seq experiments 
+and updated the data in Figure 2. In the revised Figures 2c and 2d, the H2A.Z changes 
+within the T1 OsINO80 targets and random control genes were similarly unchanged. 
+AUTHOR RESPONSES to REVIEWER COMMENTS
+Reviewer #1 (Remarks to the Author):
+The authors have included additional data and revised language to address a number of
+previous concerns in the revised manuscript. In particular, inclusion of expression
+levels of genes linked to H3K27me3 homeostasis is helpful regarding to previously
+proposed alternative hypotheses. In addition, the expanded information regarding
+statistical methods
+and the bioinformatics
+pipeline is also useful regarding
+interpretation and subsequent reproducibility of the results. Despite these modifications,
+the revised manuscript has a number of issues, including the starting biological material
+and the ensuring analysis of the data, that results in the failure to adequately test robust
+alternative models and thereby leads to substantial uncertainty regarding interpretation
+of presented data.
+Response: We thank Reviewer 1 for helpful comments that have improved our
+manuscript and led to the inclusion of new data. We have addressed the reviewer's
+specific comments as presented below.
+In their response, the authors now include findings regarding the ability of the
+OsINO80-YFP transgene (overexpressed via a ubiquitin promoter) to rescue the
+phenotype of osino80-/- plants. These data reveal that pUBI-OsINO80-YFP can
+partially, but not fully, rescue growth phenotype of osino80-/- plants (at least as
+indicated by height of the plant). Given that the heterozygous osino80/+ line exhibits
+several altered growth phenotypes, including internode length, cell length, and heading
+date (Ref 22 Figure 1G, H, and I), the implication is that rice is responsive the level of
+expression of OsINO80. Yet the authors are clearly overexpressing OsINO80 in their
+transgenic line (a transcript and western analysis would be helpful to assess the extent
+of overexpression). Partial rescue is indeed evidence of some degree of function, but
+leaves open the possibility that any given molecular phenotype may result from
+inappropriate expression, incomplete function of fusion protein, and/or extraneous
+targeting of overexpressed protein. As a result, the concern previously expressed
+regarding putative “targets” of OsINO80 that are identified in this manuscript still
+remains, as are the concerns expressed regarding many of the “indirect” effects
+described in the revised manuscript.
+Response: We agree with Reviewer 1 that pUBI::OsINO80-YFP did not fully rescue
+the growth phenotypes of osino80-/- at the first generation of transgenic plants (Figure
+S3 in Li et al., 2016), but for the later generations of pUBI::OsINO80-YFP/osino80-/-,
+the transgenic plants grow normally as the WT control, indicating that less OsINO80 in
+heterozygous osino80/+ does affect rice growth but more OsINO80 does not, probably
+because OsINO80 has to function in the complex and overexpression of OsINO80 alone
+will not result in more functional OsINO80 complex.
+In addition, in this study we used pUBI::OsINO80-YFP/WT but not pUBI::OsINO80-
+YFP/osino80-/- transgenic plants to perform ChIP-seq assay, and pUBI::OsINO80-
+YFP/WT transgenic plants grow normally as the WT control (Fig. R1). Since the
+endogenous OsINO80 protein also exists in the pUBI::OsINO80-YFP/WT transgenic
+plants and the overexpressed OsINO80-YFP has to compete with the endogenous
+OsINO80 to bind to the OsINO80-targets, together with the normal phenotypes of
+pUBI::OsINO80-YFP/WT plants, we think that the OsINO80-targets identified in this
+study should be reliable, even we can never exclude the possibility that the “indirect”
+effects exist because of the technique limitation. We have now included the data below
+in our revised Supplementary Figure 1.
+Figure R1. The phenotypes and OsINO80 transcription of pUBI::OsINO80-YFP transgenic rice
+plants in the wild-type (WT) Nipponbare background. a-b, The phenotypes of the wild-type and
+pUBI::OsINO80-YFP/WT transgenic plants at the seedling stage (a) and bolting stage (b). Scale
+bars, 2.5 cm in a and 20 cm in b. c, The transcript level of OsINO80 in pUBI::OsINO80-YFP/WT
+compared to the wild-type plants.
+Although the authors have provided additional data such as specification of “random”
+gene sets, the analysis of patterns of mark enrichments is still problematic. It is
+instructive in this case to focus on H2A.Z, although similar concerns can be raised about
+other features. There are two classes of H2A.Z enrichment that have been described in
+plants: enrichment at the +1 nucleosome that is observed in animals and yeast and
+enrichment throughout the gene body that is commonly observed in plants. The pattern
+of H2A.Z in class I INO80 enriched genes is reminiscent of H2A.Z enrichment of genes
+that exhibit enrichment of the gene body. Given that genes that exhibit enrichment of
+H2A.Z at the +1 nucleosome outnumber those that exhibit enrichment in the gene body
+(at least in Arabidopsis), a “random” set of “H2A.Z-enriched” genes is predicted to
+exhibit a distinctly different pattern of H2A.Z enrichment then a set of “random” genes
+that exhibit H2A.Z-enrichment in gene body. In fact, visual analysis of average H2A.Z
+enrichment in putative INO80 class I targets versus average H2A.Z enrichment in
+“random” targets (Figure 2b and supplementary Figure 2b versus 2c) reveals just such
+a skew: the “random” genes exhibit much greater enrichment of H2A.Z in the 5’ end of
+the gene, which tend to have different types of properties (e.g. lack of H3K27me3,
+which is another focus of this manuscript). This type of analysis can be challenging to
+succinctly describe, but the bottom line is that existing precedents of previous
+characterized behavior/relationships of chromatin features are not robustly incorporated
+in this manuscript, with the consequence that it is quite unclear how to interpret the
+observed correlations.
+Response: Following your comments, we classified the type I OsINO80 enriched genes
+into nine groups based on the H2A.Z levels at TSS region and gene body region (high
+(H), medium (M), and low (L)). The OsINO80 enriched genes were named with the
+first letter (L, M or H) for the H2A.Z level at the TSS region and the second letter (L,
+M, or H) for the H2A.Z level at the gene body region. As shown in Fig. R2 below, each
+group of OsINO80 enriched genes displayed decreased H3K27me3 level but no
+significant change of H2A.Z enrichment in the osino80-2 mutant compared to WT,
+indicating that H2A.Z enrichment at either TSS region or gene body region did not
+affect H2A.Z change within OsINO80 enriched genes. We have now included the data
+in our revised Supplementary Figure 9 (Lines 187-191, Page 9-10).
+Figure R2. Heatmap showing the occupancies of OsINO80, H2A.Z and H3K27me3 within the
+OsINO80 enriched genes in WT and the changes of H2A.Z and H3K27me3 in the osino80-2 mutant
+compared to WT. The type I OsINO80 targets were categorized into nine groups based on H2A.Z
+enrichment at the TSS and gene body regions in the WT, respectively. Specifically, based on H2A.Z
+occupancy within the TSS region, OsINO80 targets were segregated into three equally categories:
+low (L), medium (M), and high (H); similarly, based on H2A.Z occupancy within the gene body
+region, OsINO80 targets was also divided into three equally categories of low (L), medium (M),
+and high (H). Rows are ordered according to H2A.Z decrease within OsINO80 targets in each group.
+It is also particularly striking that the authors do not examine the intersection between
+altered transcript levels and altered H3K27me3 and altered H3K9me2 at specific loci,
+as these marks are known to be anticorrelated with expression. Observation of
+anticorrelation of these features (H3K27me3/H3K9me3 and transcript level) would be
+consistent with two possibilities: a role for INO80 in the level of the corresponding
+mark or a role for INO80 in gene expression. Those possibilities cannot be
+distinguished by the current analysis.
+Response: We have observed a positive correlation between the decrease in H3K27me3
+within T1 OsINO80 targets and the upregulated genes in the osino80-2 mutant
+(Supplementary Figure 13c, Lines 226-230), and also a positive correlation between the
+decrease in H3K9me2 within T2 OsINO80 targets and the up-regulated TEs in the
+osino80-2 mutant (Supplementary Figure 17, Lines 283-286), which is consistent with
+the repressive function of H3K27me3 and H3K9me2. It is difficult to present the
+intersection between altered transcript level and altered level of H3K27me3 or
+H3K9me2 at individual locus, because there was average 20-30% decrease of
+H3K27me3 and H3K9me2 in the osino80-2 mutant compared to WT, which may not
+cause significant activation of most of OsINO80 targets.
+Based on data shown in Supplementary Figure 13a-b, OsINO80 enriched at lowly
+expressed genes, but the transcription of these genes was not significantly changed in
+the osino80-2 mutant compared to WT, suggesting that the repressive function of
+OsINO80 may depend on its function to promote H3K27me3 and H3K9me2
+establishment.
+In short, although additional data has been presented in this revised manuscript, the
+concerns raised above still impair interpretation of the presented observations to the
+extent that the robustness of these observations is uncertain at best.
+Additional issues that should be addressed:
+1. Line 172-173: The unchanged average enrichment level of H2A.Z at differentially
+expressed genes is not sufficient to conclude that the transcriptional change of DEGs
+were not caused by the changes of H2A.Z. The correlation between H2A.Z enrichment
+and transcript level at individual locus is required to make such a conclusion.
+Response: Following your suggestion, we used the scatter plot to present the change of
+H2A.Z enrichment on each of differentially expressed genes (DEGs) (Fig. R3).
+Consistent with our conclusion, no significant correlation was found between change
+of H2A.Z enrichment and change of transcript level at individual locus of DEGs in
+osino80-2 compared to WT. We have now included the result in our revised
+Supplementary Figure 7c.
+Figure R3. Pearson correlation scatter plot showing the correlation between change of H2A.Z
+enrichment and change of transcript level at individual locus of differentially expressed genes
+(DEGs) in the osino80-2 mutant compared to the wild-type plants.
+2. Line 402: The amount of starting biological materials for each RNA-seq sample
+needs to be specified.
+Response: We have added the amount of starting biological materials for each RNA-
+seq sample in our revised method section (Lines 417, Page 20).
+3. Line 420: The amount of starting biological materials for each ChIP-seq sample
+needs to be specified.
+Response: The amount of starting biological materials for each ChIP-seq sample has
+been described in our revised method section (Lines 435-436, Page 21).
+4. Figure 3a: The average read density of all identified peaks of each chromatin feature
+should be examined to test the global level change of selected chromatin features in
+addition to the examination of OsINO80 targets.
+Response: Following your suggestion, we have added the average read density of
+selected chromatin feature on the corresponding identified peaks in the osino80-2
+mutant and WT in our revised Supplementary Figure 10b.
+Reviewer #2 (Remarks to the Author):
+The resubmitted manuscript by Du et al have adequately addressed most of my
+comments. I only have few more minor comments that may help the clarity of the paper.
+Response: We thank Reviewer 2 for helpful comments to improve our manuscript.
+Line 115, could you specify the number of INO80 homologous genes present in rice?
+Response: We have specified that OsINO80 is the sole gene encoding Chromatin-
+remodeling ATPase INO80 in rice in our revised manuscript.
+Line 189, perhaps change to "may not be required for"?
+Response: Done.
+Lines 309-321: Is there any reported redundancy of INO80 functions in other organisms?
+Response: We did not find any reported redundancy of INO80 functions in other
+organisms.
+Lines 351-352: Are there any interactors involved in H3K27me3 deposition? Or any
+other studies reporting interaction of INO80 with H3K27me3 related proteins?
+Response: We did not find any proteins related to H3K27me3 from the AP-MS data of
+Ref 25. In mouse, INO80 was reported to interact with SUZ12, the core subunit of
+PRC2 complex, to promote H3K27me3 establishment (Lines 339-341 of Discussion
+section).
+AUTHOR RESPONSES to REVIEWER COMMENTS
+Reviewer #1 (Remarks to the Author):
+In this revised manuscript, the authors have provided additional information regarding
+their characterization of OsINO80. Although this additional information is welcome,
+there are still substantial caveats regarding their findings that warrant additional
+clarification in their manuscript.
+The authors now share data that the transgenic lines overexpress OsINO80 five-fold
+based on transcript analysis. These data must be included in the manuscript so that the
+reader is aware. Further, the authors now share that at first transgenic osino80 lines are
+not rescued by the OsINO80 transgene (despite being ovexpressed – contrary to their
+rebuttal statement that “less OsINO80 in heterozygous osino80/+ does affect rice
+growth”). It is unclear how overexpression leads to less expression, unless the transgene
+is expressed in wrong tissues, in which case mistargeting concerns are still relevant.
+The authors are also conflating a wild-type phenotype for transgenic wild-type plants
+with the absence of mistargeting. They are overexpressing a factor that is targeted to
+chromatin. They have not provided evidence that other factors in the complex are
+limiting with regards to targeting of this overexpressed factor. It is readily conceivable
+that such mistargeting could lead to a chromatin and transcript phenotype that does not
+perturb the shoot phenotype of the plant. The failure to robustly address this caveat in
+the text continues to be a major concern. In this regard, the authors continue to cite
+reference 22 as if there are data there that establish robust rescue of mutant phenotypes,
+when such is not the case. This sentence must be deleted and a full disclosure of
+overexpression and generational delay in rescue must be made to the reader.
+Response: Following Reviewer 1’s comments, we have clarified in the result part that
+“we performed a ChIP-seq analysis by using pUBI::OsINO80-YFP transgenic rice
+plants in WT with a nearly five-fold overexpression of OsINO80” in our revised
+manuscript (Page 7, Lines122-123).
+In reference 22, we have reported that over-expression of OsINO80-YFP in the
+homozygous osino80-/- background rescued the lethal phenotype of homozygous
+osino80-/-, and the transgenic plants displayed largely normal phenotypes similar to
+WT compared to the heterozygous osino80/+ plants. Following Reviewer 1’s
+comments, we emphasized that “introduction of OsINO80-YFP can rescue the lethal
+phenotype and partially rescue the growth defects of the homozygous osino80-/- rice
+plants at the T1 generation, and restorethe transgenic plants to the wild-type phenotypes
+in the subsequent generations” in our revised manuscript (Page 6, Lines116-119).
+Given the caveats stated above, much of the presented data that follows in the
+manuscript is suspect, and there are still concerns regarding the interpretation of those
+data. Some major remaining concerns are described below.
+The supplementary figure 9 does not address the concern that was raised previously.
+The authors are still not comparing like to like. Supplementary Figure 9 should include
+HH, MH, and etc for non-OsINO80 enriched genes as a comparative control
+(specifically osino80/wt for H2A.Z and H3K27me3). Further, inclusion of this figure
+does not address the previously raised concern that their “random” genes in Figure 2
+and elsewhere are in fact not relevant controls. These controls must be altered to address
+the concern regarding relative Z enrichment in putative OsINO80 targets and how they
+are generated must be explicitly stated.
+Response: Following Reviewer 1’s suggestion, we have included non-OsINO80
+enriched genes as random controls for all nine distinct groups of T1 OsINO80-target
+genes (revised Supplementary Figure 9b).
+For like-to-like comparison, we selected a subset of T1 OsINO80 targets (excluding
+HH, MH, and LH genes in Supplementary figure 9a) and named them as Partial T1
+OsINO80-target genes, which showed a similar H2A.Z distribution as the random non-
+OsINO80 enriched control genes (revised Supplementary figure 9c). Consistent with
+Figure 2, loss of OsINO80 did not cause obvious H2A.Z changes within Partial T1
+OsINO80-target
+genes
+in
+the osino80-2
+mutant
+compared
+to
+WT
+(revised
+Supplementary figure 9d, e).
+In their response, the authors state that “there was average 20-30% decrease of
+H3K27me3 and H3K9me2 in the osino80-2 mutant compared to WT, which may not
+cause significant activation of most of OsINO80 targets”. This response does not
+address the concern that was raised. The concern is that transcript phenotypes are
+driving chromatin phenotypes. A simple intersection of the distinct sets (down in
+H3K27me3 versus up in transcript as well as down in H3K9me2 versus up in transcript)
+will address this point, and the analysis needs to be presented. The authors should then
+explicitly address the implications of this analysis. On a somewhat related note, an
+average decrease of 20-30% for which there are not appropriate controls (as detailed
+above) is a bit concerning with regards to interpretation of nature of impact.
+There are also concerns regarding to the authors’ interpretation of the correlation
+analysis of altered H2A.Z enrichment and altered transcript levels in osino80 plants. A
+correlation plot as presented is not suitable for the examination of a potential non-linear
+correlation between H2A.Z and transcript levels. Thus as with H3K27me3 and
+H3K9me3, an intersection analysis between altered H2A.Z levels and altered transcript
+levels in osino80 plants is still very much needed to address this point.
+Response: Our enrichment analysis revealed a positive correlation between
+H3K27me3 decrease (within T1 OsINO80 targets) and gene up-regulation in the
+osino80-2 mutant (Supplementary Figure 13c), and H3K9me2 decrease (within T2
+OsINO80 targets) showed a positive correlation with TE up-regulation in the osino80-
+2 mutant (Supplementary Figure 17).
+At the genome-wide level, there was about 20-30% decrease of H3K27me3 in the
+osino80-2 mutant compared to WT, but there are still a subset of T1 OsINO80 targets
+with significant decrease of H3K27me3, and we chose those with 1.5-fold decreased
+H3K27me3 for analysis (Supplementary Figure 13c).
+Following Reviewer 1’s suggestion, we analyzed the changes of H2A.Z and gene
+transcription in osino80-2 mutant (revised Supplementary Figure 7b, c), and we have
+also performed enrichment analysis to address the correlation between altered H2A.Z
+levels and altered transcript levels in osino80-2 compared to WT (revised
+Supplementary Figure 7d, e; Page 9, Lines175-180). Different from H3K27me3, both
+increased and decreased H2A.Z levels were significantly associated with different
+subsets of up-regulated genes, and increased H2A.Z levels were only significantly
+associated with down-regulated genes in osino80-2 mutant (revised Supplementary
+Figure 7d, e; Page 9, Lines180-183).
+Reviewer #3 (Remarks to the Author):
+I co-reviewed this manuscript with one of the reviewers who provided the listed reports.
+This is part of the Nature Communications initiative to facilitate training in peer review
+and to provide appropriate recognition for Early Career Researchers who co-review
+manuscripts.
+Response: We thank Reviewer 3 for co-reviewing our manuscript.

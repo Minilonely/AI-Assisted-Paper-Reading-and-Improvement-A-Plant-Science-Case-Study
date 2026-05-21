@@ -1,0 +1,3002 @@
+=== Page 1 ===
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Transposable elements orchestrate
+subgenome-convergent and -divergent
+transcription in common wheat
+Yuyun Zhang1,2,3,11, Zijuan Li1,2,3,11, Jinyi Liu1,2,11, Yu’e Zhang
+2,4,11, Luhuan Ye1,2,11,
+Yuan Peng1,2,5, Haoyu Wang1,6, Huishan Diao3, Yu Ma1,2,5, Meiyue Wang3,
+Yilin Xie1,2, Tengfei Tang1,6, Yili Zhuang1,2, Wan Teng2,4, Yiping Tong2,4,
+Wenli Zhang
+7, Zhaobo Lang1,2,5,8
+, Yongbiao Xue
+2,4,9,10
+&
+Yijing Zhang
+3
+The success of common wheat as a global staple crop was largely attributed to
+its genomic diversity and redundancy due to the merge of different genomes,
+giving rise to the major question how subgenome-divergent and -convergent
+transcription is mediated and harmonized in a single cell. Here, we create a
+catalog of genome-wide transcription factor-binding sites (TFBSs) to assemble
+a common wheat regulatory network on an unprecedented scale. A signiﬁcant
+proportion of subgenome-divergent TFBSs are derived from differential
+expansions of particular transposable elements (TEs) in diploid progenitors,
+which contribute to subgenome-divergent transcription. Whereas
+subgenome-convergent transcription is associated with balanced TF binding
+at loci derived from TE expansions before diploid divergence. These TFBSs
+have retained in parallel during evolution of each diploid, despite extensive
+unbalanced turnover of the ﬂanking TEs. Thus, the differential evolutionary
+selection of paleo- and neo-TEs contribute to subgenome-convergent and
+-divergent regulation in common wheat, highlighting the inﬂuence of TE
+repertory plasticity on transcriptional plasticity in polyploid.
+Polyploidy is a major factor driving plant evolution and speciation,
+which is particularly prevalent in plants1–4. Polyploids demonstrated
+increased adaptability and plasticity compared with their progenitors
+in evolution. This has been attributed to the diversity and synergy
+among different subgenomes3,5–7, raising the major question about
+how subgenome-divergent and -convergent regulation is achieved and
+harmonized in polyploids.
+Common wheat (Triticum aestivum, 6x = AABBDD) contains three
+sets of different genomes which underwent diverge-and-merge spe-
+ciation events (Fig. 1a)8. The diploid progenitors of the three sub-
+genomes diverged from a common ancestor about ﬁve million years
+ago9, resulting in highly diversiﬁed intergenic regions with a near-
+complete turnover of transposable elements (TEs)10. Two successive
+polyploidization events occurred ~0.8 million years ago and 9000 years
+ago, which retained the genomic diversity of these diploid progenitors7.
+Subgenome diversity and the buffering effects of polyploidy were
+proposed to be major factors that contributed to the high plasticity of
+common wheat5,7. Further domestication lead to the development of
+common wheat as a staple crop cultivated worldwide.
+The large intergenic regions of common wheat harbor abundant
+regulatory elements (REs) encoding regulatory information that
+determines the temporal and spatial speciﬁcity of genes11–13. The
+associated variations affect a wide range of agronomic traits14–17.
+Intergenic variation of REs across subgenomes may help explain the
+fact
+that
+the
+expression
+of
+30%
+of
+wheat
+homoeologs
+is
+unbalanced12,13,18. However, it remains unclear how RE diversity across
+subgenomes is speciﬁcally interpreted to dictate subgenome-biased
+transcription. TEs are a rich source of REs as reported in both
+Received: 7 April 2022
+Accepted: 15 October 2022
+Check for updates
+A full list of afﬁliations appears at the end of the paper.
+e-mail: zblang@cemps.ac.cn; ybxue@genetics.ac.cn; zhangyijing@fudan.edu.cn
+Nature Communications|   (2022) 13:6940 
+1
+1234567890():,;
+1234567890():,;
+
+
+=== Page 2 ===
+animals19–21 and plants22–27. Near-complete TE turnover was detected in
+intergenic regions of common wheat across subgenomes. To what
+extent subgenome-diversiﬁed TEs contributed to subgenome-biased
+transcription is unclear. Furthermore, despite the highly diverse
+intergenic regions, earlier researches revealed the extensive balanced
+expression of homoeologs throughout development18,28, raising an
+additional question regarding how this evolutionary constraint on
+transcriptional regulation was achieved. The speciﬁc recognition and
+binding of transcription factors (TFs) to REs is a primary mechanism by
+which cells interpret genomic features29. Elucidating the extent to
+which TF binding differs across subgenomes as well as the global
+relationship between TF binding and subgenome variations in REs is
+critical for addressing the above-mentioned issues.
+In this work, we assemble a common wheat regulatory network
+comprising connections among 189 TFs and 3,714,431 REs, which
+help enhance the understanding of wheat regulatory mechanisms.
+By leveraging phylogenetic strategies to study the evolution of the
+regulatory map, we not only detect lineage-speciﬁc TE expansions and
+exaptations for subgenome-divergent transcriptional regulation, but
+also track diploid parallel selection on transcription factor-binding
+sites (TFBSs) derived from ancient TE expansions. Our ﬁndings con-
+nect the dynamic death and birth of TEs to regulatory evolution in
+common wheat, demonstrating that the plasticity of TE repertoires
+potentially inﬂuence polyploid plasticity.
+Results
+Genome-wide proﬁling of TFBSs in common wheat
+We cloned 189 TFs from 30 families, of which 107 were highly
+expressed TFs and 82 were functionally annotated TFs or hub TFs in
+the co-expression network (Supplementary Data 1). Each clone was
+veriﬁed by full-length cDNA sequencing to conﬁrm a lack of chimeric
+fragments from homoeologs. Next, a DAP-seq analysis30 was per-
+formed to characterize the genome-wide binding of these TFs, which
+were classiﬁed according to whether the canonical binding motif was
+de novo identiﬁed or enriched in a given TF peak list. This analysis
+resulted in 45 high-, 47 median-, and 97 low-conﬁdence TF datasets
+(HC, MC, and LC, respectively) (Fig. 1b and Supplementary Fig. 1). All
+DAP-seq data and peak ﬁles were deposited in GEO database [https://
+www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192815].
+The
+HC
+and MC TFs were used for the subsequent analysis. The DAP-seq suc-
+cess rate, represented by the fraction of HC TFs for each TF family,
+varied among TF families. More speciﬁcally, the AP2, MYB, and B3 TF
+families had high, median, and low success rates, respectively (Fig. 1c).
+The binding for the TF families with low success rates likely requires
+co-factors. All data were visualized using a customized genome
+browser
+(http://bioinfo.sibs.ac.cn/dap-seq_CS_jbrowse/).
+Transcrip-
+tion factors from the same family generally had similar binding proﬁles
+(Fig. 1d). The binding of homoeologous TFs was largely similar across
+subgenomes (enlarged heatmap in Fig. 1d), implying that the binding
+speciﬁcity is likely dependent on RE sequences.
+The TFBSs are not randomly distributed throughout the gen-
+ome, with regions containing 42,332 binding sites designated as high-
+occupancy target (HOT) regions31,32. The high regulatory activities of
+HOT regions were reﬂected by the relatively high levels of chromatin
+openness characterized by a DNase I hypersensitive site (DHS) and
+H3K9ac activity typical of active promoters and enhancers in
+wheat11,33 as well as the conservation across four wheat species with
+different polyploidy levels (see Methods) (Fig. 2a). Additionally, 53%
+of the HOT regions had sequences in syntenic regions that were
+conserved in three subgenomes (Fig. 2b). Most of these sequences
+were in gene-proximal regions (Fig. 2c). By comparing HOT regions
+with higher-order chromatin structures, we determined that HOT
+regions were preferentially localized to topologically associating
+domain (TAD) boundaries (Fig. 2d). Figure 2e presents the genomic
+features of one subgenome-conserved HOT region. Although the
+local chromatin structure varied substantially across subgenomes,
+HOT regions were still preferentially localized to TAD boundaries.
+Previous research indicated TADs are formed via promoter–enhancer
+linkages mediated by co-opted REs34. In the current study, the con-
+siderable enrichment of HOT regions in TAD boundaries implies that
+a high TF occupancy may be associated with TAD formation. Alter-
+natively, the chromatin architecture in TAD boundaries may help
+facilitate TF occupation.
+On the basis of this regulatory information, a directed regulatory
+network was constructed (Supplementary Fig. 2), with the TF-target
+gene pairs listed in Supplementary Data 2. To demonstrate the func-
+tional implication of the binding of TFs, we integrated co-expression
+proﬁles derived from 200 transcriptomic datasets, resulting in eight
+modules with connections among 34 TFs and 8937 genes. To char-
+acterize the functions of these modules, we screened for enriched
+Gene Ontology (GO) terms using GOMAP35. The functionally annotated
+groups are summarized in Fig. 2f and Supplementary Fig. 3. A module
+comprising TFs and targeted genes potentially involved in photo-
+synthesis is presented in Fig. 2g (zoomed in on the right). The module
+consists of thoroughly describes TFs and other factors related to the
+photoperiod and photosynthesis, including Dof, Ppd1, and Elf336.
+Homoeologous TFs generally have similar target genes. This directed
+regulatory map allowed us to explore how polyploidy is regulated and
+the associated effects on evolution.
+Expansion of TFBSs in common wheat
+To compare the RE architecture across subgenomes, HC TFBSs were
+divided according to their sequence conservation among sub-
+genomes (Fig. 3a). Subgenome-homologous regions were detected
+on the basis of a reciprocal alignment, with syntenic (homoeologous)
+and non-syntenic regions calculated separately (see Methods). On
+average, 44% of the TFBSs were localized in subgenome-speciﬁc
+regions (i.e., unalignable to the other two subgenomes), indicating
+pervasive asymmetric subgenome regulation. To examine the diver-
+sity in the functions of the genes regulated by subgenome-convergent
+and -divergent TFBSs, we searched for the over-represented GOMAP
+terms associated with genes preferentially containing subgenome-
+homoeologous and -speciﬁc TFBSs, respectively. The most enriched
+GO term among the genes with homoeologous TFBSs was membrane
+architecture (Fig. 3b), whereas genes with subgenome-divergent
+TFBSs were mostly related to defense, with sequences that varied
+among wheat species (Fig. 3c). Thus, subgenome-divergent environ-
+mental adaptation is likely mediated by subgenome-divergent reg-
+ulatory circuits.
+We next examined the origin of subgenome-divergent TF binding.
+For each TF, the TFBSs localized to subgenome-speciﬁc regions were
+included in a pair-wise sequence comparison for each subgenome to
+identify TFBS pairs with similar sequences. A Circos plot (Fig. 3d)
+connecting bHLH-1A-1-binding sites with highly similar sequences
+within each subgenome was constructed. These sites were revealed to
+be much more abundant in wheat than in Arabidopsis thaliana. The
+pair-wise sequence distance distributions of TFBSs within subgenome-
+speciﬁc regions were determined for all TFs (Fig. 3e and Supplemen-
+tary Fig. 4). Clearly, almost all TFBS regions underwent at least one
+expansion event during evolution, as reﬂected by the apparent peak(s)
+indicating the sequence similarity among a number of TFBSs. This is in
+contrast with the results of other thoroughly investigated model
+plants, including A. thaliana and Oryza sativa (Fig. 3d, e and Supple-
+mentary Fig. 4).
+Different TE families contribute to subgenome-speciﬁc TFBSs
+More than 80% of the TFBSs with high pair-wise sequence similarities
+were detected in transposable elements (TEs) (Supplementary Fig. 5),
+whereas <40% of the TFBSs without high pair-wise sequence simila-
+rities were localized in TEs. Given the high abundance of TEs and
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+2
+
+
+=== Page 3 ===
+repeats (~85%) in wheat genome, their expansion with built-in reg-
+ulatory copies may quickly alter cognate TF binding patterns as
+reported in both plants and animals21,24,27,37,38. By overlapping with TEs,
+we detected 50–60% of the subgenome-speciﬁc TFBSs in TEs (Sup-
+plementary Fig. 6). The high sequence conservation and active epi-
+genetic signature of TE-embedded TFBS indicated their functional
+relevance (Supplementary Fig. 7). 19,196 (11%) of TFBS with high
+chromatin accessibility reﬂected by seedlings DHS were embedded in
+TEs, representing highly active binding sites in vivo (Fig. 4a). TE-
+embedded TFBS without DHS may be active in response to speciﬁc
+developmental or external cues. An alternative but not mutually
+exclusive speculation is that TE-embedded TFBS evolved to promote
+TE propagation, which predisposed them to be co-opted for host gene
+regulation21. However, the contribution of TE-embedded TFBS to TE
+transcription under normal conditions may be limited, given the
+comparable transcription between TEs contributing to TFBS and TEs
+Einkorn wheat
+(AA)
+?
+(BB)
+Diploid ancestor
+Emmer, macaroni, wheat, etc. 
+(AABB)
+Goat grasses 
+(DD)
+(AABBDD)
+Diploid
+14 chromosomes
+Diploids
+14 chromosomes
+Tetraploids
+28 chromosomes
+Hexaploids
+42 chromosomes
+a
+AP2
+NAC
+bZIP
+GARP
+HB
+bHLH
+C2C2
+C2H2
+MYB
+Trihelix
+EIL
+HSF
+SBP
+10
+7
+5
+5
+5
+2
+2
+2
+2
+2
+1
+1
+1
+c
+d
+correlation
+B3
+MADS
+C2H2
+HB
+LOB
+C3H
+BES1 C2C2
+GRAS
+GRF
+bHLH
+GARPPLATZ SBP
+Tify
+DBP
+LIM
+TUB
+WRKY
+Alfin
+bZIPDBB
+NAC
+NF-YB
+15
+11
+7
+7
+7
+5
+4
+4
+4
+4
+3
+3
+3
+3
+3
+2
+2
+2
+2
+1
+1
+1
+1
+1
+1
+RWP
+AP2−DREB−1A−1
+AP2−DREB−1B−1
+AP2−DREB−1D−1
+AP2−ERF−6D−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1
+AP2−DREB−2D−1
+AP2−DREB−5B−3
+NAC−6D−1
+NAC−6A−1
+NAC−6B−1
+GARP−G2−5B−3
+GARP−G2−2A−1
+GARP−G2−2B−1
+GARP−G2−4A−1
+GARP−G2−4D−2
+AP2−DREB−1A−1
+AP2−DREB−1B−1
+AP2−DREB−1D−1
+AP2−ERF−6D−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1
+AP2−DREB−2D−1
+AP2−DREB−5B−3
+NAC−6D−1
+NAC−6A−1
+NAC−6B−1
+GARP−G2−5B−3
+GARP−G2−2A−1
+GARP−G2−2B−1
+GARP−G2−4A−1
+GARP−G2−4D−2
+Family
+AP2
+bHLH
+bZIP
+C2C2
+C2H2
+EIL
+GARP
+HB
+HSF
+MYB
+NAC
+SBP
+Trihelix
+WRKY
+−0.2
+0
+0.2
+0.4
+0.6
+0.8
+1
+AP2
+NAC
+GARP
+MYB
+HB
+AP2
+C2C2
+NAC
+MYB
+bHLH
+NAC
+HB
+NAC
+bZIP
+bHLH
+homologous TFs
+HC (45 TFs)
+MC (47 TFs)
+LC (97 TFs)
+Common wheat
+MYB
+AP2
+NAC
+bHLH
+bZIP
+C2C2 HB
+GARP
+WRKY
+13
+8
+8
+7
+5
+2
+2
+1
+1
+b
+Quality Control
+Bead  +  Halo-Tag
+TF
+TF binding site
+library
+①Highly expressed genes
+②Reported functional genes in common 
+    wheat or other model plants
+③Hub regulatory genes
+189 TFs in wheat
+T.aestivum
+O.sativa A.thaliana
+Functional Genes
+TF Homologs
+① High confidence (HC): 
+    with canonical motif de novo identified
+② Median confidence (MC): 
+    with canonical motif enriched
+③ Low confidence (LC):
+    canonical motif not identified
+DAP-seq
+Fig. 1 | Genome-wide binding of wheat transcription factors. a Evolution of
+domesticated wheats (modiﬁed from ref. 8). b Schematic of the experimental
+design and ﬁltering steps. c Tree map illustrating the fraction of transcription
+factor (TF) families deﬁned as high-conﬁdence (HC; canonical motif de novo
+identiﬁed from the TF peak list), median-conﬁdence (MC; canonical motif enriched
+in the TF peak list), and low-conﬁdence (LC; canonical motif not enriched in the TF
+peak list) families. d Clustering of TF binding correlations according to the
+occurrence of DAP-seq peaks. The genome is divided into consecutive 2 kb bins.
+For each TF, bins are binarized, indicating the presence or absence of TFBSs, which
+are used to calculate the Pearson correlation coefﬁcient. The heatmap of the
+clustering of AP2, NAC, and GARP family TF binding correlations is enlarged on the
+right. Dashed boxes represent the homologous TFs in the heatmap, encompassing
+three sets of homoeologous genes. The homoeologous relationships of 189 TFs are
+listed in Supplementary Data 3. Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+3
+
+
+=== Page 4 ===
+a
+0.22
+0.24
+0.26
+0.28
+−5k
+center
+5k
+conservation
+across wheat species
+b
+d
+0
+1
+2
+3
+TAD−b
+TAD−i
+nonTAD
+enrichment
+HOT
+non−HOT
+TAD−b TAD−i
+nonTAD
+0.002
+0.003
+0.004
+−5k
+center
+5k
+DH density
+0.000
+0.005
+0.010
+0.015
+0.020
+−5k
+center
+5k
+H3K9ac density
+≥12(HOT)
+4~7
+8~11
+1~3
+0
+1A
+0
+150
+300
+450
+1B
+0
+150
+300
+450
+600
+1D
+0
+150
+300
+450
+2A
+0
+150
+300
+450
+600
+750
+2B
+0
+150
+300
+450
+600
+750
+2D
+0
+150
+300
+450
+600
+3A
+0
+150
+300
+450
+600
+750
+3B
+0
+150
+300
+450
+600
+750
+3D
+0
+150
+300
+450
+600
+4A
+0
+150
+300
+450
+600
+4B
+0
+0
+5
+1
+300
+450
+600
+4D
+0
+150
+300
+450
+5A
+0
+150
+300
+450
+600
+5B
+0
+150
+300
+450
+600
+5D
+0
+150
+300
+450
+6A
+0
+150
+300
+450
+600
+6B
+0
+150
+300
+450
+600
+6D
+0
+150
+300
+450
+7A
+0
+150
+300
+450
+600
+7B
+0
+150
+300
+450
+600
+750
+7D
+0
+150
+300
+450
+600
+0.00
+0.25
+0.50
+0.75
+1.00
+0
+125kb
+250kb
+Cumulative fraction
+HOT
+non−HOT
+gene
+HOT
+non-HOT
+c
+min
+max
+RLC_famc1.1
+RLC_famc1.2
+[0 - 3.23]
+[0 - 2.97]
+[0 - 3.76]
+[0 - 0.30]
+[0 - 1.04]
+[0 - 0.44]
+[0 - 1.64]
+[0 - 1.39]
+[0 - 0.46]
+[0 - 1.14]
+[0 - 2.42]
+[0 - 0.41]
+[0 - 2.00]
+[0 - 2.00]
+[0 - 2.00]
+[0 - 1.00]
+[0 - 0.68]
+[0 - 0.68]
+[0 - 0.68]
+[0 - 0.26]
+RLC_famc1.4 RLG_famc13
+RLC_famc1.4 RLG_famc5.4
+TAD
+conservation
+HOT TFBS
+Gene
+TE
+AP2-DREB-1A-1
+AP2-DREB-1B-1
+AP2-DREB-1D-1
+AP2-DREB-2D-1
+AP2-DREB-5B-3
+AP2-RAV-4B-1
+GARP-G2-2A-1
+GARP-G2-2B-1
+GARP-G2-4D-2
+GARP-G2-5B-3
+bZIP-3A-1
+MYB-7A-3
+NAC-6A-1
+NAC-6B-1
+NAC-6D-1
+Halo
+H3K27me3
+H3K4me3
+H3K9ac
+DNase-seq
+TraesCS1D02G213700
+TraesCS1B02G224300
+TraesCS1A02G210400
+A
+B
+D
+chr1A: 370-375M
+chr1B: 399-404M
+chr1D: 295-300M
+TAD
+conservation
+HOT TFBS
+gene
+TPPG
+0.0
+0.2
+0.4
+0.6
+HOT
+non−HOT
+fraction of TFBS
+specific
+homoeo3
+e
+Module3
+Peroxidase activity
+Response to abiotic stimulus
+Module2
+Response to abiotic stress
+Nutrient reservoir activity
+GARP-G2-5B-3
+HB-HD-ZIP-6A-2
+AP2-DREB-5B-3
+HB-HD-ZIP-6B-2
+NAC-3A-1
+Module7
+Cuticle development
+Response to hormone
+MYB-7A-3
+Module8
+Flowering
+Module6
+Response to wounding
+Ethylene biosynthetic process
+Module5
+Defense response
+Plasmodesma
+NAC-6D-1
+Module4
+Nucleosome assembly
+GARP-G2-4D-2
+AP2-DREB-2D-1
+C2C2-Dof-4A-1 C2C2-Dof-4D-1
+GARP-G2-2A-1
+GARP-G2-2B-1
+NAC-6B-1
+EIL-4D-1
+NAC-2D-6
+Module1
+Photosystem-related
+TFBS-target & Co-expression & Positive-regulate
+Only Co-expression
+C2C2-Dof-4A-1
+GARP-G2-2A-1
+GARP-G2-2B-1
+C2C2-Dof-4D-1
+TaVRT-2
+PPD-A1
+PPD-D1
+PPD-U1
+PPD-U2
+TaELF3-D1
+f
+g
+distance to TSS
+Fig. 2 | Chromosomal features of the regulatory circuit. a TFBSs were grouped
+according to the number of bound TFs. For each group, the average chromatin
+openness characterized by the DNase I hypersensitive site (DHS), the regulatory
+element activity characterized by the H3K9ac read density, and the sequence
+conservation across four wheat species with different ploidy levels are presented
+(see Methods). The average signal densities and conservation scores are indicated
+at a 100-bp resolution within a 10-kb window centered on the merged TFBS cen-
+ters. Merged TFBSs with more than 12 binding sites were deﬁned as high-
+occupancy target (HOT) regions. b Fractions of HOT and non-HOT regions over-
+lapping subgenome-homoeologous regions and subgenome-speciﬁc regions,
+which were deﬁned on the basis of the reciprocal alignment across subgenomes
+(see Methods). c Outer: Circos plot presenting the genomic distribution of gene
+density as well as HOT and non-HOT regions. Inner: cumulative fractions of the
+distance between a gene transcription start site and HOT regions or non-HOT
+regions. d Enrichment of HOT and non-HOT regions in the topologically
+associating domain (TAD) boundaries (TAD-b), TAD internal regions (TAD-i), and
+non-TAD regions, which are illustrated above the bar plot, with the fraction of TAD-
+b, TAD-i, and non-TAD in the genome as the background, respectively. e Genomic
+tracks illustrating the targeting of the triad gene TPPG by a subset of TFs. The TAD
+regions, conservation scores across wheat species with different ploidy levels, TE
+locations, TF binding proﬁles, and the typical regulatory epigenetic marks,
+including H3K27me3, H3K4me3, and H3K9ac, are shown. The TPPG promoters are
+located in subgenome-homoeologous HOT regions and the TAD boundary.
+f Regulatory circuit integrating information from the TF-target pairs and co-
+expression modules. Node colors represent different co-expression modules.
+Circle and diamond nodes represent high- or median-conﬁdence TFs and non-TFs,
+respectively. g Enlarged image of nodes. Lines with arrows represent targeted and
+positive co-expression relationships between TF and genes. Lines without arrows
+represent co-expression between TF and genes. Source data are provided as a
+Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+4
+
+
+=== Page 5 ===
+A
+B
+D
+0
+0.25
+0.5
+0.75
+1.0 0
+0.25
+0.5
+0.75
+1.0 0
+0.25
+0.5
+0.75
+1.0
+genome
+mergeTFBS
+NAC−7A−1
+GARP−G2−4A−1
+Trihelix−2B−1
+HB−PHD−6A−1
+HB−HD−ZIP−6B−2
+NAC−6A−1
+NAC−6B−1
+GARP−G2−2A−1
+HB−HD−ZIP−6A−2
+GARP−G2−2B−1
+NAC−6D−1
+GARP−G2−5B−3
+HB−HD−ZIP−6A−1
+GARP−G2−4D−2
+bZIP−2A−3
+MYB−7A−3
+C2H2−2A−1
+C2C2−Dof−4D−1
+C2C2−Dof−4A−1
+HSF−U
+Trihelix−2A−1
+bZIP−7A−1
+C2H2−3A−1
+MYB−2A−2
+NAC−3A−1
+HB−HD−ZIP−2A−2
+bZIP−5B−3
+bHLH−7D−2
+NAC−2D−6
+bZIP−3A−2
+AP2−RAV−4B−1
+bZIP−3A−1
+NAC−7D−2
+EIL−4D−1
+bHLH−1A−1
+SBP−7B−2
+AP2−DREB−1A−1
+AP2−DREB−5B−3
+AP2−DREB−2D−1
+AP2−DREB−1D−1
+AP2−DREB−1B−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1
+AP2−ERF−6D−1
+AP2−ERF−4B−2
+fraction of TFBS
+homoeo3
+homo3−nonsyn
+homo2
+specific
+a
+0
+20
+40
+CC:chloroplast
+BP:purine_ribonucleoside_catabolic_process
+BP:anatomical_structure_formation_involved_in_morphogenesis
+BP:epidermal_cell_differentiation
+BP:response_to_water_deprivation
+BP:regulation_of_multicellular_organismal_development
+BP:abscisic_acid−activated_signaling_pathway
+BP:regulation_of_meristem_growth
+CC:vacuolar_membrane
+CC:plasma_membrane
+0.0
+0.5
+1.0
+1.5
+enrichment
+MF:naringenin−chalcone_synthase_activity
+BP:cellular_biosynthetic_process
+BP:signal_transduction
+BP:cellular_process
+BP:multicellular_organism_development
+MF:protein_kinase_activity
+BP:protein_phosphorylation
+BP:response_to_biotic_stimulus
+BP:defense_response
+MF:ADP_binding
+0
+20
+40
+60
+0.0
+0.5
+1.0
+1.5
+enrichment
+subgenome-specific TFBS targets
+subgenome-homoeo3 TFBS targets
+b
+0.00
+0.25
+0.50
+0.75
+homoeo3
+specific
+all genes
+conservation
+across wheat species
+c
+1A
+0
+150
+300
+450
+2A
+0
+150
+300
+450
+600
+750
+3A
+0
+150
+300
+450
+600
+750
+4A
+0
+150
+300
+450
+600
+5A
+0
+150
+300
+450
+600
+6A
+0
+150
+300
+450
+600
+7A
+0
+150
+300
+450
+600
+1B
+0
+150
+300
+450
+600
+2B
+0
+150
+300
+450
+600
+750
+3B
+0
+150
+300
+450
+600
+750
+4B
+0
+150
+0
+0
+3
+450
+600
+5B
+0
+150
+300
+450
+600
+6B
+0
+150
+300
+450
+600
+7B
+0
+150
+300
+450
+600
+750
+1D
+0
+150
+300
+450
+2D
+0
+150
+300
+450
+600
+3D
+0
+150
+300
+450
+600
+4D
+0
+150
+300
+450
+5D
+0
+150
+300
+450
+6D
+0
+150
+300
+450
+7D
+0
+150
+300
+450
+600
+1
+0
+15
+30
+2
+0
+15
+3
+0
+15
+4
+0
+15
+5
+0
+15
+A-A
+B-B
+D-D
+Arabidopsis thaliana
+A specific
+B specific
+D specific
+Arabidopsis thaliana
+d
+e
+GARP−G2−5B−3
+HB−HD−ZIP−6A−1
+Trihelix−2B−1
+GARP−G2−2A−1
+GARP−G2−2B−1
+GARP−G2−4D−2
+C2C2−Dof−4A−1
+C2C2−Dof−4D−1
+EIL−4D−1
+bHLH−1A−1
+bZIP−3A−2
+bZIP−5B−3
+0
+20
+40
+0
+20
+40
+0
+20
+40
+0
+100
+200
+300
+400
+0
+100
+200
+300
+400
+500
+0
+50
+100
+150
+0
+500
+1000
+1500
+2000
+0
+100
+200
+300
+400
+0
+500
+1000
+1500
+0
+50
+100
+150
+200
+250
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+0
+250
+500
+750
+1000
+0
+30
+60
+90
+120
+0
+100
+200
+300
+K2P distance
+# TFBS pairs
+A−A
+B−B
+D−D
+Arabidopsis thaliana
+Oryza sativa
+-log10(P value)
+Fig. 3 | Common wheat TFBSs underwent one or more round(s) of expansion.
+a Fraction of TFBSs in subgenome-homologous regions as determined by the
+reciprocal alignment across subgenomes. Homoeologou regions syntenic across
+three subgenomes were deﬁned as homoeo3. b Most enriched GO terms for the
+subgenome-homoeologous and -speciﬁc TFBS-biased targeted genes ranked
+according to the enrichment P value determined by two-tailed Fisher’s exact test.
+The upper and lower bars represent high enrichment for subgenome-speciﬁc and
+-homoeologous TFBS targets, respectively. c Box plot showing the distribution of
+the conservation scores for subgenome-homoeologous (n = 8140) and -speciﬁc
+(n = 14,540) TFBS target genes and all genes (genes in the chrUn were removed,
+n = 105,200) across four wheat species with different ploidy levels. Horizontal lines
+in boxplots show median, hinges show interquartile range (IQR), whiskers show
+1.5 × IQR, points beyond 1.5 × IQR past hinge are shown. d Circos plots showing
+subgenome-speciﬁc bHLH-1A-1 TFBS pairs with high sequence similarity (BLASTN
+E-value <1e-30, identity >70%, and query coverage >70%) within each subgenome;
+the homolog bHLH28 in Arabidopsis thaliana is shown as a control. For each TF
+peak set, 400 peaks were randomly selected. e Sequence distance distribution
+between subgenome-speciﬁc TFBSs within each subgenome of CS and those of the
+corresponding TFs in Arabidopsis thaliana (gray line) and Oryza sativa (light blue
+line). The distance was calculated on the basis of the number of substitutions per
+100 bases using the Kimura two-parameter (K2P) model79. According to this model,
+transitions (purine–purine and pyrimidine–pyrimidine) are more likely than
+transversions (purine–pyrimidine). Gaps are ignored. Source data are provided as a
+Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+5
+
+
+=== Page 6 ===
+without TFBS (Supplementary Fig. 8). Regardless of the evolutionary
+forces driving the retention of TE-embedded TFBS, the large repertoire
+of subgenome-diversiﬁed TEs provides a rich source of TF occupancy
+for further evolutionary selection. Identifying these TE-derived TFBSs
+provided a useful resource for further validating the regulatory effects
+of TEs in common wheat.
+We next traced the expansion of TEs that contributed to TFBSs. TE
+families preferentially enriched among TFBSs present in only one
+A
+B
+D
+0.0
+0.1
+0.2
+0.0
+0.1
+0.2
+0.0
+0.1
+0.2
+mergeTFBS
+HB−PHD−6A−1
+NAC−6A−1
+NAC−6B−1
+GARP−G2−2A−1
+GARP−G2−2B−1
+NAC−6D−1
+GARP−G2−5B−3
+HB−HD−ZIP−6A−1
+GARP−G2−4D−2
+bZIP−2A−3
+MYB−7A−3
+C2H2−2A−1
+C2C2−Dof−4D−1
+C2C2−Dof−4A−1
+HSF−U
+Trihelix−2A−1
+C2H2−3A−1
+bZIP−5B−3
+bZIP−3A−2
+AP2−RAV−4B−1
+bZIP−3A−1
+bHLH−1A−1
+SBP−7B−2
+AP2−DREB−1A−1
+AP2−DREB−5B−3
+AP2−DREB−2D−1
+AP2−DREB−1D−1
+AP2−DREB−1B−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1
+AP2−ERF−6D−1
+AP2−ERF−4B−2
+fraction of wDHS TE−embedded TFBS
+homoeo3
+specific
+a
+RLG_ famc13
+RLG_ famc7.1
+RLG_ famc7.3
+RLC_ famc1.4
+RLG_ famc13
+RLG_ famc20
+RLC_ famc1.4
+RLG_ famc13
+D specific
+B specific
+A specific
+0.0
+0.1
+0.2
+0.3
+0
+10
+20
+0
+10
+20
+0
+10
+20
+fraction of TE−embedded TFBS
+enrichment
+# TFBS
+< 100
+100~200
+200~500
+>500
+b
+RLC_famc1.4
+RLG_famc13
+RLG_famc7.3
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+A
+B
+D
+c
+background
+RLG_famc13
+RLG_famc7.3
+0
+1
+2
+3
+4
+5
+insertion age (MYa)
+d
+e
+f
+RLG_famc7.3
+RLG_famc13
+TFBS
+A B D
+TFBS
+A B D
+branch
+A
+B
+D
+p = 0.026
+p < 2.2e-16
+density
+Fig. 4 | Speciﬁc TE families contribute to subgenome-speciﬁc TFBS expansion.
+a Fraction of subgenome-homoeologous and -speciﬁc TFBSs embedded in TEs
+within open chromatin regions characterized by DHS. The TFs with more than 100
+subgenome-homoeologous and -speciﬁc TFBSs within the DHS are presented.
+b Enriched TE subfamilies harboring subgenome-speciﬁc TFBSs, with the fraction
+of each TE subfamily across the genome as the background. c Relative abundance
+of TE subfamilies across subgenomes. The most enriched TEs in Fig. 4b are high-
+lighted. d, Dendrogram presenting the sequence similarity of the full-length
+RLG_famc7.3 members. e Dendrogram presenting the sequence similarity of the
+full-length RLG_famc13 members. f. Age distribution of TEs enriched in the TFBSs
+determined according to the sequence similarity of the LTR at both ends. We
+corrected the K2P distance distribution by using the known evolutionary history as
+a reference: age = distance/(2× mutation rate), with a mutation rate of 1.3 × 10−8 as
+previously described10. The two-tailed Wilcoxon signed-rank test was used to
+compare the LTR distance of different groups. Source data are provided as a Source
+Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+6
+
+
+=== Page 7 ===
+subgenome were detected. RLG_famc7.3 contributed a signiﬁcant
+proportion of the subgenome A-speciﬁc TFBSs, whereas RLG_famc13
+contributed to the divergent TFBSs in all three subgenomes (Fig. 4b, c).
+Similar results were obtained when using replicated data (Supple-
+mentary Fig. 9). These ﬁndings reﬂected the considerable plasticity of
+the regulatory framework shaped by TE-embedded TFBSs. The lineage-
+speciﬁc clustering of RLG_famc7.3 and RLG_famc13 was detected on
+the basis of the evolutionary tree, indicating speciﬁc expansions in
+different diploid progenitors (Fig. 4d, e). By using full-length LTRs to
+date the expansion events, we demonstrated that the recent expan-
+sions of both RLG families occurred after the divergence from the
+common diploid ancestor (~5 million years ago) (Fig. 4f).
+Effect of the unbalanced TF binding on target gene transcription
+To characterize the regulatory consequences of subgenome-balanced
+and -unbalanced TF binding, we focused on gene-proximal TFBSs.
+Recent transcriptomic data indicated that at least 30% of subgenome-
+conserved triad genes (1:1:1 correspondence across three sub-
+genomes) exhibit unbalanced expression18, which is likely coordinated
+by RE sequence contexts and epigenetic modiﬁcations12. To clarify this
+divergent regulation, we quantitatively partitioned TFBSs in triad
+promoters according to subgenome binding preference, and exam-
+ined the expression of their target genes (Fig. 5a and Methods). The
+AP2 occupancy proﬁle was stable across subgenomes, whereas the
+binding of GARP and NAC TFs were highly diverse (Fig. 5b, c). The
+subgenome-unbalanced binding of triads was consistent with the
+subgenome-unbalanced expression of these genes (Fig. 5d). Although
+not all of the differences in cis-regulatory sequences and transcription
+are associated with functional changes, possibly because of evolu-
+tionary drift39, this diversity results in substantial raw genetic material
+for later uses, including the much later adaptations to environmental
+changes, as proposed by the ‘radiation lag-time’ hypothesis, which
+explains the observed delay between ancient polyploidization events
+and functional consequences2,40.
+Balanced transcription mediated by parallel TFBS retention
+within asymmetrically decayed TEs
+We further evaluated the impact of TEs on subgenome-balanced and
+-unbalanced TF bindings to triad promoters. Balanced and unbalanced
+TFBSs largely have similar fractions overlapping with TEs, with slightly
+higher ratios for balanced TFBSs (Fig. 6a, b). For triads with TE-
+embedded TFBSs in at least one promoter, more than 90% of both
+balanced and unbalanced TF binding was associated with TEs inserted
+in only one subgenome (Fig. 6c). It is unclear why the balanced TF
+occupancy is accompanied by the unbalanced contribution of TEs
+across triad promoters. We postulated that because of the long evo-
+lutionary history of TEs in wheat, there are many TE relics in the gen-
+ome, which need to be considered when characterizing the dynamic
+effect of TE proliferations10,27. Accordingly, we searched for degener-
+ated TE (dTE)-derived TFBS in triad promoters (Supplementary
+Fig. 10). For each triad with TE-derived TFBS in at least one promoter,
+the TE sequence was compared to promoter(s) of other gene(s)
+belonging to the same triad. The corresponding alignable promoter
+regions without canonical TE structures were deﬁned as dTEs (Fig. 6d).
+When TEs and dTEs were considered together, the fraction of balanced
+triads with TE- and dTE-embedded TFBSs in all three triad members
+increased substantially (Fig. 6e, the orange box). For unbalanced
+triads, the contribution of dTEs to TFBSs was limited (Fig. 6e, the blue
+box). As a control, TEs contributed to TFBS from one triad promoter
+was compared to promoters of different triads without canonical TE
+structure. For each TF, 1000 permutation tests were conducted, and
+almost no alignable region was detected using the same cutoff as
+above (Supplementary Fig. 11). Furthermore, when comparing dTE-
+embedded TFBS with corresponding TE-embedded TFBS, ~90% TFBS
+sequences were highly consistent, suggesting a common origin
+(Fig. 6f). Similar results were obtained when using DHS data reﬂecting
+in vivo binding activity, and were also supported by replicated data
+(Supplementary Fig. 12 and Supplementary Fig. 13). Thus, a consider-
+able fraction of the balanced TFBSs derived from TEs may have
+degenerated, retaining only binding sites during evolution.
+The biological importance of these dTE-derived TFBSs is sup-
+ported by their high conservation across wheat species with different
+ploidy levels, i.e. diploid and tetraploid progenitors. However, the
+ﬂanking TE sequences are highly diverse (Fig. 6g-j). Consistent with
+this result, the epigenetic proﬁles were indicative of active chromatin
+architecture at the dTE-derived TFBS but much less active in sur-
+rounding regions (Fig. 6j). This is an intriguing ﬁnding suggesting that
+a signiﬁcant proportion of the TFBSs derived from anciently expanded
+TEs experienced parallel selection in each diploid lineage after diver-
+gence, whereas the ﬂanking TE sequences were affected by relaxed
+selection or diversifying selection, resulting in unbalanced decay.
+Furthermore, by using DHS data to analyze the effect of TEs on RE
+activity and transcription, the speciﬁc evolutionary constraint on TE-
+derived REs and the apparent association between balanced RE activity
+and balanced expression were also detected (Fig. 6k, l). These results
+reﬂect the evolutionary effects of TE remnants on subgenome-
+convergent transcriptional regulation.
+Paleo-expansion of RLC_famc1.4 dominates TE-derived sub-
+genome-convergent TFBS
+Both RLC_famc1.4 and degenerated RLC_famc1.4 were highly enriched
+among the balanced TFBSs across triad promoters (Fig. 7a), account-
+ing for 23% of the balanced TE-derived TFBSs. Notably, the ancient
+expansions of almost all TF families proﬁled herein were associated
+with ampliﬁcation of RLC_famc1.4. A mixture of RLC_famc1.4 TEs from
+three subfamilies was detected in the phylogenetic tree (Fig. 7b),
+indicating most RLC_famc1.4 TEs may have been derived from the
+common ancestor of the diploid progenitors. To further trace the
+occurrence of RLC_famc1.4 expansion, we analyzed RLC_famc1.4 from
+Triticeae species, including Secale cereale (rye) and Hordeum vulgare
+(barley). The Kimura two-parameter (K2P) distances reﬂecting the
+genetic distance of RLC_famc1.4 between species were calculated. The
+distribution of the K2P distances between wheat subgenomes and
+between wheat and rye shared a peak centered on a similar K2P dis-
+tance, suggesting that a paleo-expansion of RLC_famc1.4 occurred
+prior to the divergence of wheat and rye (Fig. 7c). In contrast, there
+were
+no
+common
+K2P
+distance
+peaks
+for
+RLG_famc7.3
+and
+RLG_famc13, indicative of a lineage-speciﬁc expansion of these two
+subfamilies. The analysis of DHS data, which reﬂect chromatin open-
+ness and activity in vivo, also indicated that RLC_famc1.4 is the most
+enriched TE family for DHSs derived from both TE and dTE (Fig. 7d, e).
+Why this speciﬁc TE family dominates the TFBS exaptation in gene-
+proximal regions is an interesting issue. The possible mechanisms are
+discussed in the following section.
+Discussion
+Cistrome maps for common wheat are a valuable resource for evalu-
+ating the integrated interactions of cis- and trans-factors that deter-
+mine regulatory speciﬁcity. We revealed that diverse evolutionary
+forces acted on the paleo- and neo-TE-derived TFBSs, which mediate
+subgenome-divergent and -convergent TF binding, with distinct and
+synergistic regulatory consequences for the evolution of poly-
+ploids (Fig. 8).
+Multiple TFBS expansion events were detected in wheat, but not
+in other model plants, including A. thaliana and O. sativa (Fig. 3d, e).
+This ﬁnding may be attributed to the active expansion of retro-
+elements involving built-in TFBSs in wheat. The TE-embedded TFBS
+expansion events that occurred before and after the divergence of the
+diploid progenitors contributed to subgenome-common and -diver-
+gent TFBS expansion events, respectively, reﬂecting the importance of
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+7
+
+
+=== Page 8 ===
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+A
+B
+D
+0
+500
+1000
+1500
+2000
+2500
+# triplets
+0
+250
+500
+750
+# triplets
+a
+0.00
+0.25
+0.50
+0.75
+1.00
+AP2−ERF−4B−2
+AP2−ERF−6D−1
+AP2−ERF−6A−1
+AP2−ERF−5B−2
+AP2−DREB−1B−1
+AP2−DREB−1D−1
+AP2−DREB−2D−1
+AP2−DREB−5B−3
+AP2−DREB−1A−1
+SBP−7B−2
+bHLH−1A−1
+EIL−4D−1
+NAC−7D−2
+bZIP−3A−1
+AP2−RAV−4B−1
+bZIP−3A−2
+NAC−2D−6
+bHLH−7D−2
+bZIP−5B−3
+HB−HD−ZIP−2A−2
+NAC−3A−1
+MYB−2A−2
+C2H2−3A−1
+bZIP−7A−1
+Trihelix−2A−1
+HSF−U
+C2C2−Dof−4A−1
+C2C2−Dof−4D−1
+C2H2−2A−1
+MYB−7A−3
+bZIP−2A−3
+GARP−G2−4D−2
+HB−HD−ZIP−6A−1
+GARP−G2−5B−3
+NAC−6D−1
+GARP−G2−2B−1
+HB−HD−ZIP−6A−2
+GARP−G2−2A−1
+NAC−6B−1
+NAC−6A−1
+HB−HD−ZIP−6B−2
+HB−PHD−6A−1
+Trihelix−2B−1
+GARP−G2−4A−1
+NAC−7A−1
+fraction of triplet
+balance (ABD)
+unbalance-2 (AB/AD/BD)
+unbalance-1 (A/B/D)
+balance
+A/B/D
+AB/BD/AD
+TFAS proportion
+AP2-ERF-6D-1
+GARP-G2-2A-1
+c
+A
+B
+D
+A
+B
+D
+d
+b
+expression divergence
+regulatory divergence
+low
+high
+low
+high
+low
+high
+p=6.06e-8
+p=6.57e-5
+p=2.29e-5
+A-B
+B-D
+A-D
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+Fig. 5 | Quantitative association between subgenome-biased TF binding and
+expression. a Illustration of the quantitative divergence of TF binding in the pro-
+moters of triad genes. The relative binding of AP2-ERF-6D-1 is presented. Orange
+dots represent the balanced regulatory pattern. Blue and gray dots represent the
+unbalanced regulatory pattern. b Fraction of balanced and unbalanced TF binding
+in the promoters of triad genes (1:1:1 correspondence across subgenomes). c Bar
+plot presenting the results of the quantitative analysis of the balanced and unba-
+lanced binding of AP2-ERF-6D-1 and NAC-6A-1. d Correlation of subgenome-biased
+binding and expression. Homoeologous gene pairs were grouped according to the
+regulatory divergence, which was calculated as the sum of the binding of all TFs |
+log2(fold-change)| in the promoter regions. The expression divergence was calcu-
+lated as the |log2(fold-change)| of two orthologous genes. The two-tailed Wilcoxon
+signed-rank test was used to compare expression divergence between subgenomes
+A and B (n = 8412), B and D (n = 6658), A and D (n = 8561), respectively. Horizontal
+lines in boxplots show median, hinges show IQR, whiskers show 1.5 × IQR, points
+beyond 1.5 × IQR past hinge are shown. Source data are provided as a Source
+Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+8
+
+
+=== Page 9 ===
+TE domestication for subgenome regulatory conservation and inno-
+vation. TEs contributed to TFBS were preferentially restricted to a
+limited number of TE families. RLC_famc1.4 expansions in common
+ancestor were associated with a signiﬁcant fraction of the subgenome-
+homologous TFBS expansions (Fig. 7). Whereas RLG_famc7.3 spread-
+ings unique to certain subgenome may have resulted in subgenome-
+divergent regulation (Fig. 4). This is analogous to the human-speciﬁc
+dispersion of Alu elements, which participated in various human-
+speciﬁc regulatory events (e.g., conferring enhancer elements and
+modulating higher-order chromatin structures)41. Thus, TEs have sig-
+niﬁcantly and continuously rewired wheat regulatory circuits. Follow-
+ing polyploidizations, trans-acting factors acquired additional suites of
+0.0
+0.2
+0.4
+0.6
+0.0
+0.2
+0.4
+0.6
+AP2−ERF−4B−2
+AP2−ERF−6D−1
+AP2−ERF−6A−1
+AP2−ERF−5B−2
+AP2−DREB−1B−1
+AP2−DREB−1D−1
+AP2−DREB−2D−1
+AP2−DREB−5B−3
+AP2−DREB−1A−1
+SBP−7B−2
+bHLH−1A−1
+EIL−4D−1
+bZIP−3A−1
+AP2−RAV−4B−1
+bZIP−3A−2
+bZIP−5B−3
+C2H2−3A−1
+Trihelix−2A−1
+HSF−U
+C2C2−Dof−4A−1
+C2C2−Dof−4D−1
+C2H2−2A−1
+MYB−7A−3
+bZIP−2A−3
+GARP−G2−4D−2
+HB−HD−ZIP−6A−1
+GARP−G2−5B−3
+NAC−6D−1
+GARP−G2−2B−1
+HB−HD−ZIP−6A−2
+GARP−G2−2A−1
+NAC−6B−1
+NAC−6A−1
+HB−HD−ZIP−6B−2
+HB−PHD−6A−1
+GARP−G2−4A−1
+fraction of triad
+fraction of triad
+balance
+unbalance
+0.00
+0.25
+0.50
+0.75
+1.00
+3
+2
+1
+fraction of triad
+balance
+unbalance
+TE-TFBS distribution
+in subgenome
+0.00
+0.25
+0.50
+0.75
+1.00
+3
+2
+1
+fraction of triad
+balance
+unbalance
+TE-TFBS and dTE
+distribution in subgenome
+a
+b
+c
+e
+f
+0.00
+0.25
+0.50
+0.75
+1.00
+similar
+different
+fraction of triad
+d
+definition of dTE
+TE-TFBS
+TE
+BLAST
+triad
+TE-TFBS
+TE
+triad
+dTE
+dTE
+dTE-TFBS
+dTE-TFBS
+5 kb
+A
+B
+D
+A
+B
+D
+TE-TFBS and dTE-TFBS
+with similar sequence
+dTE
+triad
+TE
+dTE
+A
+B
+D
+[0.3 - 0.85]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 0.15]
+[0 - 1.00]
+[0 - 1.00]
+[0 - 1.00]
+[-1.00 ~ 1.00]
+[-1.00 ~ 1.00]
+[-1.00 ~ 1.00]
+URE: urea hydrolase
+TraesCS5A02G484200-TraesCS5B02G497700-TraesCS5D02G497800
+gene
+TE
+dTE
+conservation
+AP2-DREB-1A-1
+AP2-DREB-1B-1
+AP2-DREB-1D-1
+AP2-DREB-2D-1
+DERB motif
+AP2-ERF-5B-2
+ERF motif
+DH
+H3K4me3
+H3K9ac
+H3K27me3
+mCG
+mCHG
+mCHH
+TSSup5kb
+TFBS-A
+TFBS-B
+TFBS-D
+RLC_famc1.4
+g
+A
+B
+D
+sequence alignment of TSS upstream 5 kb from ABD
+gap
+TFBS
+identity: low
+high
+sequence alignment of TFBS from ABD
+DREB motif
+ERF motif
+ERF motif
+ERF motif
+ERF motif
+ERF motif
+ERF motif
+DREB motif
+0.2
+0.3
+0.4
+0.5
+0.6
+−2kb
+center
++2kb
+CG ratio
+0.35
+0.40
+0.45
+−2kb
+center
++2kb
+conservation score
+conservation
+across wheat species
+0.02
+0.03
+0.04
+−2kb
+center
++2kb
+DH density
+0.10
+0.15
+0.20
+0.25
+−2kb
+center
++2kb
+H3K9ac density
+0.05
+0.10
+0.15
+0.20
+−2kb
+center
++2kb
+CHG ratio
+0.01
+0.02
+0.03
+−2kb
+center
++2kb
+CHH ratio
+DH
+H3K9ac
+CG
+CHG
+CHH
+dTE-TFBS
+nonTE
+j
+h
+i
+k
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+A−B
+A−D
+B−D
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+DH divergence
+expression divergence
+TE- and dTE-DHS
+expression distance
+DH distance
+TE- and dTE-DHS
+p=2.19e-5
+p=0.0096 p=0.0054
+p=0.013
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+20
+40
+60
+80
+100
+A
+B
+D
+DH proportion
+DH distance to balance
+high
+low
+distance
+GTTGGGGACGAAGAGCTCAGACTCCCGACACGCGCGAAGGGCCCGGCGGCG
+CCTCGCCTGATGCGGC
+GTTGGGGACGAAGAGCTCAGACTCCCGACACGCGCGAAGGGCCCGGCGGCG
+CCTCGCCTGATGCGGC
+GTTGGGGACGAAGAGCTCAGACTCCCGACACGCGCGGAGGGCCCGGCGGCGCCTCCTCGCCTGATGCGGC
+CACGCGGCGGCGGTCGCCCGCGACGGACGAGCGGCGAGCGGTCCTCCTCTGGTCCATGGCGTCGACGGGG
+CACGCGGCGGCGGTCGCCCGCGGCGGACGAGCGGCGGGCGGTCCTCCTCTGGTCCATGGCGTCGGCGGGG
+CACGCGGCGGCGGTCGCCCGCGGCGGACGAGCGGCGCGCGGTCCTCCTCTGGTCCATGGCGTCGGCGGGG
+CGCTGGAGCTGGACGGCGGCGCGGCAGAGGGGGCAGGTCGGCGAGGCGGGCGAGCTGCGGACCCACTCGT
+CGCGGGGGCTGGACGGCGGCGCGGCAGAGGGGGCAGGTCGGCGAGGCGGGCGAGCTGCGGACCCACTCGT
+CGCGGGAGCTGTACGGCGGCGCGGCAGAGGGGGCAGGTCGGCGAGGCGGGCGAGCTGCGGACCCACTCGT
+CGATGCAGGTCATGTGGAACCTGTGCCTGCACGCCAGCTGGGCCTCGGCCATGGGGACGATGGCGCAGAG
+CGATGCAGGTGGCGTGGAACCTGTGCCTGCACGCCAGCTGGGCCTCGGCCCTGGGGACGATGGCGCAGAG
+CGATGCAGGTGGCGTGGAACCTGTGCCTGCACGCCAGCTGGGCCTCGGCCCTGGGGACGATGGCGCAGAG
+GCAGACGATGCAGTCAGC
+GGCCGGCCCCGAGCGCGCG
+GCAGACGATGCAGTCGGCGTCCGCGAGCAGCGCGGGGGCCCGGCGGGCTGGGGCCGGCCCCGAGCGCGGG
+GCAGACGATGCAGTCGGCGGCCGCGAGCAGCGCGGGGGCCCGGCGGGCTGGGGCCGGCCCCGAGCGCGGG
+AGCGGGAGCAGCGCCGCGCCGGACGCGGAGAGCGGGAGCGCGGCCGCGGAGGCTCGGCGGCGGTTGGCGC
+AGCGGGAGCGGCGCCCCGCCGGACGCGGCGAGCGGGAGCGCGGCCGCGGAGGCTCGGCGGCGGGAGGC
+AGCGGGAGCGGCGCTGCGCCGGA
+CGCGGAGGCTCGGCGGCGAGAGGC
+GGCGGCGGAGGAGGCGGTTGATGACGATCGACGCGGCGGCGATGAGGGAGATGACGCCGAGGATGATGAG
+GCGGCGGAGGAGGCGGTTGATGGCGATCGACGCGGCGGCGATGAGGCAGATGACGCCGAGGATGATGAG
+GCGGCGGAGGAGGCAGTTGATGGCGATCGACGCGGCGGCGATGAGGCAGATGACGCCGAGGATGATGAG
+2500
+441
+460
+2567
+508
+530
+2637
+578
+600
+2707
+648
+670
+2777
+718
+740
+2814
+788
+810
+2884
+856
+857
+A
+B
+D
+A
+B
+D
+A
+B
+D
+A
+B
+D
+A
+B
+D
+A
+B
+D
+A
+B
+D
+l
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+9
+
+
+=== Page 10 ===
+cis-elements42, which generated increasingly complex interactions
+potentially shaped by TEs. This considerable increase in the number of
+new interactions may have had an immediate or delayed effect on the
+adaptation of polyploid wheat2,40.
+Despite the extensive changes in intergenic regions across sub-
+genomes by TE turnovers, the overall RE architecture was highly
+conserved, both in terms of the parallel evolution of TE-derived TFBSs
+and the extensive coordination of homoeologs (Fig. 6). Since the ori-
+ginal report of TE functionalization by McClintock, there has been
+mounting evidence regarding the profound functional implications of
+TEs for the regulatory networks in animals19–21 and plants22–26. However,
+TEs are subjected to rapid turnover, and the regulatory roles of TEs
+were mostly associated with creating new TFBSs. The TE relics and
+their evolutionary and functional importance are unclear, but they are
+crucial for deciphering the evolutionary effect of TEs on the genome-
+scale regulatory circuit. As a relatively young polyploid merged three
+highly plastic genomes shaped by abundant TEs of various ages,
+common wheat is ideally suited for subgenome comparisons aimed at
+clarifying the progressive and ongoing role of TE expansion and
+degeneration in regulatory evolution. A recent genome-wide char-
+acterization of common wheat TEs revealed that despite the intergenic
+turnover by TEs, unexpected preservation of the relative distance to
+genes was observed for speciﬁc TE families10, implying certain TE
+families may have insertion preference relative to genes43,44, some of
+which may have been commonly selected in different diploid pro-
+genitors. The present study demonstrated that the position-speciﬁc
+retention of TFBSs in speciﬁc TE families occurred in parallel across
+subgenomes. This apparent sequence conservation of TE-derived
+TFBS across subgenomes reﬂected their functional signiﬁcance.
+It is still a mystery why RLC_famc1.4 is the dominant TE family that
+contributed to TFBSs conserved across subgenomes. We studied this
+issue from perspectives of sequence and location. It was proposed in
+mammals that TEs with given built-in TF binding motifs tend to be
+favored by selection37. However, RLC_famc1.4 has no signiﬁcant
+enrichment for the TF binding sequences compared to randomly
+selected TE regions (Supplementary Fig. 14). Mammalian studies
+demonstrated that TEs contributed to chromatin looping45,46. On the
+basis of the overlap with the local chromatin structure, we determined
+that RLC_famc1.4 sequences, particularly those overlapping TFBSs,
+were the most enriched sequences in TAD boundaries among the
+abundant TEs (Fig. 7f). This enrichment apparently applies only to
+subgenome-common TADs (Fig. 7g), indicating the parallel selection
+of TE-derived TFBSs may be associated with subgenome-convergent
+local chromatin structures.
+Method
+Plant materials and growth conditions
+Common wheat [Triticum aestivum cultivar ‘Chinese Spring’ (CS)]
+seeds were surface-sterilized via a 10-min incubation in 30% H2O2
+and then thoroughly washed ﬁve times with distilled water. The
+seeds were germinated in water for 3 days at 22 °C, after which the
+germinated seeds with a residual endosperm were transferred
+to soil. The seedlings were harvested after a 9-day incubation
+under long-day conditions. The above-ground parts of the har-
+vested seedlings were frozen in liquid nitrogen for the DAP-
+seq assay.
+DAP-seq assay
+Genomic DNA was extracted from wheat leaves using Plant DNAzol
+Reagent (Invitrogen) and then fragmented. The DNA ends were
+repaired using the End-It kit (Lucigen) and then an A-tail was added
+using the Klenow fragment (3′–5′ exo-; NEB). The truncated Illumina
+Y-adapter (Annealed by using adaptor strand A: 5’-ACACTCTTTCCC
+TACACGACGCTCTTCCGATCT-3’ and adaptor strand B: 5’-P-GATCG
+GAAGAGCACACGTCTGAACTCCAGTCAC-3’, where ‘P’ indicates a 5’
+phosphate group) was ligated to the DNA using T4 DNA ligase (Pro-
+mega). Full-length TF coding sequences were cloned into the pIX-Halo
+vector. For TFs with multiple isoforms, the longest coding sequence
+was selected. Halo-tagged TFs were expressed in vitro using the TNT
+SP6 Coupled Wheat Germ Extract System (Promega) and then immo-
+bilized using Magne HaloTag Beads (Promega) before they were
+incubated with the DNA library. The DNA binding to speciﬁc TFs was
+eluted for 10 min at 98 °C and then ampliﬁed by PCR using indexed
+Illumina primers and Phanta Max Super-Fidelity DNA Polymerase
+(Vazyme). To capture the background DNA, the Halo tag encoded in
+the empty pIX-Halo vector (i.e., without a TF coding sequence) was
+expressed and incubated with the DNA library. The ampliﬁed frag-
+ments were puriﬁed using VAHTS DNA Clean Beads (Vazyme) and then
+sequenced by Novogene (Beijing, China) using the Illumina NovaSeq
+6000 system to produce 150-bp paired-end reads.
+Processing of DAP-seq, ChIP-seq, RNA-seq, and DHS data
+We downloaded the histone ChIP-seq data for seven typical tissues
+and eight external stimuli, seedling RNA-seq data, and seedling
+DNase-seq data for CS from the NCBI GEO database (accession
+numbers GSE139019 and GSE121903)11,12. The OsHOX24 ChIP-seq
+data for Oryza sativa were also obtained from the NCBI GEO data-
+base (accession number GSE144419)47. Additionally, the CS endo-
+sperm RNA-seq data were downloaded from the NCBI BioProject
+database (accession number PRJEB5135)28. Sequencing reads were
+cleaned using the fastp (version 0.20.0)48 and Trim Galore (version
+0.4.4) programs, which eliminated bases with low-quality scores
+(<25) and irregular GC contents as well as sequencing adapters and
+short reads. The remaining clean reads for the DAP-seq, ChIP-seq,
+and DHS analyses were mapped to the International Wheat Genome
+Sequencing Consortium (IWGSC) reference sequence (version 1.0)
+using the Burrows–Wheeler Aligner (version 0.7.17-r1188)49. The
+HISAT2 program (version 2.2.1)50 was used for mapping the RNA-
+Fig. 6 | Subgenome-parallel retention of TE-derived TFBSs associated with
+balanced target gene transcription. a, b Fraction of triads with unbalanced (a)
+and balanced (b) TF binding embedded in TEs. The TFs (n = 36) with >200 targeted
+triads are presented. c Fraction of triads with balanced and unbalanced TE-
+embedded TF binding in one, two, or three subgenomes. TFs (n = 36) targeting
+>200 triads are presented. Horizontal lines in boxplots show median, hinges show
+IQR, whiskers show 1.5 × IQR, points beyond 1.5 × IQR past hinge are shown.
+d Schematic for deﬁning dTE and dTE-derived TFBS. e Fraction of triads with
+balanced and unbalanced TF binding embedded in TE and corresponding dTE
+present in one, two, or three subgenomes. TFs (n = 25) targeting >20 triads with TE-
+embedded TFBSs are presented. Boxplots deﬁnition is the same as Fig. 6c. f Left:
+schematic for identifying triads with similar TE and dTE-TFBS. Right: Fraction of
+triads with high sequence similarity of TFBS derived from TE and corresponding
+dTE (n = 25). Boxplots deﬁnition is the same as Fig. 6c. g Genome tracks illustrating
+dTEs contributing to the convergent TF binding to URE promoters. h Multiple
+sequence alignment of the promoter region in Fig. 6g. i Alignment of the TFBS in
+Fig. 6h with AP2 motifs highlighted. j Conservation score and epigenetic proﬁles
+surrounding dTE-derived TFBSs and non-TE TFBSs. k Correlation between
+subgenome-biased chromatin openness of TE-embedded DHS and target gene
+expression. left: ternary plots showing the relative chromatin openness of d TE-
+embedded DHSs in triad promoters. The dot color represents the Euclidean dis-
+tance of DHS density to the balanced point; right: triad genes were grouped
+according to the unbalanced level of promoter DHS, and the two-tailed Wilcoxon
+signed-rank test was used to compare triads (n = 671) expression distance.
+l Homoeolog pairs of triads were grouped according to the DH divergence, and the
+two-tailed Wilcoxon signed-rank test was used to compare expression divergence
+between subgenomes A and B (n = 604), B and D (n = 489), A and D (n = 611),
+respectively. Boxplots deﬁnition is the same as Fig. 6c. Source data are provided as
+a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+10
+
+
+=== Page 11 ===
+seq reads to the reference sequence. Reads with a mapping quality
+score <20 were removed. The remaining reads were mostly
+(>99.6%) mapped to only one position, and the multi-mapped reads
+were eliminated.
+The MACS program (version 2.2.6)51 was used to identify the
+read-enriched regions (peaks) on the basis of a threshold of
+P < 1 × 10−10. For the DAP-seq analysis, the peaks detected for the
+samples with the Halo tag alone were considered to represent non-
+speciﬁc binding (i.e., negative control). The TF peaks overlapping
+the peaks detected for the Halo tag samples were excluded in the
+subsequent analysis. To quantify gene expression levels, the fea-
+tureCount program of the Subread package (version 2.0.0)52 was
+used to determine the RNA-seq read density for the genes. Inte-
+grative Genomics Viewer53 was used to visualize the binding of TFs,
+histone markers, gene expression, and chromatin accessibility in
+the genome. The number of reads at each position was normalized
+against the total number of reads (i.e., reads per million map-
+ped reads).
+RLC_famc1.4
+RLC_famc3.2
+RLC_famc1.2
+RLG_famc2.6
+RLC_famc1.4
+RLC_famc3.2
+RLC_famc1.2
+RLG_famc2.6
+HB−PHD−6A−1
+NAC−6A−1
+NAC−6B−1
+GARP−G2−2A−1
+GARP−G2−2B−1
+NAC−6D−1
+GARP−G2−5B−3
+GARP−G2−4D−2
+MYB−7A−3
+C2H2−2A−1
+C2C2−Dof−4D−1
+C2C2−Dof−4A−1
+Trihelix−2A−1
+bZIP−3A−2
+AP2−RAV−4B−1
+bZIP−3A−1
+EIL−4D−1
+AP2−DREB−1A−1
+AP2−DREB−5B−3
+AP2−DREB−2D−1
+AP2−DREB−1D−1
+AP2−DREB−1B−1
+AP2−ERF−5B−2
+AP2−ERF−6A−1
+AP2−ERF−6D−1
+enrichment
+10
+20
+30
+40
+50
+0
+100
+200
+300
+# TFBS
+RLG_famc7.3
+RLG_famc13
+RLC_famc1.4
+0
+10
+20
+30
+40
+50
+0
+10000
+20000
+30000
+0
+10000
+20000
+30000
+0
+10000
+20000
+30000
+K2P distance
+# flTE pairs
+A−B
+B−D
+A−D
+A−Secale cereale
+B−Secale cereale
+D−Secale cereale
+A−Hordeum vulgare
+B−Hordeum vulgare
+D−Hordeum vulgare
+w TFBS
+w/o TFBS
+RLC_famc1.4
+RLC_famc1.5
+RLC_famc1.7
+RLG_famc13
+RLC_famc1.2
+RLC_famc1.3
+RLC_famc1.6
+RLG_famc20
+RLG_famc7.1
+RLG_famc7.3
+subg-common
+subg-unique
+a
+c
+b
+TFBS
+A B D
+branch
+A
+B
+D
+RLC_famc1.4
+enrichment of TE in TAD boundaries
+-log10(P value)
+d
+e
+DH balance triads
+TE enrichment
+DH balance triads
+dTE enrichment
+f
+g
+TE
+dTE
+DTC_famc2.4
+RLC_famc1.2
+RLC_famc1.4
+RLC_famc1.2
+RLC_famc1.4
+RLC_famc1.2
+RLC_famc1.4
+RLG_famc2.6
+D
+B
+A
+0.0
+0.1
+0.2
+0.3
+0
+10
+20
+30
+0
+10
+20
+30
+0
+10
+20
+30
+enrichment
+RLC_famc1.2
+RLC_famc1.4
+RLC_famc1.2
+RLC_famc1.4
+RLC_famc1.2
+RLC_famc1.4
+D
+B
+A
+0.0
+0.1
+0.2
+0.3
+0
+5
+10
+15
+20
+25
+0
+5
+10
+15
+20
+25
+0
+5
+10
+15
+20
+25
+fraction of TE−embedded DHS
+# DHS
+< 50
+50~100
+100~200
+>200
+TC
+TC
+C
+fa
+f
+fam
+a
+f
+_fa
+f
+fam
+a
+f
+_fa
+f
+fam
+a
+f
+0
+50
+100
+150
+200
+250
+>300
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+11
+
+
+=== Page 12 ===
+Processing of Hi-C data
+We downloaded the Hi-C data for CS54 in the NCBI GEO database
+(accession number GSE133885). Reads were aligned to the IWGSC
+reference sequence (version 1.0) and ﬁltered using HiC-Pro (version
+2.11.1)55. The default parameter “-q 10” was used to retain uniquely
+mapped read pairs. We used “ﬁndTADsAndLoops.pl” implemented in
+the Homer software to detect TAD-like domains56. We used Juicer to
+generate KR-normalized contact matrices with bin sizes set to 25 kb
+and Juicerbox to visualize the TADs57. The TAD-like domain boundaries
+were identiﬁed as 20 kb regions centered at the boundary points.
+Detection and enrichment analysis of transcription factor-
+binding motifs
+The peaks were sorted on the basis of the q-value and then the fold
+enrichment. The 600 bp sequence centered on the summit of the top
+6000 peaks was used to detect de novo motifs using MEME-ChIP58
+from the MEME software toolkit (version 5.1.1), whereas the enriched
+known motifs in the JASPAR database were detected using AME59 from
+the MEME software toolkit. The de novo motifs were used to analyze
+the occurrence of individual motifs in the genome using the FIMO
+program60 from the MEME software toolkit. Motif logos were drawn
+using the R package motifStack (version 1.34.0)61 and universalmotif
+(version 1.4.0).
+Construction of a co-expression network
+We downloaded 536 hexaploid wheat expression datasets from the
+Wheat
+Expression
+Browser
+(http://www.wheat-expression.com/)18.
+Genes with a TPM value <1 in at least 20 samples were removed and
+then 200 samples were randomly selected to generate a ﬁltered
+expression matrix. Finally, 19,446 genes with high variance (top 25%)
+were retained. The WGCNA package (version 1.70.3)62 was used to
+construct a co-expression network. An unsigned network was
+Fig. 7 | Ancestral expansion of RLC_famc1.4 dominates TE-derived subgenome-
+convergent TFBSs. a Enrichment of TE (left) and dTE (right) families that con-
+tributed to the balanced TF binding across triad promoters, with the fraction of TE
+in the genome as the background. b Dendrogram presenting the sequence simi-
+larity of the full-length RLC_famc1.4 members. c Sequence distance of full-length
+RLC_famc1.4, RLG_famc13, and RLG_famc7.3 members among three wheat sub-
+genomes as well as between wheat and rye and wheat and barley. For each TE
+subfamily, 500 copies from subgenome A were randomly selected. The copy
+numbers for the B and D subgenomes as well as rye and barley were selected
+according to the total copy numbers in the B and D subgenomes as well as in rye
+and barley relative to the total copy number in subgenome A. For each TE copy, the
+sequences of the LTR at the 5′ end and 3′ ends were merged and aligned to other
+merged LTRs. The copy numbers of the full-length RLC_famc1.4 and RLG_famc7.3
+members in barley were <25. Thus, these sequences were not considered in this
+analysis. d Enrichment of TE families contributing to the balanced chromatin
+openness across triad promoters. The fraction of TE in the genome was used as
+background. e Enrichment of dTE families contributing to the balanced chromatin
+openness across triad promoters. The fraction of TE in the genome were used as
+background. f Enrichment of TE subfamilies in the TAD boundaries with and
+without TFBSs, with the fraction of TAD boundaries in the genome as the back-
+ground. g Enrichment of TE subfamilies in the subgenome-common and -unique
+TAD boundaries, with the fraction of subgenome-syntenic and -unique TADs as the
+background, respectively. Source data are provided as a Source Data ﬁle.
+TE death
+TF
+TE death
+Transposable element
+A
+B
+D
+Gene
+TF
+TF
+A
+B
+D
+TF
+Transposable element
+TE birth
+Gene
+Gene
+Gene
+Gene
+Gene
+Gene
+Gene
+Unbalanced TF binding via unbalanced TE insertion
+TFBS: parallel selection, balanced TF binding
+Flanking TE: relaxed or diversifying selection
+Diversified diploid progenitors
+Diploid ancestor
+Polyploidization
+(AABBDD)
+Polyploidization
+represented by RLC_famc1.4
+represented by RLG_famc7.3
+TE expansion
+TE expansion
+Transposable element
+Degenerated TE
+Transcriptional factor
+TFBS (TF binding site)
+AA-diploid
+Genome in ancestor
+BB-diploid
+DD-diploid
+Regulatory activity
+Long terminal repeat
+TF
+Fig. 8 | Model illustrating the effects of TE-derived regulatory conservation and
+innovation on subgenome-convergent and -divergent TF binding and tran-
+scription. Top: TE-embedded TFBSs expanded as TEs spread in the A-B-D common
+ancestor. In some cases, these TFBSs were maintained via parallel selection during
+the evolution of each diploid lineage after the divergence, whereas the ﬂanking TE
+sequences degenerated to varying extents, resulting in conserved TFBSs and
+nonconserved ﬂanking TE sequences. In hexaploid wheat, this balanced TF binding
+is associated with subgenome-balanced transcription. Bottom: TFBSs embedded in
+TEs differentially expanded in diploid lineages after the divergence from the
+common ancestor, which was responsible for the subgenome-divergent TF binding
+and variations in transcriptional regulation in polyploid wheat.
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+12
+
+
+=== Page 13 ===
+constructed using the blockwiseModules function, with the following
+parameters: power = 6; maxModuleSize = 6000; TOMType = unsigned;
+minModuleSize = 30; reassignThreshold = 0; mergeCutHeight = 0.25;
+numericLabels = TRUE; and pamRespectsDendro = FALSE. If the co-
+expression partners of a gene could be deﬁned by the above-
+mentioned criteria, they were assigned to the same module. Other-
+wise, the genes were classiﬁed in module 0. All edges were ranked
+according to the TOM value, and the top 80,000 edges were selected.
+The modules with HC and MC TFs (with 8,971 nodes) were visualized
+using Cytoscape (version 3.8.2)63. The GO terms curated by GOMAP64
+were used to detect the over-represented functional terms associated
+with the genes in each module.
+Calculation of the sequence conservation score
+We completed a pair-wise comparison of the genome sequences using
+the NUCmer tool in the MUMmer package65, with the parameter
+“--mum”. For the comparison of diploid, tetraploid, and hexaploid
+wheat, the genome sequences of Triticum urartu (AA subgenome;
+IGDB version 1.0), Aegilops tauschii (DD subgenome; ASM34733 ver-
+sion 2), Triticum turgidum (AABB subgenome; WEWSeq version 1.0),
+and T. aestivum (AABBDD subgenome; IWGSC version 1.0) were used.
+The minimum sequence identity was set to 90 and each subgenome
+was treated as an individual genome. Next, ROAST66 from multiz was
+used to integrate pair-wise sequence alignments into a multiple
+sequence alignment. The multiple sequence alignment and tree data
+were ﬁtted using PhyloFit, after which the conservation score was
+calculated using phastCons from the PHAST package67, with the
+parameters “--target-coverage 0.25; --expected-length 12”.
+Detection of the subgenome-homologous and -speciﬁc regions
+To determine the homologous regions across subgenomes, we used
+the subgenome alignment results generated by NUCmer. The reci-
+procal aligned regions that were longer than 400 bp were deﬁned as
+homologous regions across three subgenomes (homo3) or two sub-
+genomes (homo2). Regions that were not aligned to another two
+subgenomes were deﬁned as speciﬁc regions (speciﬁc). Subgenome-
+syntenic regions were detected using MCScanX (python version)68,
+with homologous regions localized to syntenic regions deﬁned as
+homoeo3, i.e., syntenic homo3 regions. Accordingly, 35%, 15%, 51%, and
+16% of the genomic regions were deﬁned as speciﬁc, homo2, homo3,
+and homoeo3, respectively.
+Sequence comparison of subgenome-speciﬁc TFBSs
+The BLASTN algorithm was used to identify subgenome-speciﬁc TFBS
+pairs showing high sequence similarity within subgenomes, with the
+following parameters: E-value <1e-30, identity >70%, and query cov-
+erage >70%. The relationships among similar TFBS pairs (400 ran-
+domly selected TFBSs in each subgenome and A. thaliana) were
+visualized using Circos69.
+To analyze TFBS expansion, 500 randomly selected TFBS
+sequences in each subgenome for each TF were aligned using MAFFT
+(version 7.149b)70. The distance for each TFBS pair was calculated
+using ‘Distmat’ from EMBOSS (version 6.6.0.0)71, which applied the
+widely used K2P model of nucleotide substitution for estimating
+genetic distance and phylogenetic relationships. The sequences of 500
+randomly selected TFBSs for homologous TFs in A. thaliana were
+aligned and the distance was calculated in the same way.
+Enrichment of speciﬁc TE families that contributed to TF
+binding
+We used CLARI-TE to annotate CS TEs. Additionally, ClariTeRep, which
+is a library containing the TEs and repeat sequences annotated in the
+TREP database and the annotated repeats on CS chromosome 3B72,
+and RepeatMasker73 were used to search the whole genome to detect
+candidate TEs. The results were prepared in an “embl” format to be
+used as the input ﬁle for CLARI-TE, which revealed the TE types,
+genomic positions, families, and subfamilies. The TE families were
+designated according to the rules of the ClariTeRep database. For
+example, RLG_famc7.1 and RLG_famc7.3 are subfamilies of RLG_famc7.
+The TE subfamilies accounting for more than 0.1% of the genome
+length were selected. The enrichment scores (ES) for 98 TE subfamilies
+and 45 TFs were calculated using the following formula:
+ES = length of TFðiÞpeaks in TE subfamilyðjÞ=length of all TFðiÞpeaks
+length of the TEs in subfamilyðjÞ=length of all TEs in the genome
+ð1Þ
+For the analysis of enriched TEs in the subgenome-homoeologous
+and -speciﬁc regions, the merged TFBSs for 45 TFs were used. To
+analyze the enrichment of dTEs, the non-degenerated TEs were used to
+calculate the length of the TEs in subfamily(j) and the length of all TEs
+in the genome.
+Evolutionary analysis of enriched TE subfamilies
+LTRharvest74 was used to identify the full-length LTRs of CS. Full-length
+TE sequences were aligned using MAFFT. FastTree (version 2.1.10) was
+used to constructthe phylogenetic tree, which was visualized using the
+R package ggtree (version 2.4.1)75. The insertion time was determined
+on the basis of the divergence between the 5′ and 3′ LTRs and calcu-
+lated using distmat from EMBOSS.
+Deﬁnition of subgenome regulatory divergence
+First, we determined the regulatory effect of each TF on each tar-
+get gene and then deﬁned the subgenome regulatory divergence
+of each TF by comparing the regulatory effects on subgenome-
+homologous genes.
+The regulatory effect was quantiﬁed according to the TF afﬁnity
+score (TFAS), which was calculated using the following formula:
+TFAS =
+X
+n
+k = 1
+rpkmk × e
+dk
+2000
+ð2Þ
+where d is the distance from the peak summit to the gene transcription
+start site and rpkm is the normalized read count (i.e., reads per kilobase
+per million mapped reads) in the peaks. The promoter was deﬁned as
+the 5 kb region centered on the gene transcription start site. Addi-
+tionally, n is the total number of peaks in the promoter. All n peaks
+were considered to calculate the TFAS of a gene. The TFAS of the genes
+without a TFBS in the promoter was 0.
+Orthoﬁnder76 was used to identify the orthologous genes between
+subgenomes. The orthogroups with only one copy in each subgenome
+(1:1:1) were deﬁned as triads. The triads with a TFAS <0.25 for all three
+genes were ﬁltered. We normalized the TFAS of the genes in each triad
+by calculating the proportion of the TFAS of one subgenome in the
+sum of three subgenomes. Subgenome-balanced and -unbalanced
+regulatory divergence patterns were represented by seven standard
+TFAS proportions. Speciﬁcally, the proportion [0.33, 0.33, 0.33]
+represented the balanced regulatory divergence pattern of the sub-
+genomes (ABD). The proportion [0.5, 0.5, 0], [0.5, 0, 0.5], [0, 0.5, 0.5]
+represented unbalanced regulatory pattern-2 (AB, AD, BD), whereas [1,
+0, 0], [0, 1, 0], [0, 0, 1] represented unbalanced regulatory pattern-1 (A,
+B, D). The Euclidean distance from the normalized TFAS to the seven
+standard coordinates was calculated for each triad. The subgenome
+regulatory divergence pattern was assigned to the standard TFAS
+proportion pattern with the closest distance.
+To compare the regulatory divergence and expression diver-
+gence, the regulatory divergence was quantiﬁed as the |log2(fold-
+change)| in the DAP-seq normalized read count for the promoters
+between subgenome 1:1 orthologous gene. Orthologous pairs with a
+TFAS greater than 0.25 for at least one gene were used. For each
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+13
+
+
+=== Page 14 ===
+orthologous pair, we summarized the regulatory divergence of all
+TFs that targeted the genes. The expression divergence was quan-
+tiﬁed as the |log2(fold-change)| in CS seedlings between subgenome
+1:1 orthologous gene.
+The DNase-seq data were used to deﬁne the in vivo regulatory
+divergence. The chromatin openness score of each gene and the DH
+proportion of each triad with the TE-embedded DHS were calculated
+using the above-mentioned formula and method. We quantiﬁed the
+divergence of chromatin openness of each triad by calculating the
+Euclidean distance from the DH proportion to the standard balance
+point [0.33, 0.33, 0.33].
+Deﬁnition of dTEs
+For triads with TE-embedded TFBS in at least one subgenomes, the
+BLASTN algorithm (version 2.9.0) was used to identify dTEs. Speciﬁ-
+cally, sequence of TE with TFBS in the promoters of one or two sub-
+genomes were aligned with the promoters without canonical TE
+structures. Alignable regions overlapping with TEs were removed, and
+regions with alignment lengths > 50 bp were deﬁned as dTE. For
+illustration in Fig. 6h–i, TE and dTE sequences in the URE promoter
+were aligned using MAFFT and visualized using Jalview (version
+2.11.1.3)77. As a control, permutation tests were performed for each TF
+(Supplementary Fig. 11).
+Reporting summary
+Further information on research design is available in the Nature
+Research Reporting Summary linked to this article.
+Data availability
+The DAP-sequencing data generated in this study have been submitted
+to the NCBI Gene Expression Omnibus under accession number
+GSE192815. Tracks for all sequencing data can be visualized through
+our
+local
+genome
+browser
+[http://bioinfo.sibs.ac.cn/dap-seq_CS_
+jbrowse/]. Histone ChIP-seq data of seven typical tissues and eight
+external stimuli, RNA-seq and DNase-seq data of Chinese Spring(CS)
+seedling used in this study are under accession numbers GSE139019
+and GSE121903 in NCBI GEO database11,12. Hi-C data of CS54 used in this
+study is under accession number GSE133885 deposited in NCBI GEO
+database. The hexaploid wheat transcriptomic data of 536 samples
+used in this study were downloaded from Wheat Expression Browser
+[http://www.wheat-expression.com/]18. The OsHOX24 ChIP-seq data of
+Oryza sativa used in this study is under accession number GSE144419
+deposited in NCBI GEO database47. The TFBS of A. thaliana used in this
+study were downloaded from Plant Cistrome Database [http://
+neomorph.salk.edu/dap_web/pages/index.php]78.
+Source
+data
+are
+provided with this paper.
+Code availability
+Scripts are available at Github [https://github.com/yuyun-zhang/
+hexa_dap].
+References
+1.
+Van de Peer, Y., Mizrachi, E. & Marchal, K. The evolutionary sig-
+niﬁcance of polyploidy. Nat. Rev. Genet. 18, 411–424 (2017).
+2.
+Schranz, M. E., Mohammadin, S. & Edger, P. P. Ancient whole
+genome duplications, novelty and diversiﬁcation: the WGD radia-
+tion lag-time model. Curr. Opin. Plant Biol. 15, 147–153 (2012).
+3.
+Van de Peer, Y., Ashman, T. L., Soltis, P. S. & Soltis, D. E. Polyploidy:
+an evolutionary and ecological force in stressful times. Plant Cell
+33, 11–26 (2021).
+4.
+Jiao, Y. et al. Ancestral polyploidy in seed plants and angiosperms.
+Nature 473, 97–100 (2011).
+5.
+Dubcovsky, J. & Dvorak, J. Genome plasticity a key factor in the
+success of polyploid wheat under domestication. Science 316,
+1862–1866 (2007).
+6.
+Comai, L. The advantages and disadvantages of being polyploid.
+Nat. Rev. Genet. 6, 836–846 (2005).
+7.
+Levy, A. A. & Feldman, M. Evolution and origin of bread wheat. Plant
+Cell 34, 2549–2567 (2022).
+8.
+Rieseberg, L. H. Polyploid evolution: keeping the peace at genomic
+reunions. Curr. Biol. 11, R925–R928 (2001).
+9.
+Marcussen, T. et al. Ancient hybridizations among the ancestral
+genomes of bread wheat. Science 345, 1250092 (2014).
+10.
+Wicker, T. et al. Impact of transposable elements on genome
+structure and evolution in bread wheat. Genome Biol. 19,
+103 (2018).
+11.
+Li, Z. et al. The bread wheat epigenomic map reveals distinct
+chromatin architectural and evolutionary features of functional
+genetic elements. Genome Biol. 20, 139 (2019).
+12.
+Wang, M. et al. An atlas of wheat epigenetic regulatory elements
+reveals subgenome divergence in the regulation of development
+and stress responses. Plant Cell 33, 865–881 (2021).
+13.
+Jordan, K. W., He, F., de Soto, M. F., Akhunova, A. & Akhunov, E.
+Differential chromatin accessibility landscape reveals structural
+and functional features of the allopolyploid wheat chromosomes.
+Genome Biol. 21, 176 (2020).
+14.
+Kyung, J. et al. The two clock proteins CCA1 and LHY activate VIN3
+transcription during vernalization through the vernalization-
+responsive cis-element. Plant Cell 4, 1020–1037 (2022).
+15.
+Mao, H. et al. The wheat ABA receptor gene TaPYL1-1B contributes
+to drought tolerance and grain yield by increasing water-use efﬁ-
+ciency. Plant Biotechnol. J. 20, 846–861 (2021).
+16.
+Guo, L. et al. Modiﬁed expression of TaCYP78A5 enhances grain
+weight with yield potential by accumulating auxin in wheat (Triti-
+cum aestivum L.). Plant Biotechnol. J. 20, 168–182 (2022).
+17.
+Li, C. et al. TaMOR is essential for root initiation and improvement of
+root system architecture in wheat. Plant Biotechnol. J. 20,
+862–875, (2021).
+18.
+Ramirez-Gonzalez, R. H. et al. The transcriptional landscape of
+polyploid wheat. Science 361, https://doi.org/10.1126/science.
+aar6089 (2018).
+19.
+Judd, J., Sanderson, H. & Feschotte, C. Evolution of mouse circadian
+enhancers from transposable elements. Genome Biol. 22, 193 (2021).
+20. Modzelewski, A. J. et al. A mouse-speciﬁc retrotransposon drives a
+conserved Cdk2ap1 isoform essential for development. Cell 184,
+5541–5558.e5522 (2021).
+21.
+Chuong, E. B., Elde, N. C. & Feschotte, C. Regulatory activities of
+transposable elements: from conﬂicts to beneﬁts. Nat. Rev. Genet
+18, 71–86 (2017).
+22. Shi, L. et al. A CACTA-like transposable element in the upstream
+region of BnaA9.CYP78A9 acts as an enhancer to increase silique
+length and seed weight in rapeseed. Plant J. 98, 524–539 (2019).
+23. Zhao, Y. et al. INDITTO2 transposon conveys auxin-mediated DRO1
+transcription for rice drought avoidance. Plant Cell Environ. 44,
+1846–1857 (2021).
+24. Bennetzen, J. L. & Wang, H. The contributions of transposable ele-
+ments to the structure, function, and evolution of plant genomes.
+Annu Rev. Plant Biol. 65, 505–530 (2014).
+25. Rey, O., Danchin, E., Mirouze, M., Loot, C. & Blanchet, S. Adaptation
+to global change: a transposable element-epigenetics perspective.
+Trends Ecol. Evol. 31, 514–526 (2016).
+26. Baduel, P., Quadrana, L., Hunter, B., Bomblies, K. & Colot, V. Relaxed
+purifying selection in autopolyploids drives transposable element
+over-accumulation which provides variants for local adaptation.
+Nat. Commun. 10, 5818 (2019).
+27.
+Zhang, Y. et al. Evolutionary rewiring of the wheat transcriptional
+regulatory network by lineage-speciﬁc transposable elements.
+Genome Res. 31, 2276–2289 (2021).
+28. Pfeifer, M. et al. Genome interplay in the grain transcriptome of
+hexaploid bread wheat. Science 345, 1250091 (2014).
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+14
+
+
+=== Page 15 ===
+29. Badis, G. et al. Diversity and complexity in DNA recognition by
+transcription factors. Science 324, 1720–1723 (2009).
+30. Bartlett, A. et al. Mapping genome-wide transcription-factor bind-
+ing sites using DAP-seq. Nat. Protoc. 12, 1659–1672 (2017).
+31.
+Moorman, C. et al. Hotspots of transcription factor colocalization in
+the genome of Drosophila melanogaster. Proc. Natl Acad. Sci. USA
+103, 12027–12032 (2006).
+32. Boyle, A. P. et al. Comparative analysis of regulatory information
+and circuits across distant species. Nature 512, 453–456 (2014).
+33. Oka, R. et al. Genome-wide mapping of transcriptional enhancer
+candidates using DNA and chromatin features in maize. Genome
+Biol. 18, 137 (2017).
+34. Furlong, E. E. M. & Levine, M. Developmental enhancers and chro-
+mosome topology. Science 361, 1341–1345 (2018).
+35. Wimalanathan, K. & Lawrence-Dill, C. J. Gene ontology meta
+annotator for plants (GOMAP). Plant Methods 17, 54 (2021).
+36. Song, Y. H., Shim, J. S., Kinmonth-Schultz, H. A. & Imaizumi, T.
+Photoperiodic ﬂowering: time measurement mechanisms in leaves.
+Annu Rev. Plant Biol. 66, 441–464 (2015).
+37. Sundaram, V. et al. Widespread contribution of transposable ele-
+ments to the innovation of gene regulatory networks. Genome Res.
+24, 1963–1976 (2014).
+38. Trizzino, M. et al. Transposable elements are the primary
+source of novelty in primate gene regulation. Genome Res. 27,
+1623–1633 (2017).
+39. Khaitovich, P., Paabo, S. & Weiss, G. Toward a neutral evolutionary
+model of gene expression. Genetics 170, 929–939 (2005).
+40. Nieto Feliner, G., Casacuberta, J. & Wendel, J. F. Genomics of Evo-
+lutionary Novelty in Hybrids and Polyploids. Front Genet 11,
+792 (2020).
+41.
+Su, M., Han, D., Boyd-Kirkup, J., Yu, X. & Han, J. J. Evolution of Alu
+elements toward enhancers. Cell Rep. 7, 376–385 (2014).
+42. Bao, Y. et al. Unraveling cis and trans regulatory evolution during
+cotton domestication. Nat. Commun. 10, 5399 (2019).
+43. Jiang, N., Bao, Z., Zhang, X., Eddy, S. R. & Wessler, S. R. Pack-MULE
+transposable elements mediate gene evolution in plants. Nature
+431, 569–573 (2004).
+44. Sigman, M. J. & Slotkin, R. K. The ﬁrst rule of plant transposable
+element silencing: location, location, location. Plant Cell 28,
+304–313 (2016).
+45. Diehl, A. G., Ouyang, N. & Boyle, A. P. Transposable elements
+contribute to cell and species-speciﬁc chromatin looping and
+gene regulation in mammalian genomes. Nat. Commun. 11,
+1796 (2020).
+46. Choudhary, M. N. et al. Co-opted transposons help perpetuate
+conserved higher-order chromosomal structures. Genome Biol. 21,
+16 (2020).
+47. Bhattacharjee, A., Srivastava, P. L., Nath, O. & Jain, M. Genome-wide
+discovery of OsHOX24-binding sites and regulation of desiccation
+stress response in rice. Plant Mol. Biol. 105, 205–214 (2021).
+48. Chen, S., Zhou, Y., Chen, Y. & Gu, J. fastp: an ultra-fast all-in-one
+FASTQ preprocessor. Bioinformatics 34, i884–i890 (2018).
+49. Li, H. & Durbin, R. Fast and accurate long-read alignment with
+Burrows-Wheeler transform. Bioinformatics 26, 589–595 (2010).
+50. Kim, D., Langmead, B. & Salzberg, S. L. HISAT: a fast spliced aligner
+with low memory requirements. Nat. Methods 12, 357–360
+(2015).
+51.
+Zhang, Y. et al. Model-based analysis of ChIP-Seq (MACS). Genome
+Biol. 9, R137 (2008).
+52. Liao, Y., Smyth, G. K. & Shi, W. The Subread aligner: fast, accurate
+and scalable read mapping by seed-and-vote. Nucleic Acids Res 41,
+e108 (2013).
+53. Thorvaldsdottir, H., Robinson, J. T. & Mesirov, J. P. Integrative
+Genomics Viewer (IGV): high-performance genomics data visuali-
+zation and exploration. Brief. Bioinform. 14, 178–192 (2013).
+54. Concia, L. et al. Wheat chromatin architecture is organized in gen-
+ome territories and transcription factories. Genome Biol. 21, https://
+doi.org/10.1186/s13059-020-01998-1 (2020).
+55. Servant, N. et al. HiC-Pro: an optimized and ﬂexible pipeline for Hi-C
+data processing. Genome Biol. 16, 259 (2015).
+56. Heinz, S. et al. Transcription Elongation Can Affect Genome 3D
+Structure. Cell 174, 1522 (2018).
+57. Durand, N. C. et al. Juicer provides a one-click system for analyzing
+loop-resolution Hi-C experiments. Cell Syst. 3, 95–98 (2016).
+58. Machanick, P. & Bailey, T. L. MEME-ChIP: motif analysis of large DNA
+datasets. Bioinformatics 27, 1696–1697 (2011).
+59. McLeay, R. C. & Bailey, T. L. Motif Enrichment Analysis: a uniﬁed
+framework and an evaluation on ChIP data. BMC Bioinformatics 11,
+165 (2010).
+60. Grant, C. E., Bailey, T. L. & Noble, W. S. FIMO: scanning for occur-
+rences of a given motif. Bioinformatics 27, 1017–1018 (2011).
+61.
+Ou, J., Wolfe, S. A., Brodsky, M. H. & Zhu, L. J. motifStack for the
+analysis of transcription factor binding site evolution. Nat. Methods
+15, 8–9 (2018).
+62. Langfelder, P. & Horvath, S. WGCNA: an R package for weighted
+correlation network analysis. BMC Bioinformatics 9, 559 (2008).
+63. Shannon, P. et al. Cytoscape: a software environment for integrated
+models of biomolecular interaction networks. Genome Res. 13,
+2498–2504 (2003).
+64. Wimalanathan, K. & Lawrence-Dill, C. J. Gene Ontology Meta
+Annotator for Plants (GOMAP). Plant Methods 17, 54 (2021).
+65. Kurtz, S. et al. Versatile and open software for comparing large
+genomes. Genome Biol. 5, R12 (2004).
+66. Hou, M. TOAST and ROAST. Available from: http://www.bx.psu.
+edu/cathy/toast-roast.tmp/README.toast-roast.html. (2008).
+67. Hubisz, M. J., Pollard, K. S. & Siepel, A. PHAST and RPHAST: phy-
+logenetic analysis with space/time models. Brief. Bioinform. 12,
+41–51 (2011).
+68. Tang, H. et al. Synteny and collinearity in plant genomes. Science
+320, 486–488 (2008).
+69. Krzywinski, M. et al. Circos: an information aesthetic for compara-
+tive genomics. Genome Res. 19, 1639–1645 (2009).
+70. Katoh, K. & Standley, D. M. MAFFT multiple sequence alignment
+software version 7: improvements in performance and usability.
+Mol. Biol. Evol. 30, 772–780 (2013).
+71.
+Rice, P., Longden, I. & Bleasby, A. EMBOSS: the European molecular
+biology open software suite. Trends Genet 16, 276–277 (2000).
+72.
+Daron, J. et al. Organization and evolution of transposable elements
+along the bread wheat chromosome 3B. Genome Biol. 15, https://
+doi.org/10.1186/s13059-014-0546-4 (2014).
+73. Tarailo-Graovac, M. & Chen, N. Using RepeatMasker to identify
+repetitive elements in genomic sequences. Curr. Protoc. Bioinfor-
+matics Chapter 4, Unit 4 10, https://doi.org/10.1002/0471250953.
+bi0410s25 (2009).
+74. Ellinghaus, D., Kurtz, S. & Willhoeft, U. LTRharvest, an efﬁcient and
+ﬂexible software for de novo detection of LTR retrotransposons.
+BMC Bioinformatics 9, 18 (2008).
+75. Yu, G. J. C. p. i. b. Using ggtree to visualize data on tree‐like struc-
+tures. Curr. Protoc. Bioinformatics 69, e96 (2020).
+76. Emms, D. M. & Kelly, S. OrthoFinder: solving fundamental biases in
+whole genome comparisons dramatically improves orthogroup
+inference accuracy. Genome Biol. 16, 157 (2015).
+77.
+Waterhouse, A. M., Procter, J. B., Martin, D. M., Clamp, M. & Barton,
+G. J. Jalview version 2–a multiple sequence alignment editor and
+analysis workbench. Bioinformatics 25, 1189–1191 (2009).
+78. O’Malley, R. C. et al. Cistrome and epicistrome features shape the
+regulatory DNA landscape. Cell 166, 1598 (2016).
+79. Kimura, M. A simple method for estimating evolutionary rates of
+base substitutions through comparative studies of nucleotide-
+sequences. J. Mol. Evol. 16, 111–120 (1980).
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+15
+
+
+=== Page 16 ===
+Acknowledgements
+This study was supported by the Strategic Priority Research Program of
+the Chinese Academy of Sciences (XDB27010302)(Y.E.Z), National Sci-
+ence Fund for Excellent Young Scholars (32022012)(Y.J.Z), National
+Natural Science Foundation of China (31921005) (Y.B.X), and the
+National Key Research and Development Program (2021YFA1300404)
+(Z.B.L). We thank Dr. Jizeng Jia from Chinese Academy of Agricultural
+Sciences for insightful comments. We thank Huang Tao for his help in
+maintaining the high performance computing server.
+Author contributions
+Y.J.Z., Y.B.X. and Z.B.L. conceived and designed the experiments. W.L.Z,
+Y.P.T., Z.J.L., L.H.Y., Y.P., H.S.D, Y.L.Z., W.T. and Y.E.Z performed the
+experiments. Y.Y.Z., J.Y.L., H.Y.W., Y.M., M.Y.W., Y.L.X., T.F.T., and Y.J.Z.
+analyzed the data. Y.J.Z. wrote the manuscript with input from all
+authors.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-022-34290-w.
+Correspondence and requests for materials should be addressed to
+Zhaobo Lang, Yongbiao Xue or Yijing Zhang.
+Peer review information Nature Communications thanks the anon-
+ymous reviewers for their contribution to the peer review of this
+work. Peer reviewer reports are available.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jur-
+isdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as
+long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons license, and indicate if
+changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons license, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons license and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this license, visit http://creativecommons.org/
+licenses/by/4.0/.
+© The Author(s) 2022, corrected publication 2023
+1National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in Molecular Plant Sciences, Shanghai Institute of Plant Physiology and
+Ecology, Shanghai Institutes for Biological Sciences, Chinese Academy of Sciences, 300 Fenglin Road, Shanghai 200032, China. 2University of the Chinese
+Academy of Sciences, Beijing 100049, China. 3State Key Laboratory of Genetic Engineering, Collaborative Innovation Center of Genetics and Development,
+Department of Biochemistry, Institute of Plant Biology, School of Life Sciences, Fudan University, Shanghai 200438, China. 4The State Key Laboratory of Plant
+Cell and Chromosome Engineering, Institute of Genetics and Developmental Biology, the Innovative Academy of Seed Design, Chinese Academy of Sciences,
+Beijing 100101, China. 5Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center of Excellence in Molecular Plant
+Sciences, Shanghai Institutes for Biological Sciences, Chinese Academy of Sciences, Shanghai 200032, China. 6Henan University, School of Life Science,
+Kaifeng, Henan 457000, China. 7State Key Laboratory for Crop Genetics and Germplasm Enhancement, Jiangsu Collaborative Innovation Center for Modern
+Crop Production, Nanjing Agricultural University, No.1 Weigang, Nanjing, Jiangsu 210095, China. 8Institute of Advanced Biotechnology and School of Life
+Sciences, Southern University of Science and Technology, Shenzhen 518055, China. 9Beijing Institute of Genomics, Chinese Academy of Sciences, and
+National Centre for Bioinformation, Beijing 100101, China. 10Jiangsu Co-Innovation Center for Modern Production Technology of Grain Crops, Yangzhou
+University, Yangzhou 225009, China. 11There authors contributed equally: Yuyun Zhang, Zijuan Li, Jinyi Liu, Yu’e Zhang, Luhuan Ye.
+e-mail: zblang@cemps.ac.cn; ybxue@genetics.ac.cn; zhangyijing@fudan.edu.cn
+Article
+https://doi.org/10.1038/s41467-022-34290-w
+Nature Communications|   (2022) 13:6940 
+16

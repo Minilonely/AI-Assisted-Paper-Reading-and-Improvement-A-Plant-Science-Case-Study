@@ -1,0 +1,34 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Obsidian工作区配置（个人设置）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# PDF文件（如果不想上传原始PDF）
+# 00_raw/**/*.pdf
+
+# 日志文件
+*.log
+
+# 敏感信息
+.env
+*.secret
+*_private.md
+*_draft.md
+
+# 大文件（可选）
+# *.zip
+# *.tar.gz
