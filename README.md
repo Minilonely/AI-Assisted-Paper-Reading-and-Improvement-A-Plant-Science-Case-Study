@@ -1,13 +1,17 @@
-# AI辅助科研知识库
+# AI-Assisted Paper Reading and Improvement: A Plant Science Case Study
 
-基于审稿博弈学习与批判性精读的植物生物学知识网络构建项目。
+Addressing low literature reading efficiency, weak critical evaluation, and lack of targeted writing guidance in plant science, this project integrates open-access papers, peer reviews, and 10+ years of expert reading notes to build a multi-agent-based vertical knowledge base.
+
+Pioneering the "Review Game Reading" paradigm, it learns full manuscript-review-response cycles to generate dynamic reviewer personas, enabling critical reading, innovation/limitation assessment, and NC-standard improvement suggestions to boost research productivity.
+
+---
 
 ## 项目概述
 
 本项目探索**AI辅助深度学习**的方法论，通过两个交叉进行的工作流构建结构化知识库：
 
-1. **审稿博弈学习** - 从审稿意见反推写作技巧，学习审稿人如何发现问题、作者如何回应改进
-2. **批判性精读** - 提取根基数据与箭头数据，构建可验证的知识网络
+1. **审稿博弈学习 (Review Game Reading)** - 从审稿意见反推写作技巧，学习审稿人如何发现问题、作者如何回应改进
+2. **批判性精读 (Critical Reading)** - 提取根基数据与箭头数据，构建可验证的知识网络
 
 ## 目录结构
 
@@ -28,7 +32,7 @@
 
 ## 核心方法论
 
-### 审稿博弈学习
+### 审稿博弈学习 (Review Game Reading)
 
 **核心理念**：审稿意见是免费的写作指导
 
@@ -49,7 +53,7 @@
 - 实验套路
 - 总结与启示
 
-### 批判性精读
+### 批判性精读 (Critical Reading)
 
 **核心理念**：区分"根基数据"与"箭头数据"
 
