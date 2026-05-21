@@ -11,14 +11,16 @@ Thumbs.db
 .obsidian/graph.json
 .obsidian/cache
 
+# 敏感/个人目录
+00_raw/
+03_log/
+08_ideas/
+
 # 临时文件
 *.tmp
 *.temp
 *.bak
 *.backup
-
-# PDF文件（如果不想上传原始PDF）
-# 00_raw/**/*.pdf
 
 # 日志文件
 *.log
